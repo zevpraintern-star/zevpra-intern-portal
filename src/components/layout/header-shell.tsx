@@ -30,7 +30,7 @@ export function HeaderShell({ children }: { children: ReactNode }) {
       className={cn(
         "sticky top-0 z-40 w-full border-b transition-[background-color,border-color,backdrop-filter] duration-300",
         scrolled
-          ? "border-border bg-background/70 backdrop-blur-xl"
+          ? "border-border bg-background/95 backdrop-blur-xl"
           : "border-transparent bg-transparent",
       )}
     >

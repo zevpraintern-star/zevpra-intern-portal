@@ -37,7 +37,9 @@ export function DomainPanels({ groups }: { groups: DomainGroup[] }) {
           <div
             key={group.slug}
             className={cn(
-              "container-page flex min-h-[78svh] items-center",
+              // Keep the alternating constellation rhythm without leaving nearly
+              // a full viewport of dead space between the compact information cards.
+              "container-page flex min-h-[58svh] items-center py-8 sm:min-h-[62svh]",
               index % 2 === 0 ? "justify-start" : "justify-end",
             )}
           >
