@@ -480,13 +480,20 @@ export async function createStaffAction(_: ActionState, form: FormData): Promise
       existing?.status === "DELETED" && data.role === "MENTOR" && staff.isSuperAdmin &&
       existing.roles.every((r) => r.role.key === "STUDENT"),
     );
+    const promotingExistingStudent = Boolean(
+      existing?.status === "ACTIVE" && data.role === "MENTOR" && staff.isSuperAdmin &&
+      existing.roles.length === 1 && existing.roles[0]?.role.key === "STUDENT",
+    );
     if (existing?.status === "DELETED" && !restoringDeletedMentor) {
       if (data.role === "MENTOR" && !staff.isSuperAdmin) {
         throw new ForbiddenError("Only a super administrator can restore a deleted account as a mentor.");
       }
       throw new ConflictError("This email belongs to a deleted account. A super administrator can restore it as a mentor by creating a mentor invitation.");
     }
-    if (existing?.roles.some((r) => ["STUDENT", "MENTOR", "ADMIN", "SUPER_ADMIN"].includes(r.role.key)) && !restoringDeletedMentor) {
+    if (existing?.roles.some((r) => ["STUDENT", "MENTOR", "ADMIN", "SUPER_ADMIN"].includes(r.role.key)) && !restoringDeletedMentor && !promotingExistingStudent) {
+      if (data.role === "MENTOR" && existing.roles.some((r) => r.role.key === "STUDENT") && !staff.isSuperAdmin) {
+        throw new ForbiddenError("Only a super administrator can appoint an existing student as a mentor.");
+      }
       throw new ConflictError("An account with this email already has a role. Change its role from the existing account instead.");
     }
     const role = await getPrisma().role.findUniqueOrThrow({ where: { key: data.role } });
@@ -497,8 +504,8 @@ export async function createStaffAction(_: ActionState, form: FormData): Promise
       ? await getPrisma().$transaction(async (tx) => {
           const updated = await tx.user.update({ where: { id: existing.id }, data: { name: data.name, status: "ACTIVE", passwordHash, emailVerifiedAt: data.role === "MENTOR" ? null : new Date() } });
           await tx.userRole.create({ data: { userId: updated.id, roleId: role.id } });
-          if (restoringDeletedMentor) {
-            await tx.session.updateMany({ where: { userId: updated.id, revokedAt: null }, data: { revokedAt: new Date(), revokedReason: "account_restored_for_mentor_invitation" } });
+          if (restoringDeletedMentor || promotingExistingStudent) {
+            await tx.session.updateMany({ where: { userId: updated.id, revokedAt: null }, data: { revokedAt: new Date(), revokedReason: restoringDeletedMentor ? "account_restored_for_mentor_invitation" : "student_promoted_for_mentor_invitation" } });
           }
           return updated;
         })
@@ -507,13 +514,13 @@ export async function createStaffAction(_: ActionState, form: FormData): Promise
           await tx.userRole.create({ data: { userId: created.id, roleId: role.id } });
           return created;
         });
-    await audit(actor, "ADMIN_CREATED", "User", user.id, { role: data.role, email: data.email, restoredUnassignedAccount: Boolean(existing && !restoringDeletedMentor), restoredDeletedAccountAsMentor: restoringDeletedMentor });
+    await audit(actor, "ADMIN_CREATED", "User", user.id, { role: data.role, email: data.email, restoredUnassignedAccount: Boolean(existing && !restoringDeletedMentor && !promotingExistingStudent), restoredDeletedAccountAsMentor: restoringDeletedMentor, addedMentorRoleToStudent: promotingExistingStudent });
     const invitation = data.role === "MENTOR" ? await issueStaffInvitation(user) : null;
     revalidatePath("/admin", "layout");
     if (data.role === "MENTOR") {
       return invitation?.delivered
-        ? `${restoringDeletedMentor ? "Deleted account restored as a mentor." : "Mentor account created."} A secure setup invitation was emailed to ${data.email}.`
-        : `${restoringDeletedMentor ? "Deleted account restored as a mentor." : "Mentor account created."} The invitation email could not be delivered. Check email configuration and use Send invitation again in the staff list.`;
+        ? `${restoringDeletedMentor ? "Deleted account restored as a mentor." : promotingExistingStudent ? "Mentor role added to the existing student account." : "Mentor account created."} A secure setup invitation was emailed to ${data.email}.`
+        : `${restoringDeletedMentor ? "Deleted account restored as a mentor." : promotingExistingStudent ? "Mentor role added to the existing student account." : "Mentor account created."} The invitation email could not be delivered. Check email configuration and use Send invitation again in the staff list.`;
     }
     return `${data.role.replace("_", " ").toLowerCase()} account created. Share the password through a secure channel; sign-in also needs an emailed code.`;
   });
