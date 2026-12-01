@@ -347,6 +347,7 @@ model User {
   resolvedSecurityEvents     SecurityEvent[]           @relation("SecurityEventResolver")
   fileAssets                 FileAsset[]
   emailLogs                  EmailLog[]
+  staffInvitations           StaffInvitation[]
   createdDomains             Domain[]                  @relation("DomainCreator")
   createdPrograms            InternshipProgram[]       @relation("ProgramCreator")
   createdTasks               Task[]                    @relation("TaskCreator")
@@ -506,6 +507,23 @@ model OtpRequest {
   @@index([expiresAt])
   @@index([userId])
   @@map("otp_requests")
+}
+
+/// One-time invitations for staff accounts. Only a SHA-256 digest of the URL token is stored.
+model StaffInvitation {
+  id         String    @id @default(uuid(7)) @db.Uuid
+  userId     String    @map("user_id") @db.Uuid
+  tokenHash  String    @unique @map("token_hash") @db.VarChar(64)
+  expiresAt  DateTime  @map("expires_at") @db.Timestamptz(3)
+  acceptedAt DateTime? @map("accepted_at") @db.Timestamptz(3)
+  revokedAt  DateTime? @map("revoked_at") @db.Timestamptz(3)
+  createdAt  DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@index([expiresAt])
+  @@map("staff_invitations")
 }
 
 /// Registry of every uploaded object. Private by default: access requires an

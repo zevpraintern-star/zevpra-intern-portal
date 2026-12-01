@@ -487,6 +487,19 @@ const EMAIL_TEMPLATES: SeedEmailTemplate[] = [
     text: "Welcome to {{companyName}}. Open your dashboard: {{actionUrl}}",
   },
   {
+    key: "staff_invitation",
+    name: "Staff invitation",
+    subject: "Your {{roleTitle}} appointment at {{companyName}}",
+    html: emailShell("Your staff appointment", [
+      "Hello {{recipientName}},",
+      "You have been appointed as a <strong>{{roleTitle}}</strong> at {{companyName}}. We are pleased to welcome you to the team.",
+      "Use the secure link below to activate your account and choose your password. This link expires in {{expiryHours}} hours and can only be used once.",
+      "Your sign-in email is {{emailAddress}}. After setup, sign in at {{loginUrl}} using your email address and password. We will email you a one-time code to complete sign-in.",
+      "For security, do not forward this invitation link.",
+    ], "Set up your account"),
+    text: "Hello {{recipientName}},\n\nYou have been appointed as a {{roleTitle}} at {{companyName}}.\n\nYour sign-in email is {{emailAddress}}. Set your password using this one-time link within {{expiryHours}} hours: {{actionUrl}}\n\nAfter setup, sign in at {{loginUrl}} with your email and password. We will email you a one-time code to complete sign-in. Do not forward this invitation link.",
+  },
+  {
     key: "application_received",
     name: "Application received",
     subject: "We received your application",

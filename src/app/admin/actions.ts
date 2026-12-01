@@ -19,6 +19,7 @@ import { reviewPayment } from "@/server/services/payments";
 import { reviewProjectSubmission } from "@/server/services/projects";
 import { clearSettingsCache, isHardTierEnabled, setSetting } from "@/server/services/settings";
 import { reviewTaskSubmission } from "@/server/services/tasks";
+import { issueStaffInvitation } from "@/server/services/staff-invitations";
 
 async function ctx(permission: string) {
   const staff = await requireStaff(permission);
@@ -469,7 +470,7 @@ const strongPassword = z.string().min(12, "Use at least 12 characters.").max(128
 export async function createStaffAction(_: ActionState, form: FormData): Promise<ActionState> {
   return runAction(async () => {
     const { actor } = await ctx("admins.manage");
-    const data = z.object({ email: z.string().trim().toLowerCase().email().max(255), name: z.string().trim().min(2).max(120), role: z.enum(["MENTOR", "ADMIN", "SUPER_ADMIN"]), password: strongPassword })
+    const data = z.object({ email: z.string().trim().toLowerCase().email().max(255), name: z.string().trim().min(2).max(120), role: z.enum(["MENTOR", "ADMIN", "SUPER_ADMIN"]), password: z.string().max(128).optional() })
       .parse({ email: str(form, "email"), name: str(form, "name"), role: str(form, "role"), password: str(form, "password") });
     const existing = await getPrisma().user.findUnique({
       where: { email: data.email },
@@ -480,21 +481,47 @@ export async function createStaffAction(_: ActionState, form: FormData): Promise
       throw new ConflictError("An account with this email already has a role. Change its role from the existing account instead.");
     }
     const role = await getPrisma().role.findUniqueOrThrow({ where: { key: data.role } });
-    const passwordHash = await hashPassword(data.password);
+    const passwordHash = data.role === "MENTOR"
+      ? null
+      : await hashPassword(strongPassword.parse(data.password ?? ""));
     const user = existing
       ? await getPrisma().$transaction(async (tx) => {
-          const updated = await tx.user.update({ where: { id: existing.id }, data: { name: data.name, status: "ACTIVE", passwordHash, emailVerifiedAt: new Date() } });
+          const updated = await tx.user.update({ where: { id: existing.id }, data: { name: data.name, status: "ACTIVE", passwordHash, emailVerifiedAt: data.role === "MENTOR" ? null : new Date() } });
           await tx.userRole.create({ data: { userId: updated.id, roleId: role.id } });
           return updated;
         })
       : await getPrisma().$transaction(async (tx) => {
-          const created = await tx.user.create({ data: { email: data.email, name: data.name, status: "ACTIVE", passwordHash, emailVerifiedAt: new Date() } });
+          const created = await tx.user.create({ data: { email: data.email, name: data.name, status: "ACTIVE", passwordHash, emailVerifiedAt: data.role === "MENTOR" ? null : new Date() } });
           await tx.userRole.create({ data: { userId: created.id, roleId: role.id } });
           return created;
         });
     await audit(actor, "ADMIN_CREATED", "User", user.id, { role: data.role, email: data.email, restoredUnassignedAccount: Boolean(existing) });
+    const invitation = data.role === "MENTOR" ? await issueStaffInvitation(user) : null;
     revalidatePath("/admin", "layout");
-    return `${data.role.replace("_", " ").toLowerCase()} account created. Share the password with them through a secure channel; sign-in also needs an emailed code.`;
+    if (data.role === "MENTOR") {
+      return invitation?.delivered
+        ? `Mentor account created. A secure setup invitation was emailed to ${data.email}.`
+        : `Mentor account created, but the invitation email could not be delivered. Check email configuration and use Send invitation again in the staff list.`;
+    }
+    return `${data.role.replace("_", " ").toLowerCase()} account created. Share the password through a secure channel; sign-in also needs an emailed code.`;
+  });
+}
+
+export async function resendMentorInvitationAction(_: ActionState, form: FormData): Promise<ActionState> {
+  return runAction(async () => {
+    const { actor } = await ctx("admins.manage");
+    const userId = z.string().uuid().parse(str(form, "userId"));
+    const user = await getPrisma().user.findFirst({
+      where: { id: userId, passwordHash: null, status: "ACTIVE", roles: { some: { role: { key: "MENTOR" } } } },
+      select: { id: true, email: true, name: true },
+    });
+    if (!user) throw new NotFoundError("Pending mentor invitation not found.");
+    const invitation = await issueStaffInvitation(user);
+    await audit(actor, "ADMIN_CREATED", "User", user.id, { operation: "mentor_invitation_resent" });
+    revalidatePath("/admin", "layout");
+    return invitation.delivered
+      ? `A new setup invitation was emailed to ${user.email}. Previous links are now invalid.`
+      : "The invitation could not be delivered. Check the transactional email settings and try again.";
   });
 }
 

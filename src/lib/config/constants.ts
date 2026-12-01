@@ -187,6 +187,7 @@ export const UTR = {
 export const ESSENTIAL_EMAIL_TEMPLATES = new Set<string>([
   // Authentication
   "otp_code",
+  "staff_invitation",
   // Application outcomes
   "application_approved",
   "application_rejected",
