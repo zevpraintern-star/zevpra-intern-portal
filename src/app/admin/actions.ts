@@ -20,7 +20,7 @@ import { reviewProjectSubmission } from "@/server/services/projects";
 import { clearSettingsCache, isHardTierEnabled, setSetting } from "@/server/services/settings";
 import { reviewTaskSubmission } from "@/server/services/tasks";
 import { issueStaffInvitation } from "@/server/services/staff-invitations";
-import { completeAmbassadorProgram, reviewAmbassadorApplication } from "@/server/services/ambassadors";
+import { appointAmbassadorByEmail, completeAmbassadorProgram, reviewAmbassadorApplication } from "@/server/services/ambassadors";
 
 async function ctx(permission: string) {
   const staff = await requireStaff(permission);
@@ -97,6 +97,17 @@ export async function completeAmbassadorAction(_: ActionState, form: FormData): 
     revalidatePath("/admin/ambassadors");
     revalidatePath("/student/ambassador");
     redirect("/admin/ambassadors?flash=ambassador_completed");
+  });
+}
+
+export async function directAppointAmbassadorAction(_: ActionState, form: FormData): Promise<ActionState> {
+  return runAction(async () => {
+    const { staff, actor } = await ctx("students.manage");
+    if (!staff.isSuperAdmin) throw new ForbiddenError("Only a super administrator can directly appoint a campus ambassador.");
+    await appointAmbassadorByEmail(z.string().email().parse(str(form, "email")), actor);
+    revalidatePath("/admin/ambassadors");
+    revalidatePath("/student/ambassador");
+    redirect("/admin/ambassadors?flash=ambassador_direct");
   });
 }
 

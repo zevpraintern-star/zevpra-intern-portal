@@ -30,6 +30,7 @@ export interface SendEmailInput {
   replyTo?: string;
   /** Links the email_logs row to a student when known. */
   userId?: string;
+  attachments?: Array<{ filename: string; content: string; contentType?: string }>;
 }
 
 export interface SendEmailResult {
@@ -69,6 +70,7 @@ interface EmailProvider {
     subject: string;
     html: string;
     text: string;
+    attachments?: Array<{ filename: string; content: string; contentType?: string }>;
   }): Promise<{ providerMessageId?: string }>;
 }
 
@@ -92,6 +94,7 @@ class BrevoEmailProvider implements EmailProvider {
     subject: string;
     html: string;
     text: string;
+    attachments?: Array<{ filename: string; content: string; contentType?: string }>;
   }): Promise<{ providerMessageId?: string }> {
     // Brevo wants the sender split into name + email, e.g. "Zevpra Intern <no-reply@...>".
     const fromMatch = message.from.match(/^\s*(.*?)\s*<(.+?)>\s*$/);
@@ -112,6 +115,7 @@ class BrevoEmailProvider implements EmailProvider {
         subject: message.subject,
         htmlContent: message.html,
         textContent: message.text,
+        ...(message.attachments?.length ? { attachment: message.attachments.map((attachment) => ({ name: attachment.filename, content: attachment.content })) } : {}),
         ...(message.replyTo ? { replyTo: { email: message.replyTo } } : {}),
       }),
     });
@@ -195,6 +199,7 @@ interface PreparedMessage {
   subject: string;
   html: string;
   text: string;
+  attachments?: Array<{ filename: string; content: string; contentType?: string }>;
 }
 
 async function prepareMessage(input: SendEmailInput): Promise<PreparedMessage> {
@@ -220,6 +225,7 @@ async function prepareMessage(input: SendEmailInput): Promise<PreparedMessage> {
     subject: renderTemplate(input.subjectOverride ?? template.subject, variables, false),
     html: bodyHtml,
     text: bodyText,
+    attachments: input.attachments,
   };
 }
 
@@ -261,6 +267,7 @@ async function dispatch(input: SendEmailInput): Promise<SendEmailResult> {
       subject: message.subject,
       html: message.html,
       text: message.text,
+      attachments: message.attachments,
     });
 
     await prisma.emailLog.update({
@@ -321,6 +328,7 @@ export async function queueEmail(input: SendEmailInput): Promise<SendEmailResult
         variables: (input.variables ?? {}) as never,
         userId: input.userId ?? null,
         subjectOverride: input.subjectOverride ?? null,
+      attachments: input.attachments ?? null,
       },
     },
   });
@@ -342,6 +350,7 @@ export async function processEmailJob(jobId: string): Promise<SendEmailResult> {
     variables?: EmailVariables;
     userId?: string | null;
     subjectOverride?: string | null;
+    attachments?: Array<{ filename: string; content: string; contentType?: string }> | null;
   };
 
   return dispatch({
@@ -350,5 +359,6 @@ export async function processEmailJob(jobId: string): Promise<SendEmailResult> {
     variables: payload.variables ?? {},
     userId: payload.userId ?? undefined,
     subjectOverride: payload.subjectOverride ?? undefined,
+    attachments: payload.attachments ?? undefined,
   });
 }

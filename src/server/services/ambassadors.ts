@@ -1,4 +1,5 @@
 import type { Prisma } from "@/generated/prisma/client";
+import { PDFDocument, StandardFonts, rgb } from "pdf-lib";
 
 import { ConflictError, ForbiddenError, NotFoundError, ValidationError } from "@/lib/api/errors";
 import { getBranding } from "@/lib/config/branding";
@@ -7,16 +8,72 @@ import { formatDate } from "@/lib/utils/format";
 import { randomCode } from "@/lib/security/crypto";
 import { enqueueJob, kickJobs } from "@/server/jobs/queue";
 import { audit, type Actor } from "@/server/services/audit";
-import { notifyAndEmail } from "@/server/services/notifications";
+import { notify, notifyAndEmail } from "@/server/services/notifications";
 
 export const AMBASSADOR_MIN_CERTIFICATES = 5;
 export const AMBASSADOR_MONTHS = 2;
 export const AMBASSADOR_TERMS_VERSION = "2026-12";
+const AMBASSADOR_TERMS = [
+  "This is a free and voluntary student programme. It is not employment, a paid role, a partnership, or a promise of a job, stipend, placement, earnings or future selection.",
+  "Zevpra Intern does not claim government, university, UGC or AICTE approval for its internships, certificates or ambassador programme.",
+  "Ambassadors may share approved public website information, guide interested students to the website and provide honest community feedback.",
+  "Do not collect money, passwords, OTPs, private documents or unauthorised fees from students.",
+  "Do not make unsupported accreditation, employment, earnings, placement or certificate claims. Use only approved public information.",
+  "Respect privacy, intellectual property, anti-spam rules and applicable law. Misconduct, false claims, harassment, fraud or misuse of the website may end participation.",
+  "After the full two-month term is completed and confirmed by an admin, the student may receive a certificate of appreciation for the completed months.",
+];
 
 function addMonths(date: Date, months: number): Date {
   const result = new Date(date);
   result.setMonth(result.getMonth() + months);
   return result;
+}
+
+async function ambassadorTermsPdf(studentName: string, startDate: Date, endDate: Date): Promise<string> {
+  const pdf = await PDFDocument.create();
+  const regular = await pdf.embedFont(StandardFonts.Helvetica);
+  const bold = await pdf.embedFont(StandardFonts.HelveticaBold);
+  const pageWidth = 595;
+  const pageHeight = 842;
+  const margin = 50;
+  let page = pdf.addPage([pageWidth, pageHeight]);
+  let y = pageHeight - margin;
+  const lineHeight = 16;
+  const wrap = (text: string, maxChars = 92) => text.match(new RegExp(`.{1,${maxChars}}(?:\\s|$)`, "g"))?.map((line) => line.trim()) ?? [text];
+  const line = (text: string, font = regular, size = 10, gap = 8) => {
+    for (const part of wrap(text)) {
+      if (y < margin + 40) { page = pdf.addPage([pageWidth, pageHeight]); y = pageHeight - margin; }
+      page.drawText(part, { x: margin, y, size, font, color: rgb(0.12, 0.16, 0.22) });
+      y -= lineHeight;
+    }
+    y -= gap;
+  };
+  line("ZEVPRA INTERN", bold, 18, 2);
+  line("CAMPUS AMBASSADOR OFFER AND TERMS", bold, 13, 14);
+  line(`Student: ${studentName}`);
+  line(`Programme term: ${formatDate(startDate)} to ${formatDate(endDate)}`);
+  line("Offer letter", bold, 11, 4);
+  line("We are pleased to appoint the student named above to the Zevpra Intern student campus ambassador programme for the stated two-month term. This letter records a voluntary community role and does not create an employment relationship.");
+  line("Ambassador responsibilities", bold, 11, 4);
+  line("Share approved public internship information, guide interested students to the website, and provide respectful, honest feedback about the student experience.");
+  line("Terms and regulations", bold, 11, 4);
+  for (const [index, term] of AMBASSADOR_TERMS.entries()) line(`${index + 1}. ${term}`, regular, 10, 3);
+  line("Issued by Zevpra Intern. This document is an informational programme letter and is not a government, university, UGC or AICTE credential.", regular, 9, 0);
+  pdf.setTitle("Zevpra Intern Campus Ambassador Offer and Terms");
+  return Buffer.from(await pdf.save()).toString("base64");
+}
+
+async function sendAmbassadorOfferEmail(student: { id: string; email: string; name: string | null }, startDate: Date, endDate: Date): Promise<void> {
+  const attachment = await ambassadorTermsPdf(student.name ?? "Student", startDate, endDate);
+  await notify({ userId: student.id, type: "SYSTEM", title: "Campus ambassador offer", body: `Your two-month campus ambassador term runs from ${formatDate(startDate)} to ${formatDate(endDate)}. The offer letter and terms PDF are attached.`, link: "/student/ambassador" });
+  await enqueueJob("EMAIL", {
+    to: student.email,
+    userId: student.id,
+    templateKey: "ambassador_accepted",
+    variables: { recipientName: student.name ?? "Student", startDate: formatDate(startDate), endDate: formatDate(endDate), actionUrl: `${getBranding().appUrl}/student/ambassador` },
+    attachments: [{ filename: "zevpra-campus-ambassador-offer-and-terms.pdf", content: attachment, contentType: "application/pdf" }],
+  } as Prisma.InputJsonValue, { priority: 1 });
+  kickJobs();
 }
 
 export async function getAmbassadorStatus(studentId: string) {
@@ -116,22 +173,32 @@ export async function reviewAmbassadorApplication(actor: Actor, applicationId: s
     },
   });
 
-  await notifyAndEmail({
-    userId: application.studentId,
-    email: application.student.email,
-    recipientName: application.student.name ?? "Student",
-    type: "SYSTEM",
-    title: decision === "APPROVED" ? "Campus ambassador offer" : "Ambassador application update",
-    body: decision === "APPROVED" ? `Your campus ambassador application was accepted for a two-month term.` : `Your campus ambassador application was not accepted. ${reason ?? ""}`.trim(),
-    link: "/student/ambassador",
-    templateKey: decision === "APPROVED" ? "ambassador_accepted" : "ambassador_rejected",
-    variables: {
-      startDate: startDate ? formatDate(startDate) : "-",
-      endDate: endDate ? formatDate(endDate) : "-",
-      reason: reason ?? "",
-    },
-  });
+  if (decision === "APPROVED" && startDate && endDate) {
+    await sendAmbassadorOfferEmail({ id: application.studentId, email: application.student.email, name: application.student.name }, startDate, endDate);
+  } else {
+    await notifyAndEmail({
+      userId: application.studentId, email: application.student.email, recipientName: application.student.name ?? "Student",
+      type: "SYSTEM", title: "Ambassador application update", body: `Your campus ambassador application was not accepted. ${reason ?? ""}`.trim(),
+      link: "/student/ambassador", templateKey: "ambassador_rejected", variables: { reason: reason ?? "" },
+    });
+  }
   await audit(actor, "USER_ACTIVITY", "AmbassadorApplication", applicationId, { operation: decision.toLowerCase() });
+}
+
+/** Super-admin override for appointing a known student directly by email. */
+export async function appointAmbassadorByEmail(email: string, actor: Actor): Promise<void> {
+  const prisma = getPrisma();
+  const student = await prisma.user.findFirst({ where: { email: email.trim().toLowerCase(), roles: { some: { role: { key: "STUDENT" } } } }, select: { id: true, email: true, name: true } });
+  if (!student) throw new NotFoundError("No student account was found for that email address.");
+  const existing = await prisma.ambassadorApplication.findUnique({ where: { studentId: student.id }, select: { id: true, status: true } });
+  if (existing?.status === "APPROVED" || existing?.status === "COMPLETED") throw new ConflictError("This student already has an active or completed ambassador programme.");
+  const startDate = new Date();
+  const endDate = addMonths(startDate, AMBASSADOR_MONTHS);
+  const data = { status: "APPROVED" as const, termsVersion: AMBASSADOR_TERMS_VERSION, termsAcceptedAt: startDate, appliedAt: startDate, reviewedById: actor.userId, reviewedAt: startDate, rejectionReason: null, startDate, endDate, completedAt: null };
+  if (existing) await prisma.ambassadorApplication.update({ where: { id: existing.id }, data });
+  else await prisma.ambassadorApplication.create({ data: { studentId: student.id, ...data } });
+  await sendAmbassadorOfferEmail(student, startDate, endDate);
+  await audit(actor, "USER_ACTIVITY", "AmbassadorApplication", student.id, { operation: "direct_appointment" });
 }
 
 export async function completeAmbassadorProgram(actor: Actor, applicationId: string) {

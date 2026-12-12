@@ -5,11 +5,11 @@ import { EmptyState, PageHeader, Table, Td, Th } from "@/components/dashboard/pr
 import { StatusBadge } from "@/components/dashboard/status-badge";
 import { requireStaffPage } from "@/lib/auth/guards";
 import { formatDate } from "@/lib/utils/format";
-import { completeAmbassadorAction, reviewAmbassadorAction } from "@/app/admin/actions";
+import { completeAmbassadorAction, directAppointAmbassadorAction, reviewAmbassadorAction } from "@/app/admin/actions";
 import { listAmbassadorApplications } from "@/server/services/ambassadors";
 
 export default async function AmbassadorsPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
-  await requireStaffPage("students.manage");
+  const staff = await requireStaffPage("students.manage");
   const sp = await searchParams;
   const flash = typeof sp.flash === "string" ? sp.flash : undefined;
   const rows = await listAmbassadorApplications();
@@ -17,6 +17,7 @@ export default async function AmbassadorsPage({ searchParams }: { searchParams: 
     <>
       <Flash flash={flash} />
       <PageHeader title="Campus ambassadors" description="Review eligible student applications and issue appreciation certificates after the two-month term." />
+      {staff.isSuperAdmin ? <ActionForm action={directAppointAmbassadorAction} className="mb-6 max-w-xl"><div className="rounded-xl border border-border bg-card p-5"><p className="mb-3 font-medium">Direct super-admin appointment</p><p className="mb-4 text-sm text-muted-foreground">Enter a registered student email to appoint them immediately. They will receive the offer letter, ambassador letter, terms and regulations PDF.</p><TextField label="Student email" name="email" type="email" required placeholder="student@example.com" /><SubmitButton>Appoint and send PDF</SubmitButton></div></ActionForm> : null}
       {rows.length === 0 ? <EmptyState title="No ambassador applications" /> : (
         <Table label="Campus ambassador applications"><thead><tr><Th>Student</Th><Th>Certificates</Th><Th>Status</Th><Th>Term</Th><Th>Actions</Th></tr></thead><tbody>
           {rows.map((row) => {

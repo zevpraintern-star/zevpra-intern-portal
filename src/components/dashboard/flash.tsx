@@ -22,6 +22,7 @@ const MESSAGES: Record<string, string> = {
   certificate_revoked: "Certificate revoked. Its verification page now shows it as revoked.",
   ambassador_reviewed: "Ambassador application decision recorded and the student was notified.",
   ambassador_completed: "Ambassador programme completed and certificate of appreciation issued.",
+  ambassador_direct: "The student was appointed directly and received the offer letter and terms PDF by email.",
 };
 
 export function Flash({ flash }: { flash?: string }) {
