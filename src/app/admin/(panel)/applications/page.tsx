@@ -27,7 +27,7 @@ export default async function ApplicationsPage({ searchParams }: { searchParams:
         <Card key={a.id}><CardContent className="grid gap-4 pt-6 lg:grid-cols-[1fr_auto]">
           <div className="text-sm"><p className="font-medium">{a.student.studentProfile?.fullName ?? a.student.email}</p>
             <p className="text-muted-foreground">{a.student.email} · {a.student.studentProfile?.college} · {a.student.studentProfile?.branch}, year {a.student.studentProfile?.yearOfStudy}</p>
-            <p className="mt-1">{a.program.title} · {a.domain.name} · applied {formatDate(a.createdAt)}</p>{a.motivation ? <p className="mt-2 whitespace-pre-wrap text-muted-foreground">{a.motivation}</p> : null}</div>
+            <p className="mt-1">{a.program.title} · {a.domain.name} · applied {formatDate(a.createdAt)} · expires {formatDate(a.expiresAt)}</p>{a.motivation ? <p className="mt-2 whitespace-pre-wrap text-muted-foreground">{a.motivation}</p> : null}</div>
           <div className="flex flex-col gap-2 lg:w-72">
             <ActionForm action={reviewApplicationAction} className="space-y-2"><input type="hidden" name="applicationId" value={a.id} /><input type="hidden" name="decision" value="APPROVED" /><SubmitButton className="w-full">Approve</SubmitButton></ActionForm>
             <ActionForm action={reviewApplicationAction} className="space-y-2"><input type="hidden" name="applicationId" value={a.id} /><input type="hidden" name="decision" value="REJECTED" /><TextField label="Rejection reason" name="reason" /><SubmitButton variant="outline" className="w-full">Reject</SubmitButton></ActionForm>

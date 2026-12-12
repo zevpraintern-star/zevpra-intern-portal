@@ -28,6 +28,12 @@ export const reviewApplicationSchema = z
     }
   });
 
+function oneMonthFrom(date: Date): Date {
+  const result = new Date(date);
+  result.setMonth(result.getMonth() + 1);
+  return result;
+}
+
 /** Published programs a student can still apply to. */
 export async function listOpenPrograms(studentId: string) {
   const now = new Date();
@@ -49,7 +55,7 @@ export async function listOpenPrograms(studentId: string) {
         },
       })
     : [];
-  const status = new Map(mine.map((a) => [a.programId, a.status]));
+  const status = new Map(mine.map((a) => [a.programId, a.status === "EXPIRED" ? null : a.status]));
   return {
     programs: programs.map((p) => ({ ...p, applicationStatus: status.get(p.id) ?? null })),
     hasPreferredDomain: Boolean(profile?.preferredDomainId),
@@ -66,11 +72,36 @@ export async function applyToProgram(studentId: string, input: z.infer<typeof ap
   if (!program) throw new NotFoundError("This internship is not open for applications.");
   if (program.endDate && program.endDate.getTime() < Date.now()) throw new ValidationError("Applications for this internship have closed.");
 
+  const existing = await prisma.application.findUnique({ where: { studentId_programId: { studentId, programId: program.id } }, select: { id: true, status: true } });
+  if (existing && existing.status !== "EXPIRED") {
+    throw new ConflictError("You have already applied to this internship.");
+  }
+
   let application;
   try {
-    application = await prisma.application.create({
-      data: { studentId, programId: program.id, domainId: program.domainId, motivation: data.motivation },
-    });
+    if (existing?.status === "EXPIRED") {
+      application = await prisma.$transaction(async (tx) => {
+        // An expired attempt is closed. Clear its unfinished work so a fresh
+        // application receives fresh task and project deadlines.
+        await tx.projectSubmission.deleteMany({ where: { studentId, project: { programId: program.id } } });
+        await tx.taskSubmission.deleteMany({ where: { studentId, task: { programId: program.id } } });
+        await tx.taskAssignment.deleteMany({ where: { studentId, task: { programId: program.id } } });
+        return tx.application.update({
+          where: { id: existing.id },
+          data: {
+            status: "PENDING", domainId: program.domainId, motivation: data.motivation ?? null,
+            reviewNote: null, rejectionReason: null, reviewedById: null, reviewedAt: null,
+            expiresAt: oneMonthFrom(new Date()), startedAt: null, completedAt: null,
+            completionStatus: "NOT_STARTED", progressPercent: 0, certificateEligibleAt: null,
+            selectedProjectId: null, selectedProjectDueAt: null,
+          },
+        });
+      });
+    } else {
+      application = await prisma.application.create({
+        data: { studentId, programId: program.id, domainId: program.domainId, motivation: data.motivation, expiresAt: oneMonthFrom(new Date()) },
+      });
+    }
   } catch (error) {
     if ((error as { code?: string }).code === "P2002") throw new ConflictError("You have already applied to this internship.");
     throw error;
@@ -110,6 +141,13 @@ export async function decideApplication(
   const data = reviewApplicationSchema.parse(input);
   const prisma = getPrisma();
   const now = new Date();
+
+  const existingApplication = await prisma.application.findUnique({ where: { id: data.applicationId }, select: { status: true, expiresAt: true } });
+  if (!existingApplication) throw new NotFoundError("Application not found.");
+  if (data.decision === "APPROVED" && existingApplication.expiresAt <= now) {
+    await prisma.application.updateMany({ where: { id: data.applicationId, status: "PENDING" }, data: { status: "EXPIRED" } });
+    throw new ConflictError("This application expired one month after registration. Ask the student to apply again.");
+  }
 
   const outcome = await prisma.$transaction(async (tx) => {
     const claimed = await tx.application.updateMany({
@@ -224,11 +262,37 @@ export async function assignTaskToEnrolled(taskId: string): Promise<number> {
 
 /** The student's own application; anything else is indistinguishable from "does not exist". */
 export async function getOwnApplication(studentId: string, applicationId: string) {
-  const application = await getPrisma().application.findFirst({
+  const prisma = getPrisma();
+  const application = await prisma.application.findFirst({
     where: { id: applicationId, studentId },
     include: { program: true, domain: { select: { name: true } } },
   });
   if (!application) throw new NotFoundError("Application not found.");
+  if (application.status === "APPROVED" && application.completionStatus !== "COMPLETED" && application.expiresAt <= new Date()) {
+    await prisma.application.updateMany({ where: { id: application.id, status: "APPROVED" }, data: { status: "EXPIRED", completionStatus: "DROPPED" } });
+    return { ...application, status: "EXPIRED" as const, completionStatus: "DROPPED" as const };
+  }
+  return application;
+}
+
+/** Closes unfinished approved internships whose one-month registration window ended. */
+export async function expireOverdueApplications(): Promise<number> {
+  const result = await getPrisma().application.updateMany({
+    where: { status: "APPROVED", completionStatus: { not: "COMPLETED" }, expiresAt: { lte: new Date() } },
+    data: { status: "EXPIRED", completionStatus: "DROPPED" },
+  });
+  return result.count;
+}
+
+/** Returns the student's application for a task/project program, closing it if expired. */
+export async function getActiveApplicationForProgram(studentId: string, programId: string) {
+  const prisma = getPrisma();
+  const application = await prisma.application.findFirst({ where: { studentId, programId }, orderBy: { createdAt: "desc" } });
+  if (!application || application.status !== "APPROVED") throw new ForbiddenError(application?.status === "EXPIRED" ? "This internship expired after one month. Apply again to restart it." : "Your internship application is not approved.");
+  if (application.completionStatus !== "COMPLETED" && application.expiresAt <= new Date()) {
+    await prisma.application.updateMany({ where: { id: application.id, status: "APPROVED" }, data: { status: "EXPIRED", completionStatus: "DROPPED" } });
+    throw new ForbiddenError("This internship expired after one month. Apply again to restart it.");
+  }
   return application;
 }
 
@@ -248,6 +312,7 @@ export async function getActiveApplication(studentId: string, applicationId?: st
   return { active, all: active ? [active] : [] };
 }
 
-export function assertApproved(application: { status: string }): void {
-  if (application.status !== "APPROVED") throw new ForbiddenError("Your application has not been approved yet.");
+export function assertApproved(application: { status: string; expiresAt?: Date }): void {
+  if (application.status !== "APPROVED") throw new ForbiddenError(application.status === "EXPIRED" ? "This internship expired after one month. Apply again to restart it." : "Your application has not been approved yet.");
+  if (application.expiresAt && application.expiresAt <= new Date()) throw new ForbiddenError("This internship expired after one month. Apply again to restart it.");
 }

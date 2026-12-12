@@ -4,6 +4,7 @@ import { EmptyState, PageHeader, ProgressBar, Stat } from "@/components/dashboar
 import { StatusBadge } from "@/components/dashboard/status-badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Alert } from "@/components/ui/alert";
 import { requireStudentPage } from "@/lib/auth/guards";
 import { getPrisma } from "@/lib/db/prisma";
 import { formatDate } from "@/lib/utils/format";
@@ -56,6 +57,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
   return (
     <>
       <PageHeader title="Dashboard" description={`${active.program.title} · ${active.domain.name}`} actions={<Button asChild><Link href={next.href}>{next.label}</Link></Button>} />
+      <Alert className="mb-4" variant={active.expiresAt <= new Date(Date.now() + 7 * 24 * 60 * 60 * 1000) ? "warning" : "info"} title="Internship deadline">Complete this internship by <strong>{formatDate(active.expiresAt)}</strong>. Unfinished internships close after one month from registration and require a new application.</Alert>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         <Stat label="Internship status" value={<StatusBadge value={active.completionStatus} />} hint={active.startedAt ? `Started ${formatDate(active.startedAt)}` : undefined} />
         <Stat label="Current domain" value={<span className="text-xl">{active.domain.name}</span>} />

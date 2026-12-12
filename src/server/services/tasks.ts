@@ -9,6 +9,7 @@ import { notifyAndEmail } from "@/server/services/notifications";
 import { refreshProgress, taskScope } from "@/server/services/progress";
 import { enforceGithubRequirement } from "@/lib/validation/submission";
 import { deadlineAfterDays, latePenalty, taskDeadlineDays } from "@/lib/difficulty";
+import { getActiveApplicationForProgram } from "@/server/services/applications";
 
 const OPEN: ReadonlyArray<string> = ["SUBMITTED", "UNDER_REVIEW"];
 
@@ -38,6 +39,7 @@ export async function getStudentTask(studentId: string, taskId: string) {
     include: { task: true },
   });
   if (!assignment || assignment.task.status !== "PUBLISHED") throw new NotFoundError("Task not found.");
+  await getActiveApplicationForProgram(studentId, assignment.task.programId);
   const submissions = await getPrisma().taskSubmission.findMany({
     where: { taskId, studentId },
     orderBy: { attemptNumber: "desc" },

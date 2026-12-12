@@ -6,6 +6,7 @@ import { EmptyState, PageHeader } from "@/components/dashboard/primitives";
 import { StatusBadge } from "@/components/dashboard/status-badge";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
+import { Alert } from "@/components/ui/alert";
 import { requireStudentPage } from "@/lib/auth/guards";
 import { getPrisma } from "@/lib/db/prisma";
 import { formatDate } from "@/lib/utils/format";
@@ -32,7 +33,7 @@ export default async function InternshipPage({ searchParams }: { searchParams: P
         <div className="space-y-3">
           {apps.map((a) => (
             <Card key={a.id}><CardContent className="flex flex-wrap items-center justify-between gap-4 pt-6">
-              <div><p className="font-medium">{a.program.title}</p><p className="text-sm text-muted-foreground">{a.domain.name} · {a.program.durationLabel} · applied {formatDate(a.createdAt)}</p>
+              <div><p className="font-medium">{a.program.title}</p><p className="text-sm text-muted-foreground">{a.domain.name} · {a.program.durationLabel} · applied {formatDate(a.createdAt)}</p><p className={a.status === "EXPIRED" ? "text-sm text-destructive" : "text-sm text-muted-foreground"}>{a.status === "EXPIRED" ? "Closed on" : "Application deadline"} {formatDate(a.expiresAt)}</p>
                 {a.status === "REJECTED" && a.rejectionReason ? <p className="mt-1 text-sm text-destructive">Reason: {a.rejectionReason}</p> : null}</div>
               <div className="flex items-center gap-3">
                 <StatusBadge value={a.status === "APPROVED" ? a.completionStatus : a.status} />
@@ -45,6 +46,8 @@ export default async function InternshipPage({ searchParams }: { searchParams: P
           ))}
         </div>
       )}
+
+      <Alert className="mt-6" variant="info" title="One-month completion window">Every internship application has a one-month deadline from its registration date. If it is not completed before the deadline, it closes and you must apply again.</Alert>
 
       <h2 className="mb-3 mt-10 font-display text-lg font-semibold">Open internships</h2>
       {!open.hasPreferredDomain ? <EmptyState title="Choose your internship domain">Update your profile with your preferred domain to see matching internships. <Link className="text-primary underline" href="/student/profile">Update profile</Link></EmptyState>

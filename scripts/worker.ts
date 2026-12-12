@@ -12,6 +12,7 @@ loadDotenv({ path: ".env" });
 async function main() {
   const { recoverStuckJobs, runDueJobs } = await import("../src/server/jobs/runner");
   const { queueInternshipInactivityReminders } = await import("../src/server/services/internship-reminders");
+  const { expireOverdueApplications } = await import("../src/server/services/applications");
   let stop = false;
   for (const signal of ["SIGINT", "SIGTERM"] as const) process.on(signal, () => { stop = true; });
   console.log("[worker] started");
@@ -23,6 +24,8 @@ async function main() {
         if (recovered) console.log(`[worker] re-queued ${recovered} stuck job(s)`);
         const remindersQueued = await queueInternshipInactivityReminders();
         if (remindersQueued) console.log(`[worker] queued ${remindersQueued} internship inactivity reminder(s)`);
+        const expiredApplications = await expireOverdueApplications();
+        if (expiredApplications) console.log(`[worker] closed ${expiredApplications} expired internship application(s)`);
       }
       const processed = await runDueJobs(20);
       if (processed > 0) console.log(`[worker] processed ${processed} job(s)`);

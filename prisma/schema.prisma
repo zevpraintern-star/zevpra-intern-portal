@@ -78,6 +78,7 @@ enum ApplicationStatus {
   APPROVED
   REJECTED
   WITHDRAWN
+  EXPIRED
 }
 
 enum EnrollmentStatus {
@@ -732,6 +733,7 @@ model Application {
   rejectionReason      String?          @map("rejection_reason") @db.VarChar(1000)
   reviewedById         String?          @map("reviewed_by_id") @db.Uuid
   reviewedAt           DateTime?        @map("reviewed_at") @db.Timestamptz(3)
+  expiresAt            DateTime         @map("expires_at") @db.Timestamptz(3)
   startedAt            DateTime?        @map("started_at") @db.Timestamptz(3)
   completedAt          DateTime?        @map("completed_at") @db.Timestamptz(3)
   completionStatus     EnrollmentStatus @default(NOT_STARTED) @map("completion_status")
