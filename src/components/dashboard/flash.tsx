@@ -20,6 +20,8 @@ const MESSAGES: Record<string, string> = {
   payment_approved: "Payment approved. The certificate is being generated.",
   payment_rejected: "Payment rejected and the student was notified.",
   certificate_revoked: "Certificate revoked. Its verification page now shows it as revoked.",
+  ambassador_reviewed: "Ambassador application decision recorded and the student was notified.",
+  ambassador_completed: "Ambassador programme completed and certificate of appreciation issued.",
 };
 
 export function Flash({ flash }: { flash?: string }) {

@@ -46,6 +46,8 @@ The same job runner also checks approved internships for inactivity. It queues t
 
 The app also kicks the queue after each request that enqueues work. Failed jobs retry with exponential backoff (30s, 2m, 8m, up to 1h) and show up under *Security -> failed jobs* once they exhaust their attempts. Jobs stuck "running" after a crash are re-queued automatically.
 
+The campus ambassador programme is available in the student portal after a student has five `GENERATED` internship certificates. Run `npm run db:deploy` before deploying the app so the ambassador application and appreciation-certificate tables exist. The worker/cron also delivers the eligibility, offer-letter, terms, and completion emails.
+
 ## Cloudflare
 
 - Proxy the domain, SSL mode **Full (strict)**, enable "Always use HTTPS" and HSTS.

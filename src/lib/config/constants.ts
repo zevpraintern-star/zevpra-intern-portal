@@ -131,6 +131,7 @@ export const STUDENT_NAV = [
   { key: "progress", label: "Progress", href: "/student/progress" },
   { key: "announcements", label: "Announcements", href: "/student/announcements" },
   { key: "certificate", label: "Certificate", href: "/student/certificate" },
+  { key: "ambassador", label: "Campus ambassador", href: "/student/ambassador" },
   { key: "notifications", label: "Notifications", href: "/student/notifications" },
   { key: "settings", label: "Settings", href: "/student/settings" },
 ] as const;
@@ -200,6 +201,10 @@ export const ESSENTIAL_EMAIL_TEMPLATES = new Set<string>([
   "security_alert",
   "deadline_reminder",
   "internship_inactivity_reminder",
+  "ambassador_eligibility",
+  "ambassador_accepted",
+  "ambassador_rejected",
+  "ambassador_completed",
 ]);
 
 export function isEssentialEmailTemplate(templateKey: string): boolean {

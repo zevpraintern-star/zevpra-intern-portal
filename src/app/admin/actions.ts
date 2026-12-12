@@ -20,6 +20,7 @@ import { reviewProjectSubmission } from "@/server/services/projects";
 import { clearSettingsCache, isHardTierEnabled, setSetting } from "@/server/services/settings";
 import { reviewTaskSubmission } from "@/server/services/tasks";
 import { issueStaffInvitation } from "@/server/services/staff-invitations";
+import { completeAmbassadorProgram, reviewAmbassadorApplication } from "@/server/services/ambassadors";
 
 async function ctx(permission: string) {
   const staff = await requireStaff(permission);
@@ -75,6 +76,27 @@ export async function setStudentStatusAction(_: ActionState, form: FormData): Pr
     revalidatePath("/admin/students");
     revalidatePath(`/admin/students/${userId}`);
     return status === "SUSPENDED" ? "Student suspended and signed out." : "Student reactivated.";
+  });
+}
+
+export async function reviewAmbassadorAction(_: ActionState, form: FormData): Promise<ActionState> {
+  return runAction(async () => {
+    const { actor } = await ctx("students.manage");
+    const decision = z.enum(["APPROVED", "REJECTED"]).parse(str(form, "decision"));
+    await reviewAmbassadorApplication(actor, z.string().uuid().parse(str(form, "applicationId")), decision, str(form, "reason"));
+    revalidatePath("/admin/ambassadors");
+    revalidatePath("/student/ambassador");
+    redirect("/admin/ambassadors?flash=ambassador_reviewed");
+  });
+}
+
+export async function completeAmbassadorAction(_: ActionState, form: FormData): Promise<ActionState> {
+  return runAction(async () => {
+    const { actor } = await ctx("students.manage");
+    await completeAmbassadorProgram(actor, z.string().uuid().parse(str(form, "applicationId")));
+    revalidatePath("/admin/ambassadors");
+    revalidatePath("/student/ambassador");
+    redirect("/admin/ambassadors?flash=ambassador_completed");
   });
 }
 

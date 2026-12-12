@@ -6,6 +6,7 @@ export const ADMIN_NAV: ReadonlyArray<{ key: string; label: string; href: string
   { key: "applications", label: "Applications", href: "/admin/applications", permission: "applications.review" },
   { key: "submissions", label: "Submissions", href: "/admin/submissions", permission: "tasks.review" },
   { key: "certificates", label: "Certificates", href: "/admin/certificates", permission: "certificates.issue" },
+  { key: "ambassadors", label: "Ambassadors", href: "/admin/ambassadors", permission: "students.manage" },
   { key: "programs", label: "Internships", href: "/admin/programs", permission: "programs.manage" },
   { key: "tasks", label: "Tasks", href: "/admin/tasks", permission: "tasks.manage" },
   { key: "projects", label: "Projects", href: "/admin/projects", permission: "projects.manage" },

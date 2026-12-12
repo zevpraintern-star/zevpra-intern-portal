@@ -17,6 +17,7 @@ import { selectProject, submitProject } from "@/server/services/projects";
 import { submitTask } from "@/server/services/tasks";
 import { markAllRead, markRead } from "@/server/services/notifications";
 import { audit } from "@/server/services/audit";
+import { applyForAmbassador } from "@/server/services/ambassadors";
 
 async function context(operation: string) {
   const student = await requireStudent();
@@ -41,6 +42,15 @@ export async function withdrawAction(_: ActionState, form: FormData): Promise<Ac
     await withdrawApplication(student.userId, str(form, "applicationId") ?? "");
     revalidatePath("/student", "layout");
     return "Application withdrawn.";
+  });
+}
+
+export async function applyAmbassadorAction(_: ActionState, form: FormData): Promise<ActionState> {
+  return runAction(async () => {
+    const { student, actor } = await context("ambassador.apply");
+    await applyForAmbassador(student.userId, str(form, "motivation"), bool(form, "termsAccepted"), actor);
+    revalidatePath("/student/ambassador");
+    return "Ambassador application submitted for admin review.";
   });
 }
 

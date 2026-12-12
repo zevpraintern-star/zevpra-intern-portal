@@ -16,6 +16,7 @@ import { normalizeTemplateKey, selectCertificateTemplate, type CertificateTempla
 import type { DifficultyLevel } from "@/generated/prisma/enums";
 import { enqueueJob, kickJobs } from "@/server/jobs/queue";
 import { approvedTaskMarks, scoreBreakdown } from "@/server/services/scoring";
+import { queueAmbassadorEligibilityEmail } from "@/server/services/ambassadors";
 
 export type { CertificateTemplateKey };
 
@@ -305,6 +306,9 @@ export async function releaseFreeCertificate(applicationId: string, actor: Actor
   const released = await prisma.certificate.findUniqueOrThrow({ where: { id: result.certificate.id } });
   if (result.released && released.status === "GENERATED") {
     await audit(actor, "CERTIFICATE_GENERATED", "Certificate", released.id, { releasedByAdmin: true, free: true });
+    await queueAmbassadorEligibilityEmail(released.studentId).catch((error) => {
+      logger.warn("[ambassador] eligibility email queue failed after certificate release", { error: error instanceof Error ? error.message : "unknown" });
+    });
   }
   return released;
 }
@@ -355,6 +359,9 @@ export async function generateCertificate(certificateRowId: string, options: { f
       userId: cert.student.id, email: cert.student.email, recipientName: cert.student.name ?? "Student", type: "CERTIFICATE_ISSUED",
       title: "Your certificate is ready", body: `Certificate ${cert.certificateId} is available to view and download.`, link: "/student/certificate",
       templateKey: "certificate_issued", variables: { certificateId: cert.certificateId, verificationUrl: cert.verificationUrl },
+    });
+    await queueAmbassadorEligibilityEmail(cert.student.id).catch((error) => {
+      logger.warn("[ambassador] eligibility email queue failed after certificate generation", { error: error instanceof Error ? error.message : "unknown" });
     });
   }
 }

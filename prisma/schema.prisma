@@ -147,6 +147,13 @@ enum CertificateStatus {
   REVOKED
 }
 
+enum AmbassadorApplicationStatus {
+  PENDING
+  APPROVED
+  REJECTED
+  COMPLETED
+}
+
 enum NotificationType {
   APPLICATION_SUBMITTED
   APPLICATION_APPROVED
@@ -357,6 +364,9 @@ model User {
   updatedSettings            AppSetting[]              @relation("SettingUpdatedBy")
   createdCertificateTemplates CertificateTemplate[]   @relation("CertificateTemplateCreator")
   updatedEmailTemplates      EmailTemplate[]           @relation("EmailTemplateUpdatedBy")
+  ambassadorApplication      AmbassadorApplication?   @relation("AmbassadorStudent")
+  reviewedAmbassadorApplications AmbassadorApplication[] @relation("AmbassadorReviewer")
+  ambassadorCertificates     AmbassadorCertificate[]  @relation("AmbassadorCertificateStudent")
 
   @@index([status])
   @@index([createdAt])
@@ -1133,6 +1143,56 @@ model CertificateTemplate {
   @@unique([name, version])
   @@index([isActive])
   @@map("certificate_templates")
+}
+
+// ---------------------------------------------------------------------------
+// Student campus ambassador programme
+// ---------------------------------------------------------------------------
+
+/// A student may apply once they have five generated internship certificates.
+/// Approval starts a fixed two-month volunteer ambassador term.
+model AmbassadorApplication {
+  id              String                     @id @default(uuid(7)) @db.Uuid
+  studentId       String                     @unique @map("student_id") @db.Uuid
+  status          AmbassadorApplicationStatus @default(PENDING)
+  motivation      String?                    @db.Text
+  termsVersion    String                     @default("2026-12") @map("terms_version") @db.VarChar(30)
+  termsAcceptedAt DateTime                   @map("terms_accepted_at") @db.Timestamptz(3)
+  appliedAt       DateTime                   @default(now()) @map("applied_at") @db.Timestamptz(3)
+  reviewedById    String?                    @map("reviewed_by_id") @db.Uuid
+  reviewedAt      DateTime?                  @map("reviewed_at") @db.Timestamptz(3)
+  rejectionReason String?                    @map("rejection_reason") @db.VarChar(1000)
+  startDate       DateTime?                  @map("start_date") @db.Timestamptz(3)
+  endDate         DateTime?                  @map("end_date") @db.Timestamptz(3)
+  completedAt     DateTime?                  @map("completed_at") @db.Timestamptz(3)
+  createdAt       DateTime                   @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt       DateTime                   @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  student         User                       @relation("AmbassadorStudent", fields: [studentId], references: [id], onDelete: Cascade)
+  reviewedBy      User?                      @relation("AmbassadorReviewer", fields: [reviewedById], references: [id], onDelete: SetNull)
+  certificate     AmbassadorCertificate?
+
+  @@index([status, appliedAt])
+  @@map("ambassador_applications")
+}
+
+/// Appreciation record issued after the two-month ambassador term is completed.
+model AmbassadorCertificate {
+  id             String               @id @default(uuid(7)) @db.Uuid
+  certificateId  String               @unique @map("certificate_id") @db.VarChar(40)
+  applicationId  String               @unique @map("application_id") @db.Uuid
+  studentId      String               @map("student_id") @db.Uuid
+  programMonths  Int                  @default(2) @map("program_months")
+  startDate      DateTime             @map("start_date") @db.Timestamptz(3)
+  endDate        DateTime             @map("end_date") @db.Timestamptz(3)
+  issueDate      DateTime             @default(now()) @map("issue_date") @db.Timestamptz(3)
+  createdAt      DateTime             @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  application    AmbassadorApplication @relation(fields: [applicationId], references: [id], onDelete: Cascade)
+  student       User                  @relation("AmbassadorCertificateStudent", fields: [studentId], references: [id], onDelete: Cascade)
+
+  @@index([studentId, issueDate])
+  @@map("ambassador_certificates")
 }
 
 // ---------------------------------------------------------------------------
