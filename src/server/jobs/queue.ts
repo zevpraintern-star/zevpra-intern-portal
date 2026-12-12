@@ -22,17 +22,28 @@ export async function enqueueJob(
     const existing = await db.backgroundJob.findUnique({ where: { dedupeKey: options.dedupeKey }, select: { id: true } });
     if (existing) return existing.id;
   }
-  const job = await db.backgroundJob.create({
-    data: {
-      type,
-      payload,
-      dedupeKey: options.dedupeKey,
-      runAt: options.runAt ?? new Date(),
-      priority: options.priority ?? 0,
-      maxAttempts: options.maxAttempts ?? 3,
-    },
-    select: { id: true },
-  });
+  let job;
+  try {
+    job = await db.backgroundJob.create({
+      data: {
+        type,
+        payload,
+        dedupeKey: options.dedupeKey,
+        runAt: options.runAt ?? new Date(),
+        priority: options.priority ?? 0,
+        maxAttempts: options.maxAttempts ?? 3,
+      },
+      select: { id: true },
+    });
+  } catch (error) {
+    // Two cron/worker processes can pass the read above at the same time. The
+    // unique constraint is the final idempotency guard in that case.
+    if (options.dedupeKey && (error as { code?: string }).code === "P2002") {
+      const existing = await db.backgroundJob.findUnique({ where: { dedupeKey: options.dedupeKey }, select: { id: true } });
+      if (existing) return existing.id;
+    }
+    throw error;
+  }
   return job.id;
 }
 

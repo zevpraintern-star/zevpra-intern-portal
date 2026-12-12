@@ -101,6 +101,19 @@ export const FALLBACK_EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> =
     ], "Open your work"),
     bodyText: "Your {{itemType}} {{itemTitle}} is due at {{dueAt}}. Submit before the deadline to avoid a 10% deduction from this item's maximum marks: {{actionUrl}}",
   },
+  internship_inactivity_reminder: {
+    key: "internship_inactivity_reminder",
+    name: "Internship inactivity reminder",
+    subject: "Action needed: start your {{programTitle}} internship",
+    bodyHtml: shell("Your internship needs your attention", [
+      "Hello {{recipientName}},",
+      "You registered for <strong>{{programTitle}}</strong>, but we have not recorded any task or project activity yet.",
+      "Please start your internship now. Your deadline is {{deadline}} and it is approaching.",
+      "Work submitted after the deadline may receive reduced marks (10% of the applicable maximum marks).",
+      "If you have a valid reason for not starting, please contact our support team at <a href=\"mailto:{{supportEmail}}\">{{supportEmail}}</a>.",
+    ], "Start my internship"),
+    bodyText: "You registered for {{programTitle}}, but we have not recorded any task or project activity yet. Please start now. Your deadline is {{deadline}} and it is approaching. Work submitted after the deadline may receive reduced marks (10% of the applicable maximum marks). If you have a valid reason, contact {{supportEmail}}. Start: {{actionUrl}}",
+  },
   welcome: {
     key: "welcome",
     name: "Welcome",

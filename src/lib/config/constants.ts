@@ -199,6 +199,7 @@ export const ESSENTIAL_EMAIL_TEMPLATES = new Set<string>([
   // Security
   "security_alert",
   "deadline_reminder",
+  "internship_inactivity_reminder",
 ]);
 
 export function isEssentialEmailTemplate(templateKey: string): boolean {
