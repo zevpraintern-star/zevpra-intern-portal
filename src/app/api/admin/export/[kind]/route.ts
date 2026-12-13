@@ -11,7 +11,6 @@ const KINDS = {
   students: "students.export",
   applications: "students.export",
   certificates: "certificates.issue",
-  payments: "payments.view",
 } as const;
 type Kind = keyof typeof KINDS;
 
@@ -58,11 +57,6 @@ export const GET = route<{ params: Promise<{ kind: string }> }>(async (req, ctx,
           const certs = await prisma.certificate.findMany({ take: PAGINATION.maxExportRows, orderBy: { createdAt: "desc" } });
           for (const c of certs) push(csvRow([c.certificateId, c.snapshotStudentName, c.snapshotProgramTitle, c.snapshotDomainName, c.status, c.issueDate]));
           rows = certs.length;
-        } else {
-          push(csvRow(["Student", "Email", "Program", "Amount", "Currency", "UTR", "Status", "Submitted", "Reviewed"]));
-          const pays = await prisma.paymentRequest.findMany({ take: PAGINATION.maxExportRows, orderBy: { createdAt: "desc" }, include: { student: { select: { name: true, email: true } }, program: { select: { title: true } } } });
-          for (const p of pays) push(csvRow([p.student.name, p.student.email, p.program.title, Number(p.amount), p.currency, p.utr, p.status, p.submittedAt, p.reviewedAt]));
-          rows = pays.length;
         }
         controller.close();
       } catch (error) {

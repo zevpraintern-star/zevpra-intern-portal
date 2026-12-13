@@ -9,11 +9,10 @@ import { uuidSchema } from "@/lib/validation/common";
 import { createSignedDownloadUrl } from "@/lib/storage/storage-service";
 
 const STAFF_PERMISSION: Record<string, string> = {
-  PAYMENT_SCREENSHOT: "payments.view",
   TASK_SUBMISSION: "tasks.review",
   PROJECT_FILE: "projects.review",
   PROJECT_SCREENSHOT: "projects.review",
-  CERTIFICATE_PDF: "payments.view",
+  CERTIFICATE_PDF: "certificates.issue",
   RESUME: "students.view",
   AVATAR: "students.view",
   CERTIFICATE_TEMPLATE: "settings.manage",

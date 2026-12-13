@@ -13,8 +13,6 @@ import { saveUpload, validateUpload, type FilePurpose } from "@/lib/storage/stor
 import { securityEvent } from "@/server/services/audit";
 import { enqueueJob, kickJobs } from "@/server/jobs/queue";
 
-// Certificate payments are retired, so the upload endpoint accepts no new files.
-// Existing private files remain available to authorized administrators.
 const STUDENT_PURPOSES: FilePurpose[] = [];
 const STAFF_PURPOSES: Partial<Record<FilePurpose, string>> = {};
 
@@ -50,12 +48,6 @@ export const POST = route(async (req, _ctx, meta) => {
 
   const body = Buffer.from(await file.arrayBuffer());
   const { extension } = validateUpload({ originalName: file.name, mimeType: file.type, sizeBytes: body.byteLength });
-
-  // Payment screenshots are compressed in the browser before upload; the server still
-  // enforces a hard cap so an uncompressed/forged upload can never slip through.
-  if (purpose === "PAYMENT_SCREENSHOT" && body.byteLength > env.MAX_PAYMENT_SCREENSHOT_KB * 1024) {
-    throw new PayloadTooLargeError(`Payment screenshots must be ${env.MAX_PAYMENT_SCREENSHOT_KB} KB or smaller.`);
-  }
 
   // The declared type and extension are attacker-controlled: trust only the bytes.
   const sniffed = sniffMime(body);

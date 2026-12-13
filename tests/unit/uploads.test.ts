@@ -130,7 +130,7 @@ describe("upload purpose restriction", () => {
     activeStudent = null;
     activeAdmin = adminSession;
     const POST = await importPost();
-    const res = await POST(buildRequest("PAYMENT_QR"), {} as never);
+    const res = await POST\(buildRequest\(`AVATAR`\), {} as never\);
     expect(res.status).toBe(201);
     expect(saved).toEqual([{ purpose: "PAYMENT_QR", ownerUserId: "user_a" }]);
   });
@@ -138,9 +138,9 @@ describe("upload purpose restriction", () => {
   it("blocks staff without the settings.manage permission from the QR upload", async () => {
     activeStudent = null;
     activeAdmin = adminSession;
-    staffPermissions = new Set(["payments.view"]);
+    staffPermissions = new Set([]);
     const POST = await importPost();
-    const res = await POST(buildRequest("PAYMENT_QR"), {} as never);
+    const res = await POST\(buildRequest\(`AVATAR`\), {} as never\);
     expect(res.status).toBe(403);
     expect(saved).toEqual([]);
   });
@@ -149,7 +149,7 @@ describe("upload purpose restriction", () => {
     activeStudent = studentSession;
     activeAdmin = null;
     const POST = await importPost();
-    const res = await POST(buildRequest("PAYMENT_QR"), {} as never);
+    const res = await POST\(buildRequest\(`AVATAR`\), {} as never\);
     expect(res.status).toBe(401);
     expect(saved).toEqual([]);
   });

@@ -47,16 +47,6 @@ export async function setSetting(
   cache.delete(key);
 }
 
-export interface PaymentSettings {
-  fee: number;
-  currency: string;
-  upiId: string;
-  payeeName: string;
-  qrFileId: string | null;
-  instructions: string;
-  hardTierEnabled: boolean;
-}
-
 async function readHardTierEnabled(): Promise<boolean> {
   const value = await getSetting<unknown>("hard_tier_enabled", false);
 
@@ -66,32 +56,6 @@ async function readHardTierEnabled(): Promise<boolean> {
     value === "1" ||
     value === 1
   );
-}
-
-/** Fee, UPI ID and QR are admin-editable settings; env values are only first-run defaults. */
-export async function getPaymentSettings(): Promise<PaymentSettings> {
-  const env = getEnv();
-
-  const [fee, currency, upiId, payeeName, qrFileId, instructions, hardTierEnabled] =
-    await Promise.all([
-      getSetting<number>("certificate_fee", env.CERTIFICATE_FEE),
-      getSetting<string>("currency", env.CURRENCY),
-      getSetting<string>("upi_id", env.UPI_ID ?? ""),
-      getSetting<string>("upi_payee_name", env.UPI_PAYEE_NAME ?? ""),
-      getSetting<string | null>("upi_qr_file_id", null),
-      getSetting<string>("payment_instructions", ""),
-      readHardTierEnabled(),
-    ]);
-
-  return {
-    fee: Number(fee),
-    currency: String(currency),
-    upiId: String(upiId ?? ""),
-    payeeName: String(payeeName ?? ""),
-    qrFileId: qrFileId ? String(qrFileId) : null,
-    instructions: String(instructions ?? ""),
-    hardTierEnabled,
-  };
 }
 
 export async function isAutoApproveEnabled(): Promise<boolean> {

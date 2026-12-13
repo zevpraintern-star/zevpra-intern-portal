@@ -11,8 +11,8 @@ import { PayloadTooLargeError, UnsupportedMediaTypeError } from "../api/errors";
 /**
  * Private object storage abstraction.
  *
- * Every uploaded document (resume, project file, payment screenshot, certificate
- * PDF, UPI QR code) lives in private storage. Nothing is ever served from a public
+ * Every uploaded document (resume, certificate PDF, UPI QR code) lives in private
+ * storage. Nothing is ever served from a public
  * path: a caller must pass an authorization check and then receive a short-lived
  * signed URL. See docs/SECURITY.md -> "File handling".
  *
@@ -24,7 +24,6 @@ import { PayloadTooLargeError, UnsupportedMediaTypeError } from "../api/errors";
 
 export type FilePurpose =
   | "RESUME"
-  | "PAYMENT_SCREENSHOT"
   | "TASK_SUBMISSION"
   | "PROJECT_FILE"
   | "PROJECT_SCREENSHOT"
@@ -35,7 +34,6 @@ export type FilePurpose =
 
 const PURPOSE_PREFIX: Record<FilePurpose, string> = {
   RESUME: "resumes",
-  PAYMENT_SCREENSHOT: "payment-screenshots",
   TASK_SUBMISSION: "task-submissions",
   PROJECT_FILE: "project-files",
   PROJECT_SCREENSHOT: "project-screenshots",

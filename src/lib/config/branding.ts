@@ -28,9 +28,6 @@ export interface BrandingConfig {
   contactEmail: string;
   primaryColor: string;
   secondaryColor: string;
-  /** Optional certificate fee label helper values. */
-  certificateFee: number;
-  currency: string;
   /** Social links are only rendered when configured. */
   socialLinks: {
     linkedin?: string;
@@ -55,8 +52,6 @@ export function getBranding(): BrandingConfig {
     contactEmail: env.CONTACT_EMAIL ?? env.SUPPORT_EMAIL,
     primaryColor: env.PRIMARY_COLOR,
     secondaryColor: env.SECONDARY_COLOR,
-    certificateFee: env.CERTIFICATE_FEE,
-    currency: env.CURRENCY,
     socialLinks: {},
   };
 }
@@ -93,8 +88,6 @@ export function interpolateBrandTokens(
     companyShortName: branding.companyShortName,
     companyDomain: branding.domain,
     supportEmail: branding.supportEmail,
-    certificateFee: branding.certificateFee,
-    currency: branding.currency,
     ...extraTokens,
   };
 

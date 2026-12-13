@@ -173,11 +173,6 @@ export const GITHUB = {
   repoUrlPattern: /^https:\/\/(www\.)?github\.com\/[A-Za-z0-9_.-]{1,39}\/[A-Za-z0-9_.-]{1,100}(\/)?$/,
 } as const;
 
-/** UTR (UPI transaction reference) format used by Indian banks/NPCI. */
-export const UTR = {
-  pattern: /^[A-Za-z0-9]{8,30}$/,
-} as const;
-
 /**
  * Email categories the platform treats as essential. When the `email_essential_only`
  * setting is on (the default), ONLY these templates are emailed; every other event is
@@ -194,8 +189,6 @@ export const ESSENTIAL_EMAIL_TEMPLATES = new Set<string>([
   "application_rejected",
   // Certificate journey
   "certificate_eligible",
-  "payment_approved",
-  "payment_rejected",
   "certificate_issued",
   // Security
   "security_alert",

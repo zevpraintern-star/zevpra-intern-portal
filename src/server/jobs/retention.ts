@@ -1,5 +1,4 @@
 import { getPrisma } from "@/lib/db/prisma";
-import { getStorageProvider } from "@/lib/storage/storage-service";
 
 /** One day in milliseconds. Retention thresholds are whole-day deltas, so all
   * comparisons use wall-clock time rather than an ever-increasing monotonic clock. */
@@ -50,28 +49,6 @@ export async function runRetention(prisma = getPrisma()): Promise<RetentionEntry
     const result = await policy.run(prisma, cutOff(policy.days));
     record(policy.table, result.count);
   }
-
-  // Payment screenshots: delete 30 days after the payment DECISION, not after the
-  // upload. A screenshot is only removable once its PaymentRequest has been decided
-  // (reviewedAt is set), so screenshots for payments still under review are kept.
-  // Mirror the deleteFileAsset convention: soft-delete the registry row, then remove
-  // the object from storage.
-  const decisionCutoff = cutOff(30);
-  const decidedScreenshots = await prisma.paymentScreenshot.findMany({
-    where: {
-      paymentRequest: { reviewedAt: { not: null, lt: decisionCutoff } },
-    },
-    select: { fileId: true, file: { select: { storageKey: true } } },
-  });
-
-  for (const shot of decidedScreenshots) {
-    await prisma.fileAsset.update({
-      where: { id: shot.fileId },
-      data: { deletedAt: new Date() },
-    });
-    await getStorageProvider().remove(shot.file.storageKey);
-  }
-  record("file_assets", decidedScreenshots.length);
 
   return results;
 }

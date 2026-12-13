@@ -207,10 +207,10 @@ export const rateLimits = {
   paymentProof(identifier: string): RateLimitRule {
     const env = getEnv();
     return {
-      name: "payment-proof",
+      name: "payment",
       identifier,
-      limit: env.RL_PAYMENT_PROOF_LIMIT,
-      windowSeconds: env.RL_PAYMENT_PROOF_WINDOW_MINUTES * 60,
+      limit: env.RL_CONTACT_LIMIT,
+      windowSeconds: env.RL_CONTACT_WINDOW_MINUTES * 60,
     };
   },
   contact(identifier: string): RateLimitRule {

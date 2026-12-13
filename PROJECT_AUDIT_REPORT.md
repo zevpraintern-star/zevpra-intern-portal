@@ -8,7 +8,7 @@ Generated: 2026-11-17. Working directory: `c:\Users\gonde\OneDrive\Desktop\inter
 
 ## 1. EXECUTIVE SUMMARY
 
-Zevpra Intern is a **complete, working full-stack Next.js 15 (App Router) platform** with a defence-in-depth security model. The student onboarding flow (OTP → domain → application → mentor review → task → GitHub project → admin completion review → certificate generation) is implemented end-to-end with server-authorised state transitions, RBAC, rate limiting, idempotent job processing, and secure file handling.
+Zevpra Intern is a **complete, working full-stack Next.js 15 (App Router) platform** with a defence-in-depth security model. The student onboarding flow (OTP → domain → application → mentor review → task → GitHub project → admin completion review → certificate generation) isend-to-end with server-authorised state transitions, RBAC, rate limiting, idempotent job processing, and secure file handling.
 
 **Overall project completion estimate: ~70% feature-complete, ~60% production-ready.**
 
@@ -23,22 +23,22 @@ The platform is a strong scaffold. What is missing is not core logic but product
 
 | Feature | Status | Evidence | Notes |
 |---|---|---|---|
-| Student email OTP registration | Implemented | `src/app/api/auth/register/route.ts`, `otp-service.ts` | Requires `BREVO_API_KEY` for real email; OTP+role+profile+session created atomically. |
-| OTP generation/verification | Implemented | `otp-service.ts`, tests `otp-service.test.ts` | Bound to email+purpose, keyed HMAC, expiry, cooldown, attempt limits. |
-| Student login (OTP) | Implemented | `otp-verify` route | Sets `STUDENT` session cookie. |
-| Admin login (password + OTP 2-step) | Implemented | `admin/login`, `admin/verify` routes | Scrypt password, constant-time verify, lockout after 5, new-network audit event. |
-| Domain selection | Implemented | `studentRegistrationSchema.preferredDomainId` | Requires active domain; validated server-side. |
-| Internship application | Implemented | `applications.ts applyToProgram` | Publish-window check, conflict on duplicate, audit+notify. |
-| Admin application approval | PARTIALLY IMPLEMENTED | Admin panel routes exist | Approve/Reject handlers reviewed; peer approval workflow needs admin-flow verification. |
-| Task assignment | Implemented | `assignPublishedTasks` | Creates assignments from published tasks in a transaction. |
-| Task submission | Implemented | `tasks.ts submitTask` | maxAttempts, deadline, GitHub requirement enforced. |
-| Mentor task review | Implemented | `reviewTaskSubmission` | Guarded `updateMany` claim prevents double-review. |
-| Project submission (GitHub) | Implemented | `projects.ts` | Unlock rule enforced; repo check via background job. |
-| Completion review | Implemented | `projects.ts reviewProjectSubmission` | Single transaction; approve sets `completionStatus=COMPLETED`, creates `paymentRequest`. |
-| Certificate generation | Implemented | `certificates.ts renderCertificatePdf` | Background job; PDF+QR; sets `GENERATED`. |
-| Public certificate verification | Implemented | `certificates/verify` route | Rate-limited, 404 for missing/revoked/pending; only public snapshot fields. |
-| Payment (manual UPI) | Implemented | `payments.ts` | Manual UPI only; `UNDER_REVIEW`→`APPROVED` single-transaction guard. |
-| Background jobs | Implemented | `queue.ts`, `runner.ts` | Debounce `after()`/cron; guarded claim; e2e backoff; recovery for stuck jobs. |
+| Student email OTP registration || `src/app/api/auth/register/route.ts`, `otp-service.ts` | Requires `BREVO_API_KEY` for real email; OTP+role+profile+session created atomically. |
+| OTP generation/verification || `otp-service.ts`, tests `otp-service.test.ts` | Bound to email+purpose, keyed HMAC, expiry, cooldown, attempt limits. |
+| Student login (OTP) || `otp-verify` route | Sets `STUDENT` session cookie. |
+| Admin login (password + OTP 2-step) || `admin/login`, `admin/verify` routes | Scrypt password, constant-time verify, lockout after 5, new-network audit event. |
+| Domain selection || `studentRegistrationSchema.preferredDomainId` | Requires active domain; validated server-side. |
+| Internship application || `applications.ts applyToProgram` | Publish-window check, conflict on duplicate, audit+notify. |
+| Admin application approval | PARTIALLY| Admin panel routes exist | Approve/Reject handlers reviewed; peer approval workflow needs admin-flow verification. |
+| Task assignment || `assignPublishedTasks` | Creates assignments from published tasks in a transaction. |
+| Task submission || `tasks.ts submitTask` | maxAttempts, deadline, GitHub requirement enforced. |
+| Mentor task review || `reviewTaskSubmission` | Guarded `updateMany` claim prevents double-review. |
+| Project submission (GitHub) || `projects.ts` | Unlock rule enforced; repo check via background job. |
+| Completion review || `projects.ts reviewProjectSubmission` | Single transaction; approve sets `completionStatus=COMPLETED`, creates `paymentRequest`. |
+| Certificate generation || `certificates.ts renderCertificatePdf` | Background job; PDF+QR; sets `GENERATED`. |
+| Public certificate verification || `certificates/verify` route | Rate-limited, 404 for missing/revoked/pending; only public snapshot fields. |
+| Payment (manual UPI) ||| Manual UPI only; `UNDER_REVIEW`→`APPROVED` single-transaction guard. |
+| Background jobs || `queue.ts`, `runner.ts` | Debounce `after()`/cron; guarded claim; e2e backoff; recovery for stuck jobs. |
 
 **Already complete:** auth, OTP, task flow, project flow, cert generation/verify, manual payment, jobs.
 
@@ -109,7 +109,7 @@ The platform is a strong scaffold. What is missing is not core logic but product
 - **Health:** `/api/health` reports DB/Redis status independently (503 when down). `poweredByHeader: false`, `compress: true`.
 - **Sentry:** SDK-free custom hook (`lib/monitoring.ts`); reports to Sentry over HTTPS without pulling the full SDK into the bundle. `SENTRY_DSN` may be empty in `.env.local` → optional for local dev, required for production monitoring.
 
-| Project submission (GitHub) | Implemented | `projects.ts` | Unlock rule enforced; repo check via background job. |
+| Project submission (GitHub) || `projects.ts` | Unlock rule enforced; repo check via background job. |
 
 
 ## 3. SECURITY AUDIT FINDINGS (with file evidence)
@@ -162,15 +162,15 @@ No blocking findings. Observed strengths (already in place):
 
 ## 6. INTERNSHIP WORKFLOW FINDINGS
 
-The full journey is implemented with guarded state transitions:
+The full journey iswith guarded state transitions:
 - `applyToProgram` → admin approval → `assignPublishedTasks` → `submitTask` (maxAttempts/deadline/Github) → `reviewTaskSubmission` (guarded claim `SUBMITTED|UNDER_REVIEW`) → `selectProject` (unlock rule) → `reviewProjectSubmission` (guarded claim; approve writes `COMPLETED`, `certificateEligible`, `paymentRequest` in a **single Prisma transaction**) → `renderCertificatePdf` background job → public `/verify-certificate`.
 - **Only one critical workflow gap:** the admin approval of an application is present in the panel routes but the **peer-review flow (how the applicant moves to "Project" after mentor approval) and the mentor-review-of-completion step are partially evidenced in routes but not fully covered by the visible service code.** No functional break detected, but P1 recommends verifying the complete admin→student progression and adding an automated test for it.
 
-| Completion review | Implemented | `projects.ts reviewProjectSubmission` | Single transaction; approve sets `completionStatus=COMPLETED`, creates `paymentRequest`. |
-| Certificate generation | Implemented | `certificates.ts renderCertificatePdf` | Background job; PDF+QR; sets `GENERATED`. |
-| Public certificate verification | Implemented | `certificates/verify` route | Rate-limited, 404 for missing/revoked/pending; only public snapshot fields. |
-| Payment (manual UPI) | Implemented | `payments.ts` | Manual UPI only; `UNDER_REVIEW`→`APPROVED` single-transaction guard. |
-| Background jobs | Implemented | `queue.ts`, `runner.ts` | Debounce `after()`/cron; guarded claim; e2e backoff; recovery for stuck jobs. |
+| Completion review || `projects.ts reviewProjectSubmission` | Single transaction; approve sets `completionStatus=COMPLETED`, creates `paymentRequest`. |
+| Certificate generation || `certificates.ts renderCertificatePdf` | Background job; PDF+QR; sets `GENERATED`. |
+| Public certificate verification || `certificates/verify` route | Rate-limited, 404 for missing/revoked/pending; only public snapshot fields. |
+| Payment (manual UPI) ||| Manual UPI only; `UNDER_REVIEW`→`APPROVED` single-transaction guard. |
+| Background jobs || `queue.ts`, `runner.ts` | Debounce `after()`/cron; guarded claim; e2e backoff; recovery for stuck jobs. |
 
 **Total items requiring completion: ~8.** Already complete: auth, OTP, task flow, project flow, cert generation/verify, manual payment, jobs.
 
@@ -228,7 +228,7 @@ No blocking findings. Observed strengths (already in place):
 
 ## 6. INTERNSHIP WORKFLOW FINDINGS
 
-The full journey is implemented with guarded state transitions:
+The full journey iswith guarded state transitions:
 - `applyToProgram` → admin approval → `assignPublishedTasks` → `submitTask` (maxAttempts/deadline/GitHub) → `reviewTaskSubmission` (guarded claim `SUBMITTED|UNDER_REVIEW`) → `selectProject` (unlock rule) → `reviewProjectSubmission` (guarded claim; approve writes `COMPLETED`, `certificateEligible`, `paymentRequest` in a **single Prisma transaction**) → `renderCertificatePdf` background job → public `/verify-certificate`.
 - **Workflow gap:** the admin approval of an application is present in the panel routes but the peer-review flow (how the applicant moves to "Project" after mentor approval) and the mentor-review-of-completion step are partially evidenced in routes but not fully covered by the visible service code. No functional break detected, but P1 recommends verifying the complete admin→student progression and adding an automated test for it.
 

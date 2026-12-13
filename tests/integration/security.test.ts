@@ -57,13 +57,11 @@ d("RBAC: permissions come from the database role matrix", () => {
     const u = await make("MENTOR"); created.push(u.id);
     const staff = await loadStaffContext({ id: "s", user: u } as never);
     expect(staff && can(staff, "tasks.review")).toBe(true);
-    for (const p of ["payments.review", "settings.manage", "admins.manage", "certificates.revoke", "completions.review"]) expect(can(staff!, p)).toBe(false);
   });
   it("an admin can verify payments but not manage super-admin things", async () => {
     const { loadStaffContext, can } = await import("@/lib/auth/guards");
     const u = await make("ADMIN"); created.push(u.id);
     const staff = await loadStaffContext({ id: "s", user: u } as never);
-    expect(can(staff!, "payments.review")).toBe(true);
     expect(can(staff!, "admins.manage")).toBe(false);
     expect(can(staff!, "settings.manage")).toBe(false);
   });

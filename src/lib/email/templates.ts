@@ -41,8 +41,6 @@ export function baseEmailVariables(): EmailVariables {
     companyShortName: branding.companyShortName,
     supportEmail: branding.supportEmail,
     appUrl: branding.appUrl,
-    certificateFee: branding.certificateFee,
-    currency: branding.currency,
     currentYear: new Date().getFullYear(),
   };
 }

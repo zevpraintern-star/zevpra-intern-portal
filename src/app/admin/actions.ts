@@ -15,7 +15,6 @@ import { slugify } from "@/lib/utils/text";
 import { audit } from "@/server/services/audit";
 import { assignTaskToEnrolled, decideApplication } from "@/server/services/applications";
 import { regenerateCertificatePdf, releaseFreeCertificate, revokeCertificate } from "@/server/services/certificates";
-import { reviewPayment } from "@/server/services/payments";
 import { reviewProjectSubmission } from "@/server/services/projects";
 import { clearSettingsCache, isHardTierEnabled, setSetting } from "@/server/services/settings";
 import { reviewTaskSubmission } from "@/server/services/tasks";
@@ -301,15 +300,6 @@ export async function reviewProjectAction(_: ActionState, form: FormData): Promi
     await reviewProjectSubmission(actor, { submissionId: str(form, "submissionId") as string, decision: decision as "APPROVED", feedback: str(form, "feedback") as string, score: num(form, "score") } as never);
     revalidatePath("/admin", "layout");
     redirect(`/admin/submissions?flash=${decision === "APPROVED" ? "project_approved" : "project_reviewed"}`);
-  });
-}
-
-export async function reviewPaymentAction(_: ActionState, form: FormData): Promise<ActionState> {
-  return runAction(async () => {
-    const { actor } = await ctx("payments.review");
-    const result = await reviewPayment(actor, { paymentRequestId: str(form, "paymentRequestId") as string, decision: str(form, "decision") as "APPROVED", reason: str(form, "reason") } as never);
-    revalidatePath("/admin", "layout");
-    redirect(`/admin/payments?flash=${result.certificateId ? "payment_approved" : "payment_rejected"}`);
   });
 }
 

@@ -64,3 +64,4 @@ Thumbs.db
 
 # Local mail catcher (Mailpit binary) for development email
 /.mailpit/
+.env*

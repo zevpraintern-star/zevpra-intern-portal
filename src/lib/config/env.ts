@@ -105,8 +105,6 @@ export const envSchema = z
     RL_ADMIN_LOGIN_WINDOW_MINUTES: positiveInt(15),
     RL_CERTIFICATE_VERIFY_LIMIT: positiveInt(30),
     RL_CERTIFICATE_VERIFY_WINDOW_MINUTES: positiveInt(1),
-    RL_PAYMENT_PROOF_LIMIT: positiveInt(5),
-    RL_PAYMENT_PROOF_WINDOW_MINUTES: positiveInt(60),
     RL_CONTACT_LIMIT: positiveInt(5),
     RL_CONTACT_WINDOW_MINUTES: positiveInt(60),
     RL_UPLOAD_LIMIT: positiveInt(20),
@@ -134,14 +132,6 @@ export const envSchema = z
     STORAGE_FORCE_PATH_STYLE: booleanish(true),
     SIGNED_URL_TTL_SECONDS: positiveInt(300),
     MAX_UPLOAD_SIZE_MB: positiveInt(5),
-    MAX_PAYMENT_SCREENSHOT_KB: positiveInt(300),
-
-    // Payments (manual UPI) ---------------------------------------------------
-    UPI_ID: optionalString,
-    UPI_PAYEE_NAME: optionalString,
-    CERTIFICATE_FEE: positiveInt(50),
-    CURRENCY: z.preprocess(emptyToUndefined, z.string().trim().length(3).default("INR")),
-    PAYMENT_UPI_QR_STORAGE_KEY: optionalString,
 
     // Security / monitoring ---------------------------------------------------
     TURNSTILE_ENABLED: booleanish(false),

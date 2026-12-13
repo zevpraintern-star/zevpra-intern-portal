@@ -24,7 +24,7 @@ Copy `.env.example`. The app **refuses to start in production** if these are wro
 
 Also set `APP_URL`, `COMPANY_NAME`, `COMPANY_DOMAIN`, `DATABASE_URL` (pooled) and `DIRECT_URL` (for migrations), `JOB_RUNNER_SECRET`, `SENTRY_DSN`, and, if you use Turnstile, `TURNSTILE_ENABLED=true` with both keys.
 
-UPI ID, QR and the fee are **not** environment-only: super admins edit them at `/admin/settings`. The env values are only first-run defaults.
+Certificate settings are managed at `/admin/settings`.
 
 ## First deployment
 
