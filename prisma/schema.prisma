@@ -125,6 +125,14 @@ enum ProjectStatus {
   ARCHIVED
 }
 
+/// Historical payment state retained for legacy database records.
+enum PaymentStatus {
+  NOT_SUBMITTED
+  UNDER_REVIEW
+  APPROVED
+  REJECTED
+}
+
 /// Completion review of the final project. The GitHub repository link is a
 /// required part of this submission (product requirement), and an approved
 /// completion is a hard prerequisite for certificate eligibility.
@@ -1006,6 +1014,59 @@ model Notification {
   @@index([userId, readAt, createdAt])
   @@index([type])
   @@map("notifications")
+}
+
+// ---------------------------------------------------------------------------
+// Legacy payment records
+// ---------------------------------------------------------------------------
+
+/// Retained as historical data after certificates became free. These models
+/// keep the existing database relations valid; no new payment workflow uses them.
+model PaymentRequest {
+  id              String        @id @default(uuid(7)) @db.Uuid
+  applicationId   String        @map("application_id") @db.Uuid
+  studentId       String        @map("student_id") @db.Uuid
+  programId       String        @map("program_id") @db.Uuid
+  amount          Decimal       @db.Decimal(10, 2)
+  currency        String        @default("INR") @db.VarChar(3)
+  status          PaymentStatus @default(NOT_SUBMITTED)
+  utr             String?       @unique @db.VarChar(40)
+  upiIdUsed       String?       @map("upi_id_used") @db.VarChar(160)
+  payerName       String?       @map("payer_name") @db.VarChar(160)
+  remarks         String?       @db.VarChar(1000)
+  submittedAt     DateTime?     @map("submitted_at") @db.Timestamptz(3)
+  reviewedById    String?       @map("reviewed_by_id") @db.Uuid
+  reviewedAt      DateTime?     @map("reviewed_at") @db.Timestamptz(3)
+  rejectionReason String?       @map("rejection_reason") @db.VarChar(1000)
+  submissionCount Int           @default(0) @map("submission_count")
+  createdAt       DateTime      @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt       DateTime      @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  application Application       @relation(fields: [applicationId], references: [id], onDelete: Cascade)
+  student     User              @relation("PaymentStudent", fields: [studentId], references: [id], onDelete: Cascade)
+  program     InternshipProgram @relation(fields: [programId], references: [id], onDelete: Restrict)
+  reviewedBy  User?             @relation("PaymentReviewer", fields: [reviewedById], references: [id], onDelete: SetNull)
+  screenshots PaymentScreenshot[]
+
+  @@unique([studentId, programId])
+  @@index([status, submittedAt])
+  @@index([programId, status])
+  @@map("payment_requests")
+}
+
+model PaymentScreenshot {
+  id               String   @id @default(uuid(7)) @db.Uuid
+  paymentRequestId String   @map("payment_request_id") @db.Uuid
+  fileId           String   @map("file_id") @db.Uuid
+  isPrimary        Boolean  @default(true) @map("is_primary")
+  createdAt        DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  paymentRequest PaymentRequest @relation(fields: [paymentRequestId], references: [id], onDelete: Cascade)
+  file           FileAsset      @relation(fields: [fileId], references: [id], onDelete: Restrict)
+
+  @@unique([paymentRequestId, fileId])
+  @@index([fileId])
+  @@map("payment_screenshots")
 }
 
 // ---------------------------------------------------------------------------
