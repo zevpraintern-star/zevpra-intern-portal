@@ -21,6 +21,7 @@ const MESSAGES: Record<string, string> = {
   ambassador_reviewed: "Ambassador application decision recorded and the student was notified.",
   ambassador_completed: "Ambassador programme completed and certificate of appreciation issued.",
   ambassador_direct: "The student was appointed directly and received the offer letter and terms PDF by email.",
+  ambassador_removed: "The ambassador programme and referral records were permanently removed. The student account and internship records were kept.",
 };
 
 export function Flash({ flash }: { flash?: string }) {

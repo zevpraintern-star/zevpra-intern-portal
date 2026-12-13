@@ -252,6 +252,20 @@ export async function setAmbassadorStatus(actor: Actor, applicationId: string, s
   await audit(actor, "USER_ACTIVITY", "AmbassadorApplication", applicationId, { operation: status === "SUSPENDED" ? "suspend" : "reactivate" });
 }
 
+/** Permanently removes only the ambassador programme and its referral records. */
+export async function removeAmbassadorApplication(actor: Actor, applicationId: string) {
+  const prisma = getPrisma();
+  const application = await prisma.ambassadorApplication.findUnique({ where: { id: applicationId }, select: { id: true, studentId: true } });
+  if (!application) throw new NotFoundError("Ambassador not found.");
+
+  await prisma.$transaction(async (tx) => {
+    await tx.ambassadorReferral.deleteMany({ where: { ambassadorId: application.studentId } });
+    // The appreciation certificate is related with onDelete: Cascade.
+    await tx.ambassadorApplication.delete({ where: { id: application.id } });
+  });
+  await audit(actor, "USER_ACTIVITY", "AmbassadorApplication", application.id, { operation: "permanent_remove", studentId: application.studentId });
+}
+
 export async function completeAmbassadorProgram(actor: Actor, applicationId: string) {
   const prisma = getPrisma();
   const application = await prisma.ambassadorApplication.findUnique({ where: { id: applicationId }, include: { student: { select: { id: true, email: true, name: true } } } });

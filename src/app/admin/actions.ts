@@ -19,7 +19,7 @@ import { reviewProjectSubmission } from "@/server/services/projects";
 import { clearSettingsCache, isHardTierEnabled, setSetting } from "@/server/services/settings";
 import { reviewTaskSubmission } from "@/server/services/tasks";
 import { issueStaffInvitation } from "@/server/services/staff-invitations";
-import { appointAmbassadorByEmail, completeAmbassadorProgram, reviewAmbassadorApplication, setAmbassadorStatus } from "@/server/services/ambassadors";
+import { appointAmbassadorByEmail, completeAmbassadorProgram, removeAmbassadorApplication, reviewAmbassadorApplication, setAmbassadorStatus } from "@/server/services/ambassadors";
 
 async function ctx(permission: string) {
   const staff = await requireStaff(permission);
@@ -105,6 +105,18 @@ export async function setAmbassadorStatusAction(_: ActionState, form: FormData):
     await setAmbassadorStatus(actor, z.string().uuid().parse(str(form, "applicationId")), z.enum(["APPROVED", "SUSPENDED"]).parse(str(form, "status")));
     revalidatePath("/admin/ambassadors"); revalidatePath("/student/ambassador");
     redirect("/admin/ambassadors?flash=ambassador_status");
+  });
+}
+
+export async function removeAmbassadorAction(_: ActionState, form: FormData): Promise<ActionState> {
+  return runAction(async () => {
+    const { staff, actor } = await ctx("students.manage");
+    if (!staff.isSuperAdmin) throw new ForbiddenError("Only a super administrator can permanently remove an ambassador.");
+    if (str(form, "confirmation") !== "DELETE") throw new ValidationError("Confirm permanent removal before continuing.");
+    await removeAmbassadorApplication(actor, z.string().uuid().parse(str(form, "applicationId")));
+    revalidatePath("/admin/ambassadors");
+    revalidatePath("/student/ambassador");
+    redirect("/admin/ambassadors?flash=ambassador_removed");
   });
 }
 
