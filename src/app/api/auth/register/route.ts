@@ -14,6 +14,7 @@ export const POST = route(async (req, _ctx, meta) => {
 
   const json = await req.json();
   const parsed = studentRegistrationSchema.parse(json);
+  const referralCode = typeof json?.referralCode === "string" ? json.referralCode.trim().toUpperCase() : null;
 
   const preferredDomain = await getPrisma().domain.findFirst({
     where: { id: parsed.preferredDomainId, isActive: true },
@@ -108,6 +109,13 @@ export const POST = route(async (req, _ctx, meta) => {
           roleId: studentRole.id,
         },
       });
+    }
+
+    if (referralCode) {
+      const ambassador = await tx.ambassadorApplication.findFirst({ where: { referralCode, status: "APPROVED" }, select: { studentId: true } });
+      if (ambassador && ambassador.studentId !== newUser.id) {
+        await tx.ambassadorReferral.create({ data: { ambassadorId: ambassador.studentId, referredId: newUser.id, referralCode } });
+      }
     }
 
     return newUser;

@@ -20,7 +20,7 @@ import { reviewProjectSubmission } from "@/server/services/projects";
 import { clearSettingsCache, isHardTierEnabled, setSetting } from "@/server/services/settings";
 import { reviewTaskSubmission } from "@/server/services/tasks";
 import { issueStaffInvitation } from "@/server/services/staff-invitations";
-import { appointAmbassadorByEmail, completeAmbassadorProgram, reviewAmbassadorApplication } from "@/server/services/ambassadors";
+import { appointAmbassadorByEmail, completeAmbassadorProgram, reviewAmbassadorApplication, setAmbassadorStatus } from "@/server/services/ambassadors";
 
 async function ctx(permission: string) {
   const staff = await requireStaff(permission);
@@ -100,11 +100,21 @@ export async function completeAmbassadorAction(_: ActionState, form: FormData): 
   });
 }
 
+export async function setAmbassadorStatusAction(_: ActionState, form: FormData): Promise<ActionState> {
+  return runAction(async () => {
+    const { actor } = await ctx("students.manage");
+    await setAmbassadorStatus(actor, z.string().uuid().parse(str(form, "applicationId")), z.enum(["APPROVED", "SUSPENDED"]).parse(str(form, "status")));
+    revalidatePath("/admin/ambassadors"); revalidatePath("/student/ambassador");
+    redirect("/admin/ambassadors?flash=ambassador_status");
+  });
+}
+
 export async function directAppointAmbassadorAction(_: ActionState, form: FormData): Promise<ActionState> {
   return runAction(async () => {
     const { staff, actor } = await ctx("students.manage");
-    if (!staff.isSuperAdmin) throw new ForbiddenError("Only a super administrator can directly appoint a campus ambassador.");
-    await appointAmbassadorByEmail(z.string().email().parse(str(form, "email")), actor);
+    const bypassEligibility = bool(form, "bypassEligibility");
+    if (bypassEligibility && !staff.isSuperAdmin) throw new ForbiddenError("Only a super administrator can bypass the five-certificate requirement.");
+    await appointAmbassadorByEmail(z.string().email().parse(str(form, "email")), actor, bypassEligibility);
     revalidatePath("/admin/ambassadors");
     revalidatePath("/student/ambassador");
     redirect("/admin/ambassadors?flash=ambassador_direct");

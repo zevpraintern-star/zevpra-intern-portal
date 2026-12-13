@@ -39,6 +39,8 @@ export default function RegisterPage() {
     termsAccepted: false,
     privacyAccepted: false,
   });
+  const [referralCode, setReferralCode] = useState("");
+  useEffect(() => { setReferralCode(new URLSearchParams(window.location.search).get("ref") ?? ""); }, []);
 
   useEffect(() => {
     let cancelled = false;
@@ -110,6 +112,7 @@ export default function RegisterPage() {
     try {
       const payload = {
         ...formData,
+        referralCode,
         email,
         mobile: `${countryCode}${formData.mobile}`,
         country: COUNTRY_CODES.find((c) => c.dial === countryCode)?.label ?? "India",

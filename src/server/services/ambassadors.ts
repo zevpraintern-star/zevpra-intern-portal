@@ -82,10 +82,27 @@ export async function getAmbassadorStatus(studentId: string) {
     prisma.certificate.count({ where: { studentId, status: "GENERATED" } }),
     prisma.ambassadorApplication.findUnique({
       where: { studentId },
-      include: { certificate: true },
+      include: {
+        certificate: true,
+        student: {
+          include: {
+            ambassadorReferrals: {
+              orderBy: { createdAt: "desc" },
+              include: {
+                referred: {
+                  include: {
+                    studentProfile: { include: { preferredDomain: true } },
+                    applications: { select: { status: true, completionStatus: true, progressPercent: true, program: { select: { title: true } } } },
+                  },
+                },
+              },
+            },
+          },
+        },
+      },
     }),
   ]);
-  return { certificateCount, eligible: certificateCount >= AMBASSADOR_MIN_CERTIFICATES, application };
+  return { certificateCount, eligible: certificateCount >= AMBASSADOR_MIN_CERTIFICATES, application: application ? { ...application, referrals: application.student.ambassadorReferrals } : null };
 }
 
 /** Sends the one-time eligibility email when a student reaches five issued certificates. */
@@ -141,14 +158,15 @@ export async function applyForAmbassador(studentId: string, motivation: string |
 }
 
 export async function listAmbassadorApplications(status?: "PENDING" | "APPROVED" | "REJECTED" | "COMPLETED") {
-  return getPrisma().ambassadorApplication.findMany({
+  const rows = await getPrisma().ambassadorApplication.findMany({
     where: status ? { status } : undefined,
     orderBy: { appliedAt: "asc" },
     include: {
-      student: { select: { id: true, email: true, name: true, studentProfile: { select: { fullName: true, college: true, branch: true } } } },
+      student: { select: { id: true, email: true, name: true, studentProfile: { select: { fullName: true, college: true, branch: true } }, ambassadorReferrals: { include: { referred: { select: { id: true, email: true, name: true, phone: true, studentProfile: { include: { preferredDomain: true } }, applications: { select: { status: true, completionStatus: true } } } } }, orderBy: { createdAt: "desc" } } } },
       certificate: true,
     },
   });
+  return rows.map((row) => ({ ...row, referrals: row.student.ambassadorReferrals }));
 }
 
 export async function reviewAmbassadorApplication(actor: Actor, applicationId: string, decision: "APPROVED" | "REJECTED", reason?: string) {
@@ -170,6 +188,7 @@ export async function reviewAmbassadorApplication(actor: Actor, applicationId: s
       rejectionReason: decision === "REJECTED" ? reason?.trim().slice(0, 1000) : null,
       startDate,
       endDate,
+      referralCode: decision === "APPROVED" ? `AMB-${randomCode(10)}` : null,
     },
   });
 
@@ -186,19 +205,40 @@ export async function reviewAmbassadorApplication(actor: Actor, applicationId: s
 }
 
 /** Super-admin override for appointing a known student directly by email. */
-export async function appointAmbassadorByEmail(email: string, actor: Actor): Promise<void> {
+export async function appointAmbassadorByEmail(email: string, actor: Actor, bypassEligibility = false): Promise<void> {
   const prisma = getPrisma();
   const student = await prisma.user.findFirst({ where: { email: email.trim().toLowerCase(), roles: { some: { role: { key: "STUDENT" } } } }, select: { id: true, email: true, name: true } });
   if (!student) throw new NotFoundError("No student account was found for that email address.");
+  if (!bypassEligibility) {
+    const certificateCount = await prisma.certificate.count({ where: { studentId: student.id, status: "GENERATED" } });
+    if (certificateCount < AMBASSADOR_MIN_CERTIFICATES) throw new ForbiddenError(`This student has only ${certificateCount} generated internship certificates. They need ${AMBASSADOR_MIN_CERTIFICATES} before appointment.`);
+  }
   const existing = await prisma.ambassadorApplication.findUnique({ where: { studentId: student.id }, select: { id: true, status: true } });
   if (existing?.status === "APPROVED" || existing?.status === "COMPLETED") throw new ConflictError("This student already has an active or completed ambassador programme.");
   const startDate = new Date();
   const endDate = addMonths(startDate, AMBASSADOR_MONTHS);
-  const data = { status: "APPROVED" as const, termsVersion: AMBASSADOR_TERMS_VERSION, termsAcceptedAt: startDate, appliedAt: startDate, reviewedById: actor.userId, reviewedAt: startDate, rejectionReason: null, startDate, endDate, completedAt: null };
+  const referralCode = existing ? (await prisma.ambassadorApplication.findUnique({ where: { id: existing.id }, select: { referralCode: true } }))?.referralCode : null;
+  const data = { status: "APPROVED" as const, termsVersion: AMBASSADOR_TERMS_VERSION, termsAcceptedAt: startDate, appliedAt: startDate, reviewedById: actor.userId, reviewedAt: startDate, rejectionReason: null, startDate, endDate, completedAt: null, referralCode: referralCode ?? `AMB-${randomCode(10)}` };
   if (existing) await prisma.ambassadorApplication.update({ where: { id: existing.id }, data });
   else await prisma.ambassadorApplication.create({ data: { studentId: student.id, ...data } });
   await sendAmbassadorOfferEmail(student, startDate, endDate);
   await audit(actor, "USER_ACTIVITY", "AmbassadorApplication", student.id, { operation: "direct_appointment" });
+}
+
+export async function getAmbassadorReferrals(ambassadorId: string) {
+  return getPrisma().ambassadorReferral.findMany({
+    where: { ambassadorId }, orderBy: { createdAt: "desc" },
+    include: { referred: { include: { studentProfile: { include: { preferredDomain: true } }, applications: { select: { status: true, completionStatus: true, progressPercent: true, program: { select: { title: true } } } } } } },
+  });
+}
+
+export async function setAmbassadorStatus(actor: Actor, applicationId: string, status: "APPROVED" | "SUSPENDED") {
+  const prisma = getPrisma();
+  const application = await prisma.ambassadorApplication.findUnique({ where: { id: applicationId } });
+  if (!application) throw new NotFoundError("Ambassador not found.");
+  await prisma.ambassadorApplication.update({ where: { id: applicationId }, data: { status } });
+  if (status === "SUSPENDED") await prisma.session.updateMany({ where: { userId: application.studentId, kind: "STUDENT", revokedAt: null }, data: { revokedAt: new Date(), revokedReason: "ambassador_suspended" } });
+  await audit(actor, "USER_ACTIVITY", "AmbassadorApplication", applicationId, { operation: status === "SUSPENDED" ? "suspend" : "reactivate" });
 }
 
 export async function completeAmbassadorProgram(actor: Actor, applicationId: string) {

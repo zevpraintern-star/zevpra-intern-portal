@@ -8,6 +8,7 @@ import { requireStudentPage } from "@/lib/auth/guards";
 import { formatDate } from "@/lib/utils/format";
 import { applyAmbassadorAction } from "@/app/student/actions";
 import { getAmbassadorStatus, AMBASSADOR_MIN_CERTIFICATES, AMBASSADOR_MONTHS } from "@/server/services/ambassadors";
+import { getBranding } from "@/lib/config/branding";
 
 export default async function AmbassadorPage({ searchParams }: { searchParams: Promise<{ flash?: string }> }) {
   const student = await requireStudentPage();
@@ -32,6 +33,8 @@ export default async function AmbassadorPage({ searchParams }: { searchParams: P
                 {application.rejectionReason ? ` Reason: ${application.rejectionReason}` : null}
               </Alert>
             ) : null}
+            {application?.status === "APPROVED" && application.referralCode ? <div className="rounded-lg border border-primary/30 bg-primary/5 p-4 text-sm"><p className="font-medium">Your referral link</p><p className="mt-1 break-all font-mono text-xs">{`${getBranding().appUrl}/register?ref=${application.referralCode}`}</p><p className="mt-2 text-muted-foreground">Share this link. Registered students will appear below and their phone, email, domain, and internship progress will be visible to you.</p></div> : null}
+            {application?.referrals?.length ? <div><p className="mb-2 font-medium">Students referred ({application.referrals.length})</p><div className="space-y-2">{application.referrals.map((ref) => <div key={ref.id} className="rounded-lg border p-3 text-sm"><p className="font-medium">{ref.referred.studentProfile?.fullName ?? ref.referred.name ?? "Student"}</p><p className="text-muted-foreground">{ref.referred.email} · {ref.referred.phone ?? ref.referred.studentProfile?.mobile ?? "No phone"}</p><p className="text-muted-foreground">Domain: {ref.referred.studentProfile?.preferredDomain?.name ?? "Not selected"}</p><p className="text-muted-foreground">Internships: {ref.referred.applications.length} · Active: {ref.referred.applications.filter((a) => a.status === "APPROVED" && a.completionStatus !== "COMPLETED").length} · Completed: {ref.referred.applications.filter((a) => a.completionStatus === "COMPLETED").length}</p></div>)}</div></div> : null}
             {!status.eligible ? <Alert variant="info">Complete and receive certificates for {AMBASSADOR_MIN_CERTIFICATES - status.certificateCount} more internship{AMBASSADOR_MIN_CERTIFICATES - status.certificateCount === 1 ? "" : "s"} to unlock the application.</Alert> : null}
             {status.eligible && (!application || application.status === "REJECTED") ? (
               <ActionForm action={applyAmbassadorAction}>

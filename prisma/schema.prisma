@@ -153,6 +153,7 @@ enum AmbassadorApplicationStatus {
   APPROVED
   REJECTED
   COMPLETED
+  SUSPENDED
 }
 
 enum NotificationType {
@@ -368,6 +369,8 @@ model User {
   ambassadorApplication      AmbassadorApplication?   @relation("AmbassadorStudent")
   reviewedAmbassadorApplications AmbassadorApplication[] @relation("AmbassadorReviewer")
   ambassadorCertificates     AmbassadorCertificate[]  @relation("AmbassadorCertificateStudent")
+  ambassadorReferrals        AmbassadorReferral[]    @relation("AmbassadorReferrals")
+  referredBy                  AmbassadorReferral?    @relation("ReferredStudent")
 
   @@index([status])
   @@index([createdAt])
@@ -1167,6 +1170,7 @@ model AmbassadorApplication {
   startDate       DateTime?                  @map("start_date") @db.Timestamptz(3)
   endDate         DateTime?                  @map("end_date") @db.Timestamptz(3)
   completedAt     DateTime?                  @map("completed_at") @db.Timestamptz(3)
+  referralCode    String?                    @unique @map("referral_code") @db.VarChar(40)
   createdAt       DateTime                   @default(now()) @map("created_at") @db.Timestamptz(3)
   updatedAt       DateTime                   @updatedAt @map("updated_at") @db.Timestamptz(3)
 
@@ -1176,6 +1180,23 @@ model AmbassadorApplication {
 
   @@index([status, appliedAt])
   @@map("ambassador_applications")
+}
+
+/// A referred student is permanently attributed to the ambassador whose link
+/// was used during registration. One student can only have one attribution.
+model AmbassadorReferral {
+  id            String   @id @default(uuid(7)) @db.Uuid
+  ambassadorId  String   @map("ambassador_id") @db.Uuid
+  referredId    String   @unique @map("referred_id") @db.Uuid
+  referralCode  String   @map("referral_code") @db.VarChar(40)
+  createdAt     DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  ambassador    User @relation("AmbassadorReferrals", fields: [ambassadorId], references: [id], onDelete: Cascade)
+  referred      User @relation("ReferredStudent", fields: [referredId], references: [id], onDelete: Cascade)
+
+  @@index([ambassadorId, createdAt])
+  @@index([referralCode])
+  @@map("ambassador_referrals")
 }
 
 /// Appreciation record issued after the two-month ambassador term is completed.
