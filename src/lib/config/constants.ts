@@ -117,6 +117,11 @@ export const CERTIFICATE = {
   verificationPath: "/verify-certificate",
 } as const;
 
+/** Legacy payment validation retained for historical records and old imports. */
+export const UTR = {
+  pattern: /^[A-Za-z0-9]{8,30}$/,
+} as const;
+
 /** Students must score strictly above this percentage across graded tasks and project. */
 export const CERTIFICATE_MIN_SCORE_PERCENT = 85;
 

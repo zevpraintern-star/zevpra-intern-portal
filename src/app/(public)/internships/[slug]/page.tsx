@@ -33,7 +33,7 @@ export default async function InternshipDetail({ params }: { params: Promise<{ s
   const list = (title: string, items: string[]) => items.length ? (<section><h2 className="font-display text-xl font-semibold">{title}</h2><ul className="mt-3 list-disc space-y-1.5 pl-5 text-muted-foreground">{items.map((i) => <li key={i}>{i}</li>)}</ul></section>) : null;
   return (
     <>
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "Course", name: p.title, description: p.summary, provider: { "@type": "Organization", name: branding.companyName, url: branding.appUrl }, isAccessibleForFree: true, educationalLevel: p.difficulty, timeRequired: `P${p.durationWeeks}W`, offers: { "@type": "Offer", price: 0, priceCurrency: branding.currency, category: "Free" } }} />
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "Course", name: p.title, description: p.summary, provider: { "@type": "Organization", name: branding.companyName, url: branding.appUrl }, isAccessibleForFree: true, educationalLevel: p.difficulty, timeRequired: `P${p.durationWeeks}W`, offers: { "@type": "Offer", price: 0, priceCurrency: "INR", category: "Free" } }} />
       <PageHero title={p.title} description={p.summary}>
         <div className="mt-6 flex flex-wrap items-center gap-2"><Badge variant="success">Free</Badge><Badge variant="outline">{p.domain.name}</Badge><Badge variant="outline">{p.durationLabel}</Badge><Badge variant="outline">{p.mode}</Badge><Badge variant="outline">{p.difficulty.toLowerCase()}</Badge></div>
         <div className="mt-8"><Button asChild size="lg">{p.status === "PUBLISHED" ? <Link href="/register">Register free to apply</Link> : <span>Applications closed</span>}</Button></div>
