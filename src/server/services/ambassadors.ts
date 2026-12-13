@@ -102,7 +102,18 @@ export async function getAmbassadorStatus(studentId: string) {
       },
     }),
   ]);
-  return { certificateCount, eligible: certificateCount >= AMBASSADOR_MIN_CERTIFICATES, application: application ? { ...application, referrals: application.student.ambassadorReferrals } : null };
+  // A super-admin direct appointment creates an approved application even when
+  // the student has fewer than five internship certificates. An approved
+  // programme is already authorised, so it must remain accessible regardless
+  // of the student's certificate count. Self-applied students still have to
+  // meet the five-certificate requirement in applyForAmbassador below.
+  const directlyApproved = application?.status === "APPROVED" || application?.status === "COMPLETED";
+  return {
+    certificateCount,
+    eligible: certificateCount >= AMBASSADOR_MIN_CERTIFICATES || directlyApproved,
+    directlyApproved,
+    application: application ? { ...application, referrals: application.student.ambassadorReferrals } : null,
+  };
 }
 
 /** Sends the one-time eligibility email when a student reaches five issued certificates. */

@@ -18,13 +18,13 @@ export default async function AmbassadorPage({ searchParams }: { searchParams: P
 
   return (
     <>
-      <PageHeader title="Campus ambassador" description="A voluntary two-month student programme for learners who have completed five certified internships." />
+      <PageHeader title="Campus ambassador" description="A voluntary two-month student programme for eligible learners and students directly approved by a super administrator." />
       <Flash flash={flash} />
       <div className="grid gap-5 lg:grid-cols-[1.1fr_.9fr]">
         <Card>
           <CardHeader><CardTitle>Your eligibility</CardTitle></CardHeader>
           <CardContent className="space-y-4">
-            <p className="text-sm">You have <strong>{status.certificateCount}</strong> generated internship certificate{status.certificateCount === 1 ? "" : "s"}. Eligibility starts at <strong>{AMBASSADOR_MIN_CERTIFICATES}</strong>.</p>
+            <p className="text-sm">You have <strong>{status.certificateCount}</strong> generated internship certificate{status.certificateCount === 1 ? "" : "s"}. {status.directlyApproved ? <><strong>Your ambassador programme has been approved by an administrator.</strong> You can access it without completing five certificates.</> : <>Eligibility starts at <strong>{AMBASSADOR_MIN_CERTIFICATES}</strong> certificates.</>}</p>
             {application ? (
               <Alert variant={application.status === "REJECTED" ? "warning" : "info"}>
                 Application status: <strong>{application.status.toLowerCase()}</strong>.

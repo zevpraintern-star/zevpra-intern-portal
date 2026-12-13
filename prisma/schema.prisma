@@ -1148,7 +1148,8 @@ model CertificateTemplate {
 // ---------------------------------------------------------------------------
 
 /// A student may apply once they have five generated internship certificates.
-/// Approval starts a fixed two-month volunteer ambassador term.
+/// A super administrator may also appoint a student directly without that
+/// certificate requirement. Approval starts a fixed two-month volunteer term.
 model AmbassadorApplication {
   id              String                     @id @default(uuid(7)) @db.Uuid
   studentId       String                     @unique @map("student_id") @db.Uuid
