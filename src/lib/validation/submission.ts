@@ -27,6 +27,7 @@ export const taskSubmissionSchema = z.object({
   explanation: requiredTextSchema(4000, 10).optional(),
   textAnswer: plainTextSchema(8000).optional(),
   hoursSpent: z.coerce.number().int().min(0).max(1000).optional(),
+  fileIds: z.array(uuidSchema).max(8).optional(),
   ...sharedSubmissionFields,
 });
 
@@ -59,6 +60,7 @@ export const projectSubmissionSchema = z.object({
   ...sharedSubmissionFields,
   /** A live demo URL is required for every project hand-in (links-only submission). */
   liveUrl: liveUrlSchema,
+  fileIds: z.array(uuidSchema).max(8).optional(),
 });
 
 export type ProjectSubmissionInput = z.infer<typeof projectSubmissionSchema>;

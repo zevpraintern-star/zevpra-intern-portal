@@ -19,12 +19,12 @@ export async function assertAttachableFiles(
     where: { id: { in: unique } },
     select: {
       id: true, ownerUserId: true, purpose: true, deletedAt: true, scanStatus: true,
-      _count: { select: { paymentScreenshots: true } },
+      _count: { select: { paymentScreenshots: true, submissionFiles: true } },
     },
   });
   if (files.length !== unique.length) throw new ForbiddenError("One of the attached files is not available.");
   for (const file of files) {
-    const attached = file._count.paymentScreenshots;
+    const attached = file._count.paymentScreenshots + file._count.submissionFiles;
     if (file.ownerUserId !== userId || !purposes.includes(file.purpose) || file.deletedAt || file.scanStatus !== "CLEAN" || attached > 0) {
       throw new ForbiddenError("One of the attached files is not available.");
     }

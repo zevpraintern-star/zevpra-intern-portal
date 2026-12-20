@@ -28,7 +28,7 @@ export default async function ReviewProject({ params }: { params: Promise<{ id: 
   const { id } = await params;
   const hardTierEnabled = await isHardTierEnabled();
   if (!uuidSchema.safeParse(id).success) notFound();
-  const s = await getPrisma().projectSubmission.findUnique({ where: { id }, include: { project: true, student: { select: { name: true, email: true } }, reviewRequests: { orderBy: { version: "desc" }, take: 3, include: { mentor: { select: { name: true, email: true } }, finalReviewer: { select: { name: true, email: true } } } } } });
+  const s = await getPrisma().projectSubmission.findUnique({ where: { id }, include: { project: true, student: { select: { name: true, email: true } }, submissionFiles: { include: { file: { select: { id: true, originalName: true, mimeType: true, sizeBytes: true } } } }, reviewRequests: { orderBy: { version: "desc" }, take: 3, include: { mentor: { select: { name: true, email: true } }, finalReviewer: { select: { name: true, email: true } } } } } });
   if (!s) notFound();
   const open = s.status === "SUBMITTED" || s.status === "UNDER_REVIEW";
   const latestReview = s.reviewRequests[0];
@@ -43,6 +43,7 @@ export default async function ReviewProject({ params }: { params: Promise<{ id: 
           <DefinitionList items={[["Repository", <a key="r" className="break-all text-primary hover:underline" href={s.githubUrl} target="_blank" rel="noopener noreferrer nofollow">{s.githubUrl}</a>], ["Repository check", <StatusBadge key="c" value={s.repoCheckStatus} />], ["Deadline status", s.late ? "Late (10% of project maximum deducted on approval)" : "On time"], ["Current score", s.score === null ? "Not graded" : `${s.score}/${s.project.maxScore}${s.latePenaltyPoints ? ` (−${s.latePenaltyPoints} late penalty)` : ""}`], ["Live URL", s.liveUrl ?? "-"], ["Submitted", formatDateTime(s.submittedAt)]]} />
           {s.repoCheckStatus && !["OK", "PENDING"].includes(s.repoCheckStatus) ? <Alert variant="warning">The automatic check could not confirm this is a public repository ({s.repoCheckStatus.replaceAll("_", " ").toLowerCase()}). Open it before approving.</Alert> : null}
           {s.notes ? <div><p className="text-xs text-muted-foreground">Student notes</p><p className="whitespace-pre-wrap">{s.notes}</p></div> : null}
+          {s.submissionFiles.length > 0 ? <div><p className="text-xs text-muted-foreground">Evidence files</p><ul className="mt-1 space-y-1">{s.submissionFiles.map(({ file }) => <li key={file.id}><a className="text-primary hover:underline" href={`/api/files/${file.id}`} target="_blank" rel="noopener noreferrer">{file.originalName}</a> <span className="text-xs text-muted-foreground">({file.mimeType}, {Math.ceil(file.sizeBytes / 1024)} KB)</span></li>)}</ul></div> : null}
         </CardContent></Card>
         <Card className="h-fit"><CardHeader><CardTitle>Verify</CardTitle></CardHeader><CardContent>
           {staff.primaryRole === "MENTOR" && latestReview?.status === "PENDING_SUPER_ADMIN" ? <Alert>Your recommendation has been forwarded. Final approval is performed by the Super Admin.</Alert> : null}

@@ -29,7 +29,7 @@ export interface BuiltTask {
   title: string;
   description: string;
   instructions: string;
-  submissionType: "GITHUB_LINK" | "LIVE_URL";
+  submissionType: "GITHUB_LINK" | "LIVE_URL" | "MIXED";
   requiresLiveUrl: boolean;
 }
 
@@ -144,7 +144,9 @@ function buildTask(domain: DomainContent, track: typeof TRACK_TEMPLATES[number],
     rubric(track.key),
     `Reference resources: ${domain.resources.join("; ")}`,
   ].join("\n\n");
-  return { title: brief.title, description: `${brief.problem} This task develops ${domain.focus}.`, instructions, submissionType: deployable ? "LIVE_URL" : "GITHUB_LINK", requiresLiveUrl: deployable };
+  const repositoryDomains = ["computer-science", "software-development", "web-development", "full-stack-development", "mobile-development", "python", "java", "c-cpp", "blockchain", "devops"];
+  const requiresRepository = repositoryDomains.includes(domain.slug);
+  return { title: brief.title, description: `${brief.problem} This task develops ${domain.focus}.`, instructions, submissionType: deployable ? "LIVE_URL" : requiresRepository ? "GITHUB_LINK" : "MIXED", requiresLiveUrl: deployable };
 }
 
 export function buildTracks(domain: DomainContent, domainName: string): BuiltTrack[] {
@@ -157,9 +159,13 @@ export function buildTracks(domain: DomainContent, domainName: string): BuiltTra
     const requirements = [
       `A domain-specific implementation or engineering analysis for ${domain.project}.`,
       `Architecture/workflow or design explanation showing how the three internship tasks connect.`,
+      "Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.",
       "A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.",
       "README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.",
       projectLive ? "A public HTTPS demo or deployment notes with safe configuration." : "Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.",
+      "Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.",
+      "Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.",
+      "Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.",
       track.key === "hard" ? "A trade-off table, risk register, benchmark/validation report and professional-review boundaries." : "Acceptance checklist showing each requirement and its evidence.",
     ];
     return {

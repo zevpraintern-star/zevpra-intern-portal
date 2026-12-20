@@ -582,6 +582,7 @@ model FileAsset {
   paymentScreenshots     PaymentScreenshot[]
   certificatePdf         Certificate?          @relation("CertificatePdfFile")
   certificateTemplates   CertificateTemplate[] @relation("CertificateTemplateFile")
+  submissionFiles        SubmissionFile[]
 
   @@index([ownerUserId, purpose])
   @@index([purpose, createdAt])
@@ -873,6 +874,7 @@ model TaskSubmission {
   student    User                @relation("TaskSubmissionStudent", fields: [studentId], references: [id], onDelete: Cascade)
   reviewedBy User?               @relation("TaskSubmissionReviewer", fields: [reviewedById], references: [id], onDelete: SetNull)
   reviewRequests SubmissionReviewRequest[]
+  submissionFiles SubmissionFile[]
 
   @@unique([taskId, studentId, attemptNumber])
   @@index([studentId, status])
@@ -944,6 +946,7 @@ model ProjectSubmission {
   student    User                  @relation("ProjectSubmissionStudent", fields: [studentId], references: [id], onDelete: Cascade)
   reviewedBy User?                 @relation("ProjectSubmissionReviewer", fields: [reviewedById], references: [id], onDelete: SetNull)
   reviewRequests SubmissionReviewRequest[]
+  submissionFiles SubmissionFile[]
 
   @@unique([projectId, studentId])
   @@index([studentId, status])
@@ -983,6 +986,23 @@ model SubmissionReviewRequest {
   @@index([mentorId, status])
   @@index([finalReviewerId, finalDecidedAt])
   @@map("submission_review_requests")
+}
+
+model SubmissionFile {
+  id                 String            @id @default(uuid(7)) @db.Uuid
+  fileId             String            @map("file_id") @db.Uuid
+  taskSubmissionId   String?           @map("task_submission_id") @db.Uuid
+  projectSubmissionId String?          @map("project_submission_id") @db.Uuid
+  createdAt          DateTime          @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  file             FileAsset          @relation(fields: [fileId], references: [id], onDelete: Cascade)
+  taskSubmission   TaskSubmission?    @relation(fields: [taskSubmissionId], references: [id], onDelete: Cascade)
+  projectSubmission ProjectSubmission? @relation(fields: [projectSubmissionId], references: [id], onDelete: Cascade)
+
+  @@unique([fileId])
+  @@index([taskSubmissionId])
+  @@index([projectSubmissionId])
+  @@map("submission_files")
 }
 
 

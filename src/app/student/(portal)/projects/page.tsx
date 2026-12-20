@@ -5,6 +5,7 @@ import Link from "next/link";
 
 import { ActionForm, SubmitButton } from "@/components/forms/action-form";
 import { TextArea, TextField } from "@/components/forms/fields";
+import { FileField } from "@/components/forms/file-field";
 import {
   EmptyState,
   PageHeader,
@@ -362,6 +363,20 @@ export default async function ProjectsPage({
               <p className="whitespace-pre-wrap">
                 {selected.description}
               </p>
+              <div className="rounded-lg border border-border bg-muted/40 p-4">
+                <p className="font-medium">Project milestones</p>
+                <ol className="mt-2 list-decimal space-y-1 pl-5 text-muted-foreground">
+                  <li>Understand the problem, stakeholders and assumptions.</li>
+                  <li>Plan the architecture, workflow or engineering approach.</li>
+                  <li>Build the core functionality or analysis.</li>
+                  <li>Test normal, boundary and failure cases, then improve the result.</li>
+                  <li>Prepare the README, evidence, demonstration and final submission.</li>
+                </ol>
+              </div>
+              <div className="rounded-lg border border-border bg-muted/40 p-4">
+                <p className="font-medium">Testing and acceptance</p>
+                <p className="mt-2 text-muted-foreground">Your submission must demonstrate every requirement, include expected-versus-actual test evidence, explain limitations, and provide enough documentation for a reviewer to reproduce the result.</p>
+              </div>
               <p className="text-sm text-muted-foreground">Estimated time: {projectDurationLabel(selected.difficulty)}</p>
               <p className="text-sm text-muted-foreground">Deadline: {selected.deadline ?? active.selectedProjectDueAt ? formatDateTime(selected.deadline ?? active.selectedProjectDueAt!) : "Set after project selection"}</p>
               {selected.deadline && selected.deadline.getTime() < Date.now() || active.selectedProjectDueAt && active.selectedProjectDueAt.getTime() < Date.now() ? <Alert variant="warning">The deadline passed. You can still submit; 10% of this project&apos;s maximum marks will be deducted if approved.</Alert> : null}
@@ -477,6 +492,15 @@ export default async function ProjectsPage({
                     name="notes"
                     rows={3}
                     defaultValue={sub?.notes ?? undefined}
+                  />
+
+                  <FileField
+                    label="Project evidence files"
+                    name="fileIds"
+                    purpose="PROJECT_FILE"
+                    multiple
+                    accept="image/png,image/jpeg,image/webp,application/pdf,text/plain"
+                    hint="Attach screenshots, test output, diagrams, calculations or inspection records. Maximum 8 files."
                   />
 
                   <SubmitButton pendingLabel="Submitting…">

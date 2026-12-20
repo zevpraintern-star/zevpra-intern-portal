@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 
 import { ActionForm, SubmitButton } from "@/components/forms/action-form";
 import { TextArea, TextField } from "@/components/forms/fields";
+import { FileField } from "@/components/forms/file-field";
 import { DefinitionList, PageHeader } from "@/components/dashboard/primitives";
 import { StatusBadge } from "@/components/dashboard/status-badge";
 import { Alert } from "@/components/ui/alert";
@@ -42,6 +43,14 @@ export default async function TaskPage({ params, searchParams }: { params: Promi
           <Card><CardHeader><CardTitle>Instructions</CardTitle></CardHeader><CardContent className="space-y-4 text-sm leading-relaxed">
             <p className="whitespace-pre-wrap">{task.description}</p>
             {task.instructions ? <p className="whitespace-pre-wrap text-muted-foreground">{task.instructions}</p> : null}
+            <div className="rounded-lg border border-border bg-muted/40 p-4">
+              <p className="font-medium">Evidence checklist</p>
+              <ul className="mt-2 list-disc space-y-1 pl-5 text-muted-foreground">
+                <li>Submit the required repository, live URL or written answer for this task.</li>
+                <li>Include screenshots, test output, calculations, diagrams or analysis results that prove the work.</li>
+                <li>Explain one limitation, boundary case or improvement in your submission notes.</li>
+              </ul>
+            </div>
             <DefinitionList items={[["Estimated effort", taskDurationLabel(task.difficulty)], ["Deadline", deadline ? formatDateTime(deadline) : "No deadline"], ["Attempts", `${submissions.length} of ${task.maxAttempts} used`], ["Submit as", type.replaceAll("_", " ").toLowerCase()]]} />
           </CardContent></Card>
 
@@ -61,7 +70,7 @@ export default async function TaskPage({ params, searchParams }: { params: Promi
         <Card className="h-fit"><CardHeader><CardTitle>{closed ? "Submission" : "Submit your work"}</CardTitle></CardHeader><CardContent>
           {overdue && !latest ? <Alert variant="warning">The deadline passed. You can still submit; only this task loses 10% of its maximum marks for a late submission.</Alert> : null}
           {latest?.status === "APPROVED" ? <Alert variant="success">This task is approved. Score: {latest.pointsAwarded ?? 0}/{task.points}{latest.latePenaltyPoints ? ` after a ${latest.latePenaltyPoints}-point late penalty` : ""}.</Alert>
-          : closed ? <Alert>Your submission is waiting for review. You can resubmit only if changes are requested.</Alert>
+          : closed ? <Alert>Your submission is in the mentor/Super Admin review workflow. You can resubmit only if changes are requested.</Alert>
           : attemptsLeft <= 0 ? <Alert variant="destructive">You have used all attempts for this task.</Alert>
           : (
             <ActionForm action={submitTaskAction} resetOnSuccess>
@@ -70,6 +79,7 @@ export default async function TaskPage({ params, searchParams }: { params: Promi
               {(type === "LIVE_URL" || type === "MIXED") ? <TextField label="Live URL" name="liveUrl" placeholder="https://" /> : null}
               {(type === "TEXT" || type === "MIXED") ? <TextArea label="Your answer" name="textAnswer" rows={6} /> : null}
               <TextArea label="What did you do? (explanation)" name="explanation" rows={3} hint="Min 10 characters. Mention what you learned or struggled with." />
+              <FileField label="Evidence files" name="fileIds" purpose="TASK_SUBMISSION" multiple accept="image/png,image/jpeg,image/webp,application/pdf,text/plain" hint="Attach screenshots, test output, calculations, diagrams or other evidence. Maximum 8 files." />
               <SubmitButton pendingLabel="Submitting…">Submit for review</SubmitButton>
             </ActionForm>
           )}

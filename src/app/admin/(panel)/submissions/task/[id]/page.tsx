@@ -16,7 +16,7 @@ export default async function ReviewTask({ params }: { params: Promise<{ id: str
   const staff = await requireStaffPage("tasks.review");
   const { id } = await params;
   if (!uuidSchema.safeParse(id).success) notFound();
-  const s = await getPrisma().taskSubmission.findUnique({ where: { id }, include: { task: true, student: { select: { name: true, email: true } }, reviewRequests: { orderBy: { version: "desc" }, take: 3, include: { mentor: { select: { name: true, email: true } }, finalReviewer: { select: { name: true, email: true } } } } } });
+  const s = await getPrisma().taskSubmission.findUnique({ where: { id }, include: { task: true, student: { select: { name: true, email: true } }, submissionFiles: { include: { file: { select: { id: true, originalName: true, mimeType: true, sizeBytes: true } } } }, reviewRequests: { orderBy: { version: "desc" }, take: 3, include: { mentor: { select: { name: true, email: true } }, finalReviewer: { select: { name: true, email: true } } } } } });
   if (!s) notFound();
   const open = s.status === "SUBMITTED" || s.status === "UNDER_REVIEW";
   const latestReview = s.reviewRequests[0];
@@ -30,6 +30,7 @@ export default async function ReviewTask({ params }: { params: Promise<{ id: str
           <DefinitionList items={[["Submitted", formatDateTime(s.submittedAt)], ["Deadline status", s.late ? "Late (10% of task maximum deducted on approval)" : "On time"], ["Current score", s.pointsAwarded === null ? "Not graded" : `${s.pointsAwarded}/${s.task.points}${s.latePenaltyPoints ? ` (−${s.latePenaltyPoints} late penalty)` : ""}`], ["GitHub", s.githubUrl ? <a className="break-all text-primary hover:underline" href={s.githubUrl} target="_blank" rel="noopener noreferrer nofollow">{s.githubUrl}</a> : "-"], ["Live URL", s.liveUrl ?? "-"], ["Hours spent", s.hoursSpent ?? "-"]]} />
           {s.explanation ? <div><p className="text-xs text-muted-foreground">Explanation</p><p className="whitespace-pre-wrap">{s.explanation}</p></div> : null}
           {s.textAnswer ? <div><p className="text-xs text-muted-foreground">Answer</p><p className="whitespace-pre-wrap">{s.textAnswer}</p></div> : null}
+          {s.submissionFiles.length > 0 ? <div><p className="text-xs text-muted-foreground">Evidence files</p><ul className="mt-1 space-y-1">{s.submissionFiles.map(({ file }) => <li key={file.id}><a className="text-primary hover:underline" href={`/api/files/${file.id}`} target="_blank" rel="noopener noreferrer">{file.originalName}</a> <span className="text-xs text-muted-foreground">({file.mimeType}, {Math.ceil(file.sizeBytes / 1024)} KB)</span></li>)}</ul></div> : null}
           <details className="rounded-lg bg-muted p-3"><summary className="cursor-pointer">Task instructions</summary><p className="mt-2 whitespace-pre-wrap">{s.task.description}{s.task.instructions ? `\n\n${s.task.instructions}` : ""}</p></details>
         </CardContent></Card>
         <Card className="h-fit"><CardHeader><CardTitle>Review</CardTitle></CardHeader><CardContent>

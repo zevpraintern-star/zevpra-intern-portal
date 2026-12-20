@@ -11,6 +11,7 @@ import { enforceGithubRequirement } from "@/lib/validation/submission";
 import { deadlineAfterDays, latePenalty, taskDeadlineDays } from "@/lib/difficulty";
 import { getActiveApplicationForProgram } from "@/server/services/applications";
 import { assertPendingSuperAdminReview } from "@/server/services/reviews";
+import { assertAttachableFiles } from "@/server/services/files";
 
 const OPEN: ReadonlyArray<string> = ["SUBMITTED", "UNDER_REVIEW"];
 
@@ -61,6 +62,8 @@ export async function submitTask(studentId: string, input: z.infer<typeof taskSu
 
   // Enforce task-level GitHub requirement via the shared validator.
   enforceGithubRequirement(data, task.requiresGithubLink);
+  const fileIds = data.fileIds ?? [];
+  await assertAttachableFiles(studentId, fileIds, ["TASK_SUBMISSION"]);
   if (task.submissionType === "GITHUB_LINK" && !data.githubUrl) {
     throw new ValidationError("Add your GitHub repository link.", [{ field: "githubUrl", message: "A GitHub repository link is required for this submission type." }]);
   }
@@ -87,6 +90,7 @@ export async function submitTask(studentId: string, input: z.infer<typeof taskSu
         },
       });
       await tx.taskAssignment.update({ where: { id: assignment.id }, data: { status: "SUBMITTED" } });
+      if (fileIds.length > 0) await tx.submissionFile.createMany({ data: fileIds.map((fileId) => ({ fileId, taskSubmissionId: row.id })) });
       return row;
     });
   } catch (error) {

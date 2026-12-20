@@ -14,6 +14,7 @@ import { enqueueJob, kickJobs } from "@/server/jobs/queue";
 import { deadlineAfterDays, latePenalty, projectDeadlineDays } from "@/lib/difficulty";
 import { approvedTaskMarks, scoreBreakdown } from "@/server/services/scoring";
 import { assertPendingSuperAdminReview } from "@/server/services/reviews";
+import { assertAttachableFiles } from "@/server/services/files";
 
 export const selectProjectSchema = z.object({ applicationId: uuidSchema, projectId: uuidSchema });
 
@@ -85,6 +86,8 @@ export async function selectProject(studentId: string, input: z.infer<typeof sel
 export async function submitProject(studentId: string, applicationId: string, input: z.infer<typeof projectSubmissionSchema>, actor: Actor) {
   const data = projectSubmissionSchema.parse(input);
   const application = await requireUnlocked(studentId, applicationId);
+  const fileIds = data.fileIds ?? [];
+  await assertAttachableFiles(studentId, fileIds, ["PROJECT_FILE"]);
   if (application.selectedProjectId !== data.projectId) throw new ValidationError("Choose this project before submitting it.");
 
   const project = await getPrisma().project.findFirst({
@@ -117,6 +120,7 @@ export async function submitProject(studentId: string, applicationId: string, in
     const row = existing
       ? await tx.projectSubmission.update({ where: { id: existing.id }, data: base })
       : await tx.projectSubmission.create({ data: { projectId: project.id, studentId, ...base } });
+    if (fileIds.length > 0) await tx.submissionFile.createMany({ data: fileIds.map((fileId) => ({ fileId, projectSubmissionId: row.id })) });
     return row;
   });
 

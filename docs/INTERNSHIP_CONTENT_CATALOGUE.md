@@ -126,9 +126,13 @@ Objectives: requirements, algorithms and maintainable software design; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Student Service Request Orchestrator.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -228,9 +232,13 @@ Objectives: requirements, algorithms and maintainable software design; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Student Service Request Orchestrator.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -330,9 +338,13 @@ Objectives: requirements, algorithms and maintainable software design; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Student Service Request Orchestrator.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -432,9 +444,13 @@ Objectives: requirements, algorithms and maintainable software design; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Student Service Request Orchestrator.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -534,9 +550,13 @@ Objectives: requirements, algorithms and maintainable software design; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Student Service Request Orchestrator.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -562,7 +582,7 @@ Objectives: requirements, algorithms and maintainable software design; make deci
 #### Task 1: Investigate an authentication anomaly
 
 - Short description: Correlate synthetic login, device and reset events to produce a defensible timeline and risk classification. This task develops defensive investigation, threat modelling and remediation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional retailer wants to understand whether a suspicious login sequence represents account takeover or ordinary travel activity.
 
@@ -587,7 +607,7 @@ Reference resources: https://attack.mitre.org/; https://www.nist.gov/cyberframew
 #### Task 2: Design account-takeover controls
 
 - Short description: Specify and prototype controls that reduce suspicious login risk without locking out normal customers. This task develops defensive investigation, threat modelling and remediation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional retailer wants to understand whether a suspicious login sequence represents account takeover or ordinary travel activity.
 
@@ -612,7 +632,7 @@ Reference resources: https://attack.mitre.org/; https://www.nist.gov/cyberframew
 #### Task 3: Run a tabletop response
 
 - Short description: Lead a simulated account-takeover response with containment, evidence preservation, communication and recovery decisions. This task develops defensive investigation, threat modelling and remediation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional retailer wants to understand whether a suspicious login sequence represents account takeover or ordinary travel activity.
 
@@ -645,9 +665,13 @@ Objectives: defensive investigation, threat modelling and remediation; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Retail Account-Takeover Detection Lab.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -664,7 +688,7 @@ Objectives: defensive investigation, threat modelling and remediation; make deci
 #### Task 1: Investigate an authentication anomaly
 
 - Short description: Correlate synthetic login, device and reset events to produce a defensible timeline and risk classification. This task develops defensive investigation, threat modelling and remediation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional retailer wants to understand whether a suspicious login sequence represents account takeover or ordinary travel activity.
 
@@ -689,7 +713,7 @@ Reference resources: https://attack.mitre.org/; https://www.nist.gov/cyberframew
 #### Task 2: Design account-takeover controls
 
 - Short description: Specify and prototype controls that reduce suspicious login risk without locking out normal customers. This task develops defensive investigation, threat modelling and remediation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional retailer wants to understand whether a suspicious login sequence represents account takeover or ordinary travel activity.
 
@@ -714,7 +738,7 @@ Reference resources: https://attack.mitre.org/; https://www.nist.gov/cyberframew
 #### Task 3: Run a tabletop response
 
 - Short description: Lead a simulated account-takeover response with containment, evidence preservation, communication and recovery decisions. This task develops defensive investigation, threat modelling and remediation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional retailer wants to understand whether a suspicious login sequence represents account takeover or ordinary travel activity.
 
@@ -747,9 +771,13 @@ Objectives: defensive investigation, threat modelling and remediation; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Retail Account-Takeover Detection Lab.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -766,7 +794,7 @@ Objectives: defensive investigation, threat modelling and remediation; make deci
 #### Task 1: Investigate an authentication anomaly
 
 - Short description: Correlate synthetic login, device and reset events to produce a defensible timeline and risk classification. This task develops defensive investigation, threat modelling and remediation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional retailer wants to understand whether a suspicious login sequence represents account takeover or ordinary travel activity.
 
@@ -791,7 +819,7 @@ Reference resources: https://attack.mitre.org/; https://www.nist.gov/cyberframew
 #### Task 2: Design account-takeover controls
 
 - Short description: Specify and prototype controls that reduce suspicious login risk without locking out normal customers. This task develops defensive investigation, threat modelling and remediation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional retailer wants to understand whether a suspicious login sequence represents account takeover or ordinary travel activity.
 
@@ -816,7 +844,7 @@ Reference resources: https://attack.mitre.org/; https://www.nist.gov/cyberframew
 #### Task 3: Run a tabletop response
 
 - Short description: Lead a simulated account-takeover response with containment, evidence preservation, communication and recovery decisions. This task develops defensive investigation, threat modelling and remediation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional retailer wants to understand whether a suspicious login sequence represents account takeover or ordinary travel activity.
 
@@ -849,9 +877,13 @@ Objectives: defensive investigation, threat modelling and remediation; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Retail Account-Takeover Detection Lab.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -868,7 +900,7 @@ Objectives: defensive investigation, threat modelling and remediation; make deci
 #### Task 1: Investigate an authentication anomaly
 
 - Short description: Correlate synthetic login, device and reset events to produce a defensible timeline and risk classification. This task develops defensive investigation, threat modelling and remediation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional retailer wants to understand whether a suspicious login sequence represents account takeover or ordinary travel activity.
 
@@ -893,7 +925,7 @@ Reference resources: https://attack.mitre.org/; https://www.nist.gov/cyberframew
 #### Task 2: Design account-takeover controls
 
 - Short description: Specify and prototype controls that reduce suspicious login risk without locking out normal customers. This task develops defensive investigation, threat modelling and remediation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional retailer wants to understand whether a suspicious login sequence represents account takeover or ordinary travel activity.
 
@@ -918,7 +950,7 @@ Reference resources: https://attack.mitre.org/; https://www.nist.gov/cyberframew
 #### Task 3: Run a tabletop response
 
 - Short description: Lead a simulated account-takeover response with containment, evidence preservation, communication and recovery decisions. This task develops defensive investigation, threat modelling and remediation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional retailer wants to understand whether a suspicious login sequence represents account takeover or ordinary travel activity.
 
@@ -951,9 +983,13 @@ Objectives: defensive investigation, threat modelling and remediation; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Retail Account-Takeover Detection Lab.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -970,7 +1006,7 @@ Objectives: defensive investigation, threat modelling and remediation; make deci
 #### Task 1: Investigate an authentication anomaly
 
 - Short description: Correlate synthetic login, device and reset events to produce a defensible timeline and risk classification. This task develops defensive investigation, threat modelling and remediation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional retailer wants to understand whether a suspicious login sequence represents account takeover or ordinary travel activity.
 
@@ -995,7 +1031,7 @@ Reference resources: https://attack.mitre.org/; https://www.nist.gov/cyberframew
 #### Task 2: Design account-takeover controls
 
 - Short description: Specify and prototype controls that reduce suspicious login risk without locking out normal customers. This task develops defensive investigation, threat modelling and remediation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional retailer wants to understand whether a suspicious login sequence represents account takeover or ordinary travel activity.
 
@@ -1020,7 +1056,7 @@ Reference resources: https://attack.mitre.org/; https://www.nist.gov/cyberframew
 #### Task 3: Run a tabletop response
 
 - Short description: Lead a simulated account-takeover response with containment, evidence preservation, communication and recovery decisions. This task develops defensive investigation, threat modelling and remediation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional retailer wants to understand whether a suspicious login sequence represents account takeover or ordinary travel activity.
 
@@ -1053,9 +1089,13 @@ Objectives: defensive investigation, threat modelling and remediation; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Retail Account-Takeover Detection Lab.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -1081,7 +1121,7 @@ Objectives: defensive investigation, threat modelling and remediation; make deci
 #### Task 1: Map the client-file risk
 
 - Short description: Create an asset, threat and control register for the agency's file-sharing workflow and rank the highest risks. This task develops risk assessment, governance and practical access protection.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A growing design agency is moving client files between shared drives and cloud tools without a consistent access review.
 
@@ -1106,7 +1146,7 @@ Reference resources: https://www.nist.gov/cyberframework; https://csrc.nist.gov/
 #### Task 2: Prototype an access review
 
 - Short description: Build a repeatable review that detects stale accounts, excessive permissions and missing owners in synthetic access data. This task develops risk assessment, governance and practical access protection.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A growing design agency is moving client files between shared drives and cloud tools without a consistent access review.
 
@@ -1131,7 +1171,7 @@ Reference resources: https://www.nist.gov/cyberframework; https://csrc.nist.gov/
 #### Task 3: Write a security improvement plan
 
 - Short description: Turn the risk register into a prioritised 90-day plan with control owners, evidence and residual-risk decisions. This task develops risk assessment, governance and practical access protection.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A growing design agency is moving client files between shared drives and cloud tools without a consistent access review.
 
@@ -1164,9 +1204,13 @@ Objectives: risk assessment, governance and practical access protection; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Client Data Protection Control Plan.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -1183,7 +1227,7 @@ Objectives: risk assessment, governance and practical access protection; make de
 #### Task 1: Map the client-file risk
 
 - Short description: Create an asset, threat and control register for the agency's file-sharing workflow and rank the highest risks. This task develops risk assessment, governance and practical access protection.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A growing design agency is moving client files between shared drives and cloud tools without a consistent access review.
 
@@ -1208,7 +1252,7 @@ Reference resources: https://www.nist.gov/cyberframework; https://csrc.nist.gov/
 #### Task 2: Prototype an access review
 
 - Short description: Build a repeatable review that detects stale accounts, excessive permissions and missing owners in synthetic access data. This task develops risk assessment, governance and practical access protection.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A growing design agency is moving client files between shared drives and cloud tools without a consistent access review.
 
@@ -1233,7 +1277,7 @@ Reference resources: https://www.nist.gov/cyberframework; https://csrc.nist.gov/
 #### Task 3: Write a security improvement plan
 
 - Short description: Turn the risk register into a prioritised 90-day plan with control owners, evidence and residual-risk decisions. This task develops risk assessment, governance and practical access protection.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A growing design agency is moving client files between shared drives and cloud tools without a consistent access review.
 
@@ -1266,9 +1310,13 @@ Objectives: risk assessment, governance and practical access protection; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Client Data Protection Control Plan.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -1285,7 +1333,7 @@ Objectives: risk assessment, governance and practical access protection; make de
 #### Task 1: Map the client-file risk
 
 - Short description: Create an asset, threat and control register for the agency's file-sharing workflow and rank the highest risks. This task develops risk assessment, governance and practical access protection.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A growing design agency is moving client files between shared drives and cloud tools without a consistent access review.
 
@@ -1310,7 +1358,7 @@ Reference resources: https://www.nist.gov/cyberframework; https://csrc.nist.gov/
 #### Task 2: Prototype an access review
 
 - Short description: Build a repeatable review that detects stale accounts, excessive permissions and missing owners in synthetic access data. This task develops risk assessment, governance and practical access protection.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A growing design agency is moving client files between shared drives and cloud tools without a consistent access review.
 
@@ -1335,7 +1383,7 @@ Reference resources: https://www.nist.gov/cyberframework; https://csrc.nist.gov/
 #### Task 3: Write a security improvement plan
 
 - Short description: Turn the risk register into a prioritised 90-day plan with control owners, evidence and residual-risk decisions. This task develops risk assessment, governance and practical access protection.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A growing design agency is moving client files between shared drives and cloud tools without a consistent access review.
 
@@ -1368,9 +1416,13 @@ Objectives: risk assessment, governance and practical access protection; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Client Data Protection Control Plan.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -1387,7 +1439,7 @@ Objectives: risk assessment, governance and practical access protection; make de
 #### Task 1: Map the client-file risk
 
 - Short description: Create an asset, threat and control register for the agency's file-sharing workflow and rank the highest risks. This task develops risk assessment, governance and practical access protection.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A growing design agency is moving client files between shared drives and cloud tools without a consistent access review.
 
@@ -1412,7 +1464,7 @@ Reference resources: https://www.nist.gov/cyberframework; https://csrc.nist.gov/
 #### Task 2: Prototype an access review
 
 - Short description: Build a repeatable review that detects stale accounts, excessive permissions and missing owners in synthetic access data. This task develops risk assessment, governance and practical access protection.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A growing design agency is moving client files between shared drives and cloud tools without a consistent access review.
 
@@ -1437,7 +1489,7 @@ Reference resources: https://www.nist.gov/cyberframework; https://csrc.nist.gov/
 #### Task 3: Write a security improvement plan
 
 - Short description: Turn the risk register into a prioritised 90-day plan with control owners, evidence and residual-risk decisions. This task develops risk assessment, governance and practical access protection.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A growing design agency is moving client files between shared drives and cloud tools without a consistent access review.
 
@@ -1470,9 +1522,13 @@ Objectives: risk assessment, governance and practical access protection; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Client Data Protection Control Plan.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -1489,7 +1545,7 @@ Objectives: risk assessment, governance and practical access protection; make de
 #### Task 1: Map the client-file risk
 
 - Short description: Create an asset, threat and control register for the agency's file-sharing workflow and rank the highest risks. This task develops risk assessment, governance and practical access protection.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A growing design agency is moving client files between shared drives and cloud tools without a consistent access review.
 
@@ -1514,7 +1570,7 @@ Reference resources: https://www.nist.gov/cyberframework; https://csrc.nist.gov/
 #### Task 2: Prototype an access review
 
 - Short description: Build a repeatable review that detects stale accounts, excessive permissions and missing owners in synthetic access data. This task develops risk assessment, governance and practical access protection.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A growing design agency is moving client files between shared drives and cloud tools without a consistent access review.
 
@@ -1539,7 +1595,7 @@ Reference resources: https://www.nist.gov/cyberframework; https://csrc.nist.gov/
 #### Task 3: Write a security improvement plan
 
 - Short description: Turn the risk register into a prioritised 90-day plan with control owners, evidence and residual-risk decisions. This task develops risk assessment, governance and practical access protection.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A growing design agency is moving client files between shared drives and cloud tools without a consistent access review.
 
@@ -1572,9 +1628,13 @@ Objectives: risk assessment, governance and practical access protection; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Client Data Protection Control Plan.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -1600,7 +1660,7 @@ Objectives: risk assessment, governance and practical access protection; make de
 #### Task 1: Build a scoped test plan
 
 - Short description: Define rules of engagement, test cases and evidence handling for a local vulnerable application. This task develops scoped testing, evidence and remediation in a legal lab.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A training company has authorised a deliberately vulnerable local web application for a security assessment exercise.
 
@@ -1625,7 +1685,7 @@ Reference resources: https://owasp.org/www-project-web-security-testing-guide/; 
 #### Task 2: Verify two lab vulnerabilities
 
 - Short description: Reproduce two non-destructive vulnerabilities in the authorised lab and explain their impact without targeting public systems. This task develops scoped testing, evidence and remediation in a legal lab.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A training company has authorised a deliberately vulnerable local web application for a security assessment exercise.
 
@@ -1650,7 +1710,7 @@ Reference resources: https://owasp.org/www-project-web-security-testing-guide/; 
 #### Task 3: Validate remediation
 
 - Short description: Apply or propose fixes for the findings, add regression checks and demonstrate that the original proof no longer succeeds. This task develops scoped testing, evidence and remediation in a legal lab.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A training company has authorised a deliberately vulnerable local web application for a security assessment exercise.
 
@@ -1683,9 +1743,13 @@ Objectives: scoped testing, evidence and remediation in a legal lab; make decisi
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Authorised Web Security Assessment Report.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -1702,7 +1766,7 @@ Objectives: scoped testing, evidence and remediation in a legal lab; make decisi
 #### Task 1: Build a scoped test plan
 
 - Short description: Define rules of engagement, test cases and evidence handling for a local vulnerable application. This task develops scoped testing, evidence and remediation in a legal lab.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A training company has authorised a deliberately vulnerable local web application for a security assessment exercise.
 
@@ -1727,7 +1791,7 @@ Reference resources: https://owasp.org/www-project-web-security-testing-guide/; 
 #### Task 2: Verify two lab vulnerabilities
 
 - Short description: Reproduce two non-destructive vulnerabilities in the authorised lab and explain their impact without targeting public systems. This task develops scoped testing, evidence and remediation in a legal lab.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A training company has authorised a deliberately vulnerable local web application for a security assessment exercise.
 
@@ -1752,7 +1816,7 @@ Reference resources: https://owasp.org/www-project-web-security-testing-guide/; 
 #### Task 3: Validate remediation
 
 - Short description: Apply or propose fixes for the findings, add regression checks and demonstrate that the original proof no longer succeeds. This task develops scoped testing, evidence and remediation in a legal lab.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A training company has authorised a deliberately vulnerable local web application for a security assessment exercise.
 
@@ -1785,9 +1849,13 @@ Objectives: scoped testing, evidence and remediation in a legal lab; make decisi
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Authorised Web Security Assessment Report.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -1804,7 +1872,7 @@ Objectives: scoped testing, evidence and remediation in a legal lab; make decisi
 #### Task 1: Build a scoped test plan
 
 - Short description: Define rules of engagement, test cases and evidence handling for a local vulnerable application. This task develops scoped testing, evidence and remediation in a legal lab.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A training company has authorised a deliberately vulnerable local web application for a security assessment exercise.
 
@@ -1829,7 +1897,7 @@ Reference resources: https://owasp.org/www-project-web-security-testing-guide/; 
 #### Task 2: Verify two lab vulnerabilities
 
 - Short description: Reproduce two non-destructive vulnerabilities in the authorised lab and explain their impact without targeting public systems. This task develops scoped testing, evidence and remediation in a legal lab.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A training company has authorised a deliberately vulnerable local web application for a security assessment exercise.
 
@@ -1854,7 +1922,7 @@ Reference resources: https://owasp.org/www-project-web-security-testing-guide/; 
 #### Task 3: Validate remediation
 
 - Short description: Apply or propose fixes for the findings, add regression checks and demonstrate that the original proof no longer succeeds. This task develops scoped testing, evidence and remediation in a legal lab.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A training company has authorised a deliberately vulnerable local web application for a security assessment exercise.
 
@@ -1887,9 +1955,13 @@ Objectives: scoped testing, evidence and remediation in a legal lab; make decisi
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Authorised Web Security Assessment Report.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -1906,7 +1978,7 @@ Objectives: scoped testing, evidence and remediation in a legal lab; make decisi
 #### Task 1: Build a scoped test plan
 
 - Short description: Define rules of engagement, test cases and evidence handling for a local vulnerable application. This task develops scoped testing, evidence and remediation in a legal lab.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A training company has authorised a deliberately vulnerable local web application for a security assessment exercise.
 
@@ -1931,7 +2003,7 @@ Reference resources: https://owasp.org/www-project-web-security-testing-guide/; 
 #### Task 2: Verify two lab vulnerabilities
 
 - Short description: Reproduce two non-destructive vulnerabilities in the authorised lab and explain their impact without targeting public systems. This task develops scoped testing, evidence and remediation in a legal lab.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A training company has authorised a deliberately vulnerable local web application for a security assessment exercise.
 
@@ -1956,7 +2028,7 @@ Reference resources: https://owasp.org/www-project-web-security-testing-guide/; 
 #### Task 3: Validate remediation
 
 - Short description: Apply or propose fixes for the findings, add regression checks and demonstrate that the original proof no longer succeeds. This task develops scoped testing, evidence and remediation in a legal lab.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A training company has authorised a deliberately vulnerable local web application for a security assessment exercise.
 
@@ -1989,9 +2061,13 @@ Objectives: scoped testing, evidence and remediation in a legal lab; make decisi
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Authorised Web Security Assessment Report.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -2008,7 +2084,7 @@ Objectives: scoped testing, evidence and remediation in a legal lab; make decisi
 #### Task 1: Build a scoped test plan
 
 - Short description: Define rules of engagement, test cases and evidence handling for a local vulnerable application. This task develops scoped testing, evidence and remediation in a legal lab.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A training company has authorised a deliberately vulnerable local web application for a security assessment exercise.
 
@@ -2033,7 +2109,7 @@ Reference resources: https://owasp.org/www-project-web-security-testing-guide/; 
 #### Task 2: Verify two lab vulnerabilities
 
 - Short description: Reproduce two non-destructive vulnerabilities in the authorised lab and explain their impact without targeting public systems. This task develops scoped testing, evidence and remediation in a legal lab.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A training company has authorised a deliberately vulnerable local web application for a security assessment exercise.
 
@@ -2058,7 +2134,7 @@ Reference resources: https://owasp.org/www-project-web-security-testing-guide/; 
 #### Task 3: Validate remediation
 
 - Short description: Apply or propose fixes for the findings, add regression checks and demonstrate that the original proof no longer succeeds. This task develops scoped testing, evidence and remediation in a legal lab.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A training company has authorised a deliberately vulnerable local web application for a security assessment exercise.
 
@@ -2091,9 +2167,13 @@ Objectives: scoped testing, evidence and remediation in a legal lab; make decisi
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Authorised Web Security Assessment Report.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -2119,7 +2199,7 @@ Objectives: scoped testing, evidence and remediation in a legal lab; make decisi
 #### Task 1: Triage the alert queue
 
 - Short description: Classify synthetic alerts by confidence and impact, deduplicate related events and justify escalation decisions. This task develops alert triage, log correlation and incident escalation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional SaaS provider has supplied a one-day synthetic alert queue after a service account began making unusual API calls.
 
@@ -2144,7 +2224,7 @@ Reference resources: https://sigmahq.io/; https://www.elastic.co/guide/en/observ
 #### Task 2: Create a detection rule
 
 - Short description: Write and test a Sigma-style rule for the suspicious service-account behaviour, including false-positive analysis. This task develops alert triage, log correlation and incident escalation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional SaaS provider has supplied a one-day synthetic alert queue after a service account began making unusual API calls.
 
@@ -2169,7 +2249,7 @@ Reference resources: https://sigmahq.io/; https://www.elastic.co/guide/en/observ
 #### Task 3: Produce an incident handoff
 
 - Short description: Prepare a timeline, scope estimate, containment recommendation and concise handoff for the next analyst shift. This task develops alert triage, log correlation and incident escalation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional SaaS provider has supplied a one-day synthetic alert queue after a service account began making unusual API calls.
 
@@ -2202,9 +2282,13 @@ Objectives: alert triage, log correlation and incident escalation; make decision
 **Requirements:**
 - A domain-specific implementation or engineering analysis for SaaS Service-Account Incident Handoff.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -2221,7 +2305,7 @@ Objectives: alert triage, log correlation and incident escalation; make decision
 #### Task 1: Triage the alert queue
 
 - Short description: Classify synthetic alerts by confidence and impact, deduplicate related events and justify escalation decisions. This task develops alert triage, log correlation and incident escalation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional SaaS provider has supplied a one-day synthetic alert queue after a service account began making unusual API calls.
 
@@ -2246,7 +2330,7 @@ Reference resources: https://sigmahq.io/; https://www.elastic.co/guide/en/observ
 #### Task 2: Create a detection rule
 
 - Short description: Write and test a Sigma-style rule for the suspicious service-account behaviour, including false-positive analysis. This task develops alert triage, log correlation and incident escalation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional SaaS provider has supplied a one-day synthetic alert queue after a service account began making unusual API calls.
 
@@ -2271,7 +2355,7 @@ Reference resources: https://sigmahq.io/; https://www.elastic.co/guide/en/observ
 #### Task 3: Produce an incident handoff
 
 - Short description: Prepare a timeline, scope estimate, containment recommendation and concise handoff for the next analyst shift. This task develops alert triage, log correlation and incident escalation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional SaaS provider has supplied a one-day synthetic alert queue after a service account began making unusual API calls.
 
@@ -2304,9 +2388,13 @@ Objectives: alert triage, log correlation and incident escalation; make decision
 **Requirements:**
 - A domain-specific implementation or engineering analysis for SaaS Service-Account Incident Handoff.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -2323,7 +2411,7 @@ Objectives: alert triage, log correlation and incident escalation; make decision
 #### Task 1: Triage the alert queue
 
 - Short description: Classify synthetic alerts by confidence and impact, deduplicate related events and justify escalation decisions. This task develops alert triage, log correlation and incident escalation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional SaaS provider has supplied a one-day synthetic alert queue after a service account began making unusual API calls.
 
@@ -2348,7 +2436,7 @@ Reference resources: https://sigmahq.io/; https://www.elastic.co/guide/en/observ
 #### Task 2: Create a detection rule
 
 - Short description: Write and test a Sigma-style rule for the suspicious service-account behaviour, including false-positive analysis. This task develops alert triage, log correlation and incident escalation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional SaaS provider has supplied a one-day synthetic alert queue after a service account began making unusual API calls.
 
@@ -2373,7 +2461,7 @@ Reference resources: https://sigmahq.io/; https://www.elastic.co/guide/en/observ
 #### Task 3: Produce an incident handoff
 
 - Short description: Prepare a timeline, scope estimate, containment recommendation and concise handoff for the next analyst shift. This task develops alert triage, log correlation and incident escalation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional SaaS provider has supplied a one-day synthetic alert queue after a service account began making unusual API calls.
 
@@ -2406,9 +2494,13 @@ Objectives: alert triage, log correlation and incident escalation; make decision
 **Requirements:**
 - A domain-specific implementation or engineering analysis for SaaS Service-Account Incident Handoff.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -2425,7 +2517,7 @@ Objectives: alert triage, log correlation and incident escalation; make decision
 #### Task 1: Triage the alert queue
 
 - Short description: Classify synthetic alerts by confidence and impact, deduplicate related events and justify escalation decisions. This task develops alert triage, log correlation and incident escalation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional SaaS provider has supplied a one-day synthetic alert queue after a service account began making unusual API calls.
 
@@ -2450,7 +2542,7 @@ Reference resources: https://sigmahq.io/; https://www.elastic.co/guide/en/observ
 #### Task 2: Create a detection rule
 
 - Short description: Write and test a Sigma-style rule for the suspicious service-account behaviour, including false-positive analysis. This task develops alert triage, log correlation and incident escalation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional SaaS provider has supplied a one-day synthetic alert queue after a service account began making unusual API calls.
 
@@ -2475,7 +2567,7 @@ Reference resources: https://sigmahq.io/; https://www.elastic.co/guide/en/observ
 #### Task 3: Produce an incident handoff
 
 - Short description: Prepare a timeline, scope estimate, containment recommendation and concise handoff for the next analyst shift. This task develops alert triage, log correlation and incident escalation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional SaaS provider has supplied a one-day synthetic alert queue after a service account began making unusual API calls.
 
@@ -2508,9 +2600,13 @@ Objectives: alert triage, log correlation and incident escalation; make decision
 **Requirements:**
 - A domain-specific implementation or engineering analysis for SaaS Service-Account Incident Handoff.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -2527,7 +2623,7 @@ Objectives: alert triage, log correlation and incident escalation; make decision
 #### Task 1: Triage the alert queue
 
 - Short description: Classify synthetic alerts by confidence and impact, deduplicate related events and justify escalation decisions. This task develops alert triage, log correlation and incident escalation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional SaaS provider has supplied a one-day synthetic alert queue after a service account began making unusual API calls.
 
@@ -2552,7 +2648,7 @@ Reference resources: https://sigmahq.io/; https://www.elastic.co/guide/en/observ
 #### Task 2: Create a detection rule
 
 - Short description: Write and test a Sigma-style rule for the suspicious service-account behaviour, including false-positive analysis. This task develops alert triage, log correlation and incident escalation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional SaaS provider has supplied a one-day synthetic alert queue after a service account began making unusual API calls.
 
@@ -2577,7 +2673,7 @@ Reference resources: https://sigmahq.io/; https://www.elastic.co/guide/en/observ
 #### Task 3: Produce an incident handoff
 
 - Short description: Prepare a timeline, scope estimate, containment recommendation and concise handoff for the next analyst shift. This task develops alert triage, log correlation and incident escalation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fictional SaaS provider has supplied a one-day synthetic alert queue after a service account began making unusual API calls.
 
@@ -2610,9 +2706,13 @@ Objectives: alert triage, log correlation and incident escalation; make decision
 **Requirements:**
 - A domain-specific implementation or engineering analysis for SaaS Service-Account Incident Handoff.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -2638,7 +2738,7 @@ Objectives: alert triage, log correlation and incident escalation; make decision
 #### Task 1: Design a catalogue deployment
 
 - Short description: Choose a minimal cloud topology for the API and justify identity, network, storage and cost decisions. This task develops cloud architecture, cost awareness and resilient deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small media team needs a low-cost, repeatable deployment for a public catalogue API with predictable recovery steps.
 
@@ -2663,7 +2763,7 @@ Reference resources: https://developer.hashicorp.com/terraform/docs; https://doc
 #### Task 2: Deploy a reproducible service
 
 - Short description: Package the service and provision a repeatable non-production deployment with health checks and environment configuration. This task develops cloud architecture, cost awareness and resilient deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small media team needs a low-cost, repeatable deployment for a public catalogue API with predictable recovery steps.
 
@@ -2688,7 +2788,7 @@ Reference resources: https://developer.hashicorp.com/terraform/docs; https://doc
 #### Task 3: Test failure and recovery
 
 - Short description: Simulate a service or dependency failure, observe it, recover it, and document the runbook and residual risks. This task develops cloud architecture, cost awareness and resilient deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small media team needs a low-cost, repeatable deployment for a public catalogue API with predictable recovery steps.
 
@@ -2721,9 +2821,13 @@ Objectives: cloud architecture, cost awareness and resilient deployment; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Resilient Media Catalogue Service.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -2740,7 +2844,7 @@ Objectives: cloud architecture, cost awareness and resilient deployment; make de
 #### Task 1: Design a catalogue deployment
 
 - Short description: Choose a minimal cloud topology for the API and justify identity, network, storage and cost decisions. This task develops cloud architecture, cost awareness and resilient deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small media team needs a low-cost, repeatable deployment for a public catalogue API with predictable recovery steps.
 
@@ -2765,7 +2869,7 @@ Reference resources: https://developer.hashicorp.com/terraform/docs; https://doc
 #### Task 2: Deploy a reproducible service
 
 - Short description: Package the service and provision a repeatable non-production deployment with health checks and environment configuration. This task develops cloud architecture, cost awareness and resilient deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small media team needs a low-cost, repeatable deployment for a public catalogue API with predictable recovery steps.
 
@@ -2790,7 +2894,7 @@ Reference resources: https://developer.hashicorp.com/terraform/docs; https://doc
 #### Task 3: Test failure and recovery
 
 - Short description: Simulate a service or dependency failure, observe it, recover it, and document the runbook and residual risks. This task develops cloud architecture, cost awareness and resilient deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small media team needs a low-cost, repeatable deployment for a public catalogue API with predictable recovery steps.
 
@@ -2823,9 +2927,13 @@ Objectives: cloud architecture, cost awareness and resilient deployment; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Resilient Media Catalogue Service.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -2842,7 +2950,7 @@ Objectives: cloud architecture, cost awareness and resilient deployment; make de
 #### Task 1: Design a catalogue deployment
 
 - Short description: Choose a minimal cloud topology for the API and justify identity, network, storage and cost decisions. This task develops cloud architecture, cost awareness and resilient deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small media team needs a low-cost, repeatable deployment for a public catalogue API with predictable recovery steps.
 
@@ -2867,7 +2975,7 @@ Reference resources: https://developer.hashicorp.com/terraform/docs; https://doc
 #### Task 2: Deploy a reproducible service
 
 - Short description: Package the service and provision a repeatable non-production deployment with health checks and environment configuration. This task develops cloud architecture, cost awareness and resilient deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small media team needs a low-cost, repeatable deployment for a public catalogue API with predictable recovery steps.
 
@@ -2892,7 +3000,7 @@ Reference resources: https://developer.hashicorp.com/terraform/docs; https://doc
 #### Task 3: Test failure and recovery
 
 - Short description: Simulate a service or dependency failure, observe it, recover it, and document the runbook and residual risks. This task develops cloud architecture, cost awareness and resilient deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small media team needs a low-cost, repeatable deployment for a public catalogue API with predictable recovery steps.
 
@@ -2925,9 +3033,13 @@ Objectives: cloud architecture, cost awareness and resilient deployment; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Resilient Media Catalogue Service.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -2944,7 +3056,7 @@ Objectives: cloud architecture, cost awareness and resilient deployment; make de
 #### Task 1: Design a catalogue deployment
 
 - Short description: Choose a minimal cloud topology for the API and justify identity, network, storage and cost decisions. This task develops cloud architecture, cost awareness and resilient deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small media team needs a low-cost, repeatable deployment for a public catalogue API with predictable recovery steps.
 
@@ -2994,7 +3106,7 @@ Reference resources: https://developer.hashicorp.com/terraform/docs; https://doc
 #### Task 3: Test failure and recovery
 
 - Short description: Simulate a service or dependency failure, observe it, recover it, and document the runbook and residual risks. This task develops cloud architecture, cost awareness and resilient deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small media team needs a low-cost, repeatable deployment for a public catalogue API with predictable recovery steps.
 
@@ -3027,9 +3139,13 @@ Objectives: cloud architecture, cost awareness and resilient deployment; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Resilient Media Catalogue Service.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -3046,7 +3162,7 @@ Objectives: cloud architecture, cost awareness and resilient deployment; make de
 #### Task 1: Design a catalogue deployment
 
 - Short description: Choose a minimal cloud topology for the API and justify identity, network, storage and cost decisions. This task develops cloud architecture, cost awareness and resilient deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small media team needs a low-cost, repeatable deployment for a public catalogue API with predictable recovery steps.
 
@@ -3096,7 +3212,7 @@ Reference resources: https://developer.hashicorp.com/terraform/docs; https://doc
 #### Task 3: Test failure and recovery
 
 - Short description: Simulate a service or dependency failure, observe it, recover it, and document the runbook and residual risks. This task develops cloud architecture, cost awareness and resilient deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small media team needs a low-cost, repeatable deployment for a public catalogue API with predictable recovery steps.
 
@@ -3129,9 +3245,13 @@ Objectives: cloud architecture, cost awareness and resilient deployment; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Resilient Media Catalogue Service.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -3240,9 +3360,13 @@ Objectives: delivery automation, quality gates and operational feedback; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Release Pipeline for a Small API.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -3342,9 +3466,13 @@ Objectives: delivery automation, quality gates and operational feedback; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Release Pipeline for a Small API.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -3444,9 +3572,13 @@ Objectives: delivery automation, quality gates and operational feedback; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Release Pipeline for a Small API.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -3546,9 +3678,13 @@ Objectives: delivery automation, quality gates and operational feedback; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Release Pipeline for a Small API.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -3648,9 +3784,13 @@ Objectives: delivery automation, quality gates and operational feedback; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Release Pipeline for a Small API.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -3759,9 +3899,13 @@ Objectives: software design, implementation and maintainable delivery; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Workshop Equipment Loan Service.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -3861,9 +4005,13 @@ Objectives: software design, implementation and maintainable delivery; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Workshop Equipment Loan Service.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -3963,9 +4111,13 @@ Objectives: software design, implementation and maintainable delivery; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Workshop Equipment Loan Service.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -4065,9 +4217,13 @@ Objectives: software design, implementation and maintainable delivery; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Workshop Equipment Loan Service.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -4167,9 +4323,13 @@ Objectives: software design, implementation and maintainable delivery; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Workshop Equipment Loan Service.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -4278,9 +4438,13 @@ Objectives: accessible, responsive and usable web interfaces; make decisions tra
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Accessible Repair Quote Portal.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -4380,9 +4544,13 @@ Objectives: accessible, responsive and usable web interfaces; make decisions tra
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Accessible Repair Quote Portal.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -4482,9 +4650,13 @@ Objectives: accessible, responsive and usable web interfaces; make decisions tra
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Accessible Repair Quote Portal.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -4584,9 +4756,13 @@ Objectives: accessible, responsive and usable web interfaces; make decisions tra
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Accessible Repair Quote Portal.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -4686,9 +4862,13 @@ Objectives: accessible, responsive and usable web interfaces; make decisions tra
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Accessible Repair Quote Portal.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -4797,9 +4977,13 @@ Objectives: integrated frontend, backend, database and validation; make decision
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Lab Equipment Reservation Platform.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -4899,9 +5083,13 @@ Objectives: integrated frontend, backend, database and validation; make decision
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Lab Equipment Reservation Platform.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -5001,9 +5189,13 @@ Objectives: integrated frontend, backend, database and validation; make decision
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Lab Equipment Reservation Platform.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -5103,9 +5295,13 @@ Objectives: integrated frontend, backend, database and validation; make decision
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Lab Equipment Reservation Platform.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -5205,9 +5401,13 @@ Objectives: integrated frontend, backend, database and validation; make decision
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Lab Equipment Reservation Platform.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -5316,9 +5516,13 @@ Objectives: mobile UX, local persistence and reliable synchronisation; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Offline Equipment Inspection App.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -5418,9 +5622,13 @@ Objectives: mobile UX, local persistence and reliable synchronisation; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Offline Equipment Inspection App.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -5520,9 +5728,13 @@ Objectives: mobile UX, local persistence and reliable synchronisation; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Offline Equipment Inspection App.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -5622,9 +5834,13 @@ Objectives: mobile UX, local persistence and reliable synchronisation; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Offline Equipment Inspection App.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -5724,9 +5940,13 @@ Objectives: mobile UX, local persistence and reliable synchronisation; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Offline Equipment Inspection App.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - A public HTTPS demo or deployment notes with safe configuration.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -5835,9 +6055,13 @@ Objectives: readable Python automation, data handling and testable scripts; make
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Branch Export Quality Toolkit.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -5937,9 +6161,13 @@ Objectives: readable Python automation, data handling and testable scripts; make
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Branch Export Quality Toolkit.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -6039,9 +6267,13 @@ Objectives: readable Python automation, data handling and testable scripts; make
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Branch Export Quality Toolkit.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -6141,9 +6373,13 @@ Objectives: readable Python automation, data handling and testable scripts; make
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Branch Export Quality Toolkit.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -6243,9 +6479,13 @@ Objectives: readable Python automation, data handling and testable scripts; make
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Branch Export Quality Toolkit.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -6354,9 +6594,13 @@ Objectives: Java application design, persistence and concurrency-aware testing; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Library Circulation Service.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -6456,9 +6700,13 @@ Objectives: Java application design, persistence and concurrency-aware testing; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Library Circulation Service.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -6558,9 +6806,13 @@ Objectives: Java application design, persistence and concurrency-aware testing; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Library Circulation Service.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -6660,9 +6912,13 @@ Objectives: Java application design, persistence and concurrency-aware testing; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Library Circulation Service.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -6762,9 +7018,13 @@ Objectives: Java application design, persistence and concurrency-aware testing; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Library Circulation Service.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -6873,9 +7133,13 @@ Objectives: memory-safe systems programming, diagnostics and performance; make d
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Robust Sensor Message Parser.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -6975,9 +7239,13 @@ Objectives: memory-safe systems programming, diagnostics and performance; make d
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Robust Sensor Message Parser.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -7077,9 +7345,13 @@ Objectives: memory-safe systems programming, diagnostics and performance; make d
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Robust Sensor Message Parser.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -7179,9 +7451,13 @@ Objectives: memory-safe systems programming, diagnostics and performance; make d
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Robust Sensor Message Parser.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -7281,9 +7557,13 @@ Objectives: memory-safe systems programming, diagnostics and performance; make d
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Robust Sensor Message Parser.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -7309,7 +7589,7 @@ Objectives: memory-safe systems programming, diagnostics and performance; make d
 #### Task 1: Select algorithms for dispatch
 
 - Short description: Compare candidate graph and priority-queue approaches for synthetic delivery requests under stated constraints. This task develops algorithm selection, complexity analysis and tested implementation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A delivery coordinator needs routes and queue decisions to remain responsive as the number of orders grows.
 
@@ -7334,7 +7614,7 @@ Reference resources: https://visualgo.net/en; https://cp-algorithms.com/
 #### Task 2: Implement a route planner
 
 - Short description: Build a tested planner that handles disconnected locations, ties and impossible deliveries. This task develops algorithm selection, complexity analysis and tested implementation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A delivery coordinator needs routes and queue decisions to remain responsive as the number of orders grows.
 
@@ -7359,7 +7639,7 @@ Reference resources: https://visualgo.net/en; https://cp-algorithms.com/
 #### Task 3: Find the scaling bottleneck
 
 - Short description: Benchmark input sizes, explain observed complexity and replace one slow operation with evidence. This task develops algorithm selection, complexity analysis and tested implementation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A delivery coordinator needs routes and queue decisions to remain responsive as the number of orders grows.
 
@@ -7392,9 +7672,13 @@ Objectives: algorithm selection, complexity analysis and tested implementation; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Scalable Delivery Route Planner.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -7411,7 +7695,7 @@ Objectives: algorithm selection, complexity analysis and tested implementation; 
 #### Task 1: Select algorithms for dispatch
 
 - Short description: Compare candidate graph and priority-queue approaches for synthetic delivery requests under stated constraints. This task develops algorithm selection, complexity analysis and tested implementation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A delivery coordinator needs routes and queue decisions to remain responsive as the number of orders grows.
 
@@ -7436,7 +7720,7 @@ Reference resources: https://visualgo.net/en; https://cp-algorithms.com/
 #### Task 2: Implement a route planner
 
 - Short description: Build a tested planner that handles disconnected locations, ties and impossible deliveries. This task develops algorithm selection, complexity analysis and tested implementation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A delivery coordinator needs routes and queue decisions to remain responsive as the number of orders grows.
 
@@ -7461,7 +7745,7 @@ Reference resources: https://visualgo.net/en; https://cp-algorithms.com/
 #### Task 3: Find the scaling bottleneck
 
 - Short description: Benchmark input sizes, explain observed complexity and replace one slow operation with evidence. This task develops algorithm selection, complexity analysis and tested implementation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A delivery coordinator needs routes and queue decisions to remain responsive as the number of orders grows.
 
@@ -7494,9 +7778,13 @@ Objectives: algorithm selection, complexity analysis and tested implementation; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Scalable Delivery Route Planner.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -7513,7 +7801,7 @@ Objectives: algorithm selection, complexity analysis and tested implementation; 
 #### Task 1: Select algorithms for dispatch
 
 - Short description: Compare candidate graph and priority-queue approaches for synthetic delivery requests under stated constraints. This task develops algorithm selection, complexity analysis and tested implementation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A delivery coordinator needs routes and queue decisions to remain responsive as the number of orders grows.
 
@@ -7538,7 +7826,7 @@ Reference resources: https://visualgo.net/en; https://cp-algorithms.com/
 #### Task 2: Implement a route planner
 
 - Short description: Build a tested planner that handles disconnected locations, ties and impossible deliveries. This task develops algorithm selection, complexity analysis and tested implementation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A delivery coordinator needs routes and queue decisions to remain responsive as the number of orders grows.
 
@@ -7563,7 +7851,7 @@ Reference resources: https://visualgo.net/en; https://cp-algorithms.com/
 #### Task 3: Find the scaling bottleneck
 
 - Short description: Benchmark input sizes, explain observed complexity and replace one slow operation with evidence. This task develops algorithm selection, complexity analysis and tested implementation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A delivery coordinator needs routes and queue decisions to remain responsive as the number of orders grows.
 
@@ -7596,9 +7884,13 @@ Objectives: algorithm selection, complexity analysis and tested implementation; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Scalable Delivery Route Planner.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -7615,7 +7907,7 @@ Objectives: algorithm selection, complexity analysis and tested implementation; 
 #### Task 1: Select algorithms for dispatch
 
 - Short description: Compare candidate graph and priority-queue approaches for synthetic delivery requests under stated constraints. This task develops algorithm selection, complexity analysis and tested implementation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A delivery coordinator needs routes and queue decisions to remain responsive as the number of orders grows.
 
@@ -7640,7 +7932,7 @@ Reference resources: https://visualgo.net/en; https://cp-algorithms.com/
 #### Task 2: Implement a route planner
 
 - Short description: Build a tested planner that handles disconnected locations, ties and impossible deliveries. This task develops algorithm selection, complexity analysis and tested implementation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A delivery coordinator needs routes and queue decisions to remain responsive as the number of orders grows.
 
@@ -7665,7 +7957,7 @@ Reference resources: https://visualgo.net/en; https://cp-algorithms.com/
 #### Task 3: Find the scaling bottleneck
 
 - Short description: Benchmark input sizes, explain observed complexity and replace one slow operation with evidence. This task develops algorithm selection, complexity analysis and tested implementation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A delivery coordinator needs routes and queue decisions to remain responsive as the number of orders grows.
 
@@ -7698,9 +7990,13 @@ Objectives: algorithm selection, complexity analysis and tested implementation; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Scalable Delivery Route Planner.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -7717,7 +8013,7 @@ Objectives: algorithm selection, complexity analysis and tested implementation; 
 #### Task 1: Select algorithms for dispatch
 
 - Short description: Compare candidate graph and priority-queue approaches for synthetic delivery requests under stated constraints. This task develops algorithm selection, complexity analysis and tested implementation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A delivery coordinator needs routes and queue decisions to remain responsive as the number of orders grows.
 
@@ -7742,7 +8038,7 @@ Reference resources: https://visualgo.net/en; https://cp-algorithms.com/
 #### Task 2: Implement a route planner
 
 - Short description: Build a tested planner that handles disconnected locations, ties and impossible deliveries. This task develops algorithm selection, complexity analysis and tested implementation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A delivery coordinator needs routes and queue decisions to remain responsive as the number of orders grows.
 
@@ -7767,7 +8063,7 @@ Reference resources: https://visualgo.net/en; https://cp-algorithms.com/
 #### Task 3: Find the scaling bottleneck
 
 - Short description: Benchmark input sizes, explain observed complexity and replace one slow operation with evidence. This task develops algorithm selection, complexity analysis and tested implementation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A delivery coordinator needs routes and queue decisions to remain responsive as the number of orders grows.
 
@@ -7800,9 +8096,13 @@ Objectives: algorithm selection, complexity analysis and tested implementation; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Scalable Delivery Route Planner.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -7828,7 +8128,7 @@ Objectives: algorithm selection, complexity analysis and tested implementation; 
 #### Task 1: Repair the clinic data model
 
 - Short description: Transform a deliberately denormalised appointment export into entities, keys and integrity rules. This task develops data modelling, integrity, migrations and operational database care.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A clinic's appointment system has duplicated patient records and slow searches after years of imports.
 
@@ -7853,7 +8153,7 @@ Reference resources: https://www.postgresql.org/docs/current/ddl.html; https://w
 #### Task 2: Implement a safe migration
 
 - Short description: Create tables, constraints, seed data and a reversible migration plan that preserves valid records. This task develops data modelling, integrity, migrations and operational database care.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A clinic's appointment system has duplicated patient records and slow searches after years of imports.
 
@@ -7878,7 +8178,7 @@ Reference resources: https://www.postgresql.org/docs/current/ddl.html; https://w
 #### Task 3: Tune and recover the database
 
 - Short description: Use query plans to justify an index and demonstrate backup/restore with documented failure assumptions. This task develops data modelling, integrity, migrations and operational database care.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A clinic's appointment system has duplicated patient records and slow searches after years of imports.
 
@@ -7911,9 +8211,13 @@ Objectives: data modelling, integrity, migrations and operational database care;
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Clinic Appointment Data Foundation.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -7930,7 +8234,7 @@ Objectives: data modelling, integrity, migrations and operational database care;
 #### Task 1: Repair the clinic data model
 
 - Short description: Transform a deliberately denormalised appointment export into entities, keys and integrity rules. This task develops data modelling, integrity, migrations and operational database care.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A clinic's appointment system has duplicated patient records and slow searches after years of imports.
 
@@ -7955,7 +8259,7 @@ Reference resources: https://www.postgresql.org/docs/current/ddl.html; https://w
 #### Task 2: Implement a safe migration
 
 - Short description: Create tables, constraints, seed data and a reversible migration plan that preserves valid records. This task develops data modelling, integrity, migrations and operational database care.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A clinic's appointment system has duplicated patient records and slow searches after years of imports.
 
@@ -7980,7 +8284,7 @@ Reference resources: https://www.postgresql.org/docs/current/ddl.html; https://w
 #### Task 3: Tune and recover the database
 
 - Short description: Use query plans to justify an index and demonstrate backup/restore with documented failure assumptions. This task develops data modelling, integrity, migrations and operational database care.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A clinic's appointment system has duplicated patient records and slow searches after years of imports.
 
@@ -8013,9 +8317,13 @@ Objectives: data modelling, integrity, migrations and operational database care;
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Clinic Appointment Data Foundation.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -8032,7 +8340,7 @@ Objectives: data modelling, integrity, migrations and operational database care;
 #### Task 1: Repair the clinic data model
 
 - Short description: Transform a deliberately denormalised appointment export into entities, keys and integrity rules. This task develops data modelling, integrity, migrations and operational database care.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A clinic's appointment system has duplicated patient records and slow searches after years of imports.
 
@@ -8057,7 +8365,7 @@ Reference resources: https://www.postgresql.org/docs/current/ddl.html; https://w
 #### Task 2: Implement a safe migration
 
 - Short description: Create tables, constraints, seed data and a reversible migration plan that preserves valid records. This task develops data modelling, integrity, migrations and operational database care.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A clinic's appointment system has duplicated patient records and slow searches after years of imports.
 
@@ -8082,7 +8390,7 @@ Reference resources: https://www.postgresql.org/docs/current/ddl.html; https://w
 #### Task 3: Tune and recover the database
 
 - Short description: Use query plans to justify an index and demonstrate backup/restore with documented failure assumptions. This task develops data modelling, integrity, migrations and operational database care.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A clinic's appointment system has duplicated patient records and slow searches after years of imports.
 
@@ -8115,9 +8423,13 @@ Objectives: data modelling, integrity, migrations and operational database care;
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Clinic Appointment Data Foundation.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -8134,7 +8446,7 @@ Objectives: data modelling, integrity, migrations and operational database care;
 #### Task 1: Repair the clinic data model
 
 - Short description: Transform a deliberately denormalised appointment export into entities, keys and integrity rules. This task develops data modelling, integrity, migrations and operational database care.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A clinic's appointment system has duplicated patient records and slow searches after years of imports.
 
@@ -8159,7 +8471,7 @@ Reference resources: https://www.postgresql.org/docs/current/ddl.html; https://w
 #### Task 2: Implement a safe migration
 
 - Short description: Create tables, constraints, seed data and a reversible migration plan that preserves valid records. This task develops data modelling, integrity, migrations and operational database care.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A clinic's appointment system has duplicated patient records and slow searches after years of imports.
 
@@ -8184,7 +8496,7 @@ Reference resources: https://www.postgresql.org/docs/current/ddl.html; https://w
 #### Task 3: Tune and recover the database
 
 - Short description: Use query plans to justify an index and demonstrate backup/restore with documented failure assumptions. This task develops data modelling, integrity, migrations and operational database care.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A clinic's appointment system has duplicated patient records and slow searches after years of imports.
 
@@ -8217,9 +8529,13 @@ Objectives: data modelling, integrity, migrations and operational database care;
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Clinic Appointment Data Foundation.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -8236,7 +8552,7 @@ Objectives: data modelling, integrity, migrations and operational database care;
 #### Task 1: Repair the clinic data model
 
 - Short description: Transform a deliberately denormalised appointment export into entities, keys and integrity rules. This task develops data modelling, integrity, migrations and operational database care.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A clinic's appointment system has duplicated patient records and slow searches after years of imports.
 
@@ -8261,7 +8577,7 @@ Reference resources: https://www.postgresql.org/docs/current/ddl.html; https://w
 #### Task 2: Implement a safe migration
 
 - Short description: Create tables, constraints, seed data and a reversible migration plan that preserves valid records. This task develops data modelling, integrity, migrations and operational database care.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A clinic's appointment system has duplicated patient records and slow searches after years of imports.
 
@@ -8286,7 +8602,7 @@ Reference resources: https://www.postgresql.org/docs/current/ddl.html; https://w
 #### Task 3: Tune and recover the database
 
 - Short description: Use query plans to justify an index and demonstrate backup/restore with documented failure assumptions. This task develops data modelling, integrity, migrations and operational database care.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A clinic's appointment system has duplicated patient records and slow searches after years of imports.
 
@@ -8319,9 +8635,13 @@ Objectives: data modelling, integrity, migrations and operational database care;
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Clinic Appointment Data Foundation.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -8347,7 +8667,7 @@ Objectives: data modelling, integrity, migrations and operational database care;
 #### Task 1: Define trustworthy retention metrics
 
 - Short description: Resolve ambiguous customer, subscription and cancellation definitions before writing queries. This task develops analytical SQL, data quality and decision-ready reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A subscription business wants to understand churn, failed payments and support workload from a synthetic warehouse.
 
@@ -8372,7 +8692,7 @@ Reference resources: https://www.postgresql.org/docs/current/tutorial.html; http
 #### Task 2: Build the churn analysis
 
 - Short description: Write auditable queries using CTEs and window functions to explain churn by cohort and plan. This task develops analytical SQL, data quality and decision-ready reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A subscription business wants to understand churn, failed payments and support workload from a synthetic warehouse.
 
@@ -8397,7 +8717,7 @@ Reference resources: https://www.postgresql.org/docs/current/tutorial.html; http
 #### Task 3: Challenge the dashboard numbers
 
 - Short description: Create reconciliation checks, investigate an injected data-quality issue and document metric limitations. This task develops analytical SQL, data quality and decision-ready reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A subscription business wants to understand churn, failed payments and support workload from a synthetic warehouse.
 
@@ -8430,9 +8750,13 @@ Objectives: analytical SQL, data quality and decision-ready reporting; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Subscription Retention Analysis Pack.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -8449,7 +8773,7 @@ Objectives: analytical SQL, data quality and decision-ready reporting; make deci
 #### Task 1: Define trustworthy retention metrics
 
 - Short description: Resolve ambiguous customer, subscription and cancellation definitions before writing queries. This task develops analytical SQL, data quality and decision-ready reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A subscription business wants to understand churn, failed payments and support workload from a synthetic warehouse.
 
@@ -8474,7 +8798,7 @@ Reference resources: https://www.postgresql.org/docs/current/tutorial.html; http
 #### Task 2: Build the churn analysis
 
 - Short description: Write auditable queries using CTEs and window functions to explain churn by cohort and plan. This task develops analytical SQL, data quality and decision-ready reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A subscription business wants to understand churn, failed payments and support workload from a synthetic warehouse.
 
@@ -8499,7 +8823,7 @@ Reference resources: https://www.postgresql.org/docs/current/tutorial.html; http
 #### Task 3: Challenge the dashboard numbers
 
 - Short description: Create reconciliation checks, investigate an injected data-quality issue and document metric limitations. This task develops analytical SQL, data quality and decision-ready reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A subscription business wants to understand churn, failed payments and support workload from a synthetic warehouse.
 
@@ -8532,9 +8856,13 @@ Objectives: analytical SQL, data quality and decision-ready reporting; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Subscription Retention Analysis Pack.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -8551,7 +8879,7 @@ Objectives: analytical SQL, data quality and decision-ready reporting; make deci
 #### Task 1: Define trustworthy retention metrics
 
 - Short description: Resolve ambiguous customer, subscription and cancellation definitions before writing queries. This task develops analytical SQL, data quality and decision-ready reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A subscription business wants to understand churn, failed payments and support workload from a synthetic warehouse.
 
@@ -8576,7 +8904,7 @@ Reference resources: https://www.postgresql.org/docs/current/tutorial.html; http
 #### Task 2: Build the churn analysis
 
 - Short description: Write auditable queries using CTEs and window functions to explain churn by cohort and plan. This task develops analytical SQL, data quality and decision-ready reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A subscription business wants to understand churn, failed payments and support workload from a synthetic warehouse.
 
@@ -8601,7 +8929,7 @@ Reference resources: https://www.postgresql.org/docs/current/tutorial.html; http
 #### Task 3: Challenge the dashboard numbers
 
 - Short description: Create reconciliation checks, investigate an injected data-quality issue and document metric limitations. This task develops analytical SQL, data quality and decision-ready reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A subscription business wants to understand churn, failed payments and support workload from a synthetic warehouse.
 
@@ -8634,9 +8962,13 @@ Objectives: analytical SQL, data quality and decision-ready reporting; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Subscription Retention Analysis Pack.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -8653,7 +8985,7 @@ Objectives: analytical SQL, data quality and decision-ready reporting; make deci
 #### Task 1: Define trustworthy retention metrics
 
 - Short description: Resolve ambiguous customer, subscription and cancellation definitions before writing queries. This task develops analytical SQL, data quality and decision-ready reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A subscription business wants to understand churn, failed payments and support workload from a synthetic warehouse.
 
@@ -8678,7 +9010,7 @@ Reference resources: https://www.postgresql.org/docs/current/tutorial.html; http
 #### Task 2: Build the churn analysis
 
 - Short description: Write auditable queries using CTEs and window functions to explain churn by cohort and plan. This task develops analytical SQL, data quality and decision-ready reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A subscription business wants to understand churn, failed payments and support workload from a synthetic warehouse.
 
@@ -8703,7 +9035,7 @@ Reference resources: https://www.postgresql.org/docs/current/tutorial.html; http
 #### Task 3: Challenge the dashboard numbers
 
 - Short description: Create reconciliation checks, investigate an injected data-quality issue and document metric limitations. This task develops analytical SQL, data quality and decision-ready reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A subscription business wants to understand churn, failed payments and support workload from a synthetic warehouse.
 
@@ -8736,9 +9068,13 @@ Objectives: analytical SQL, data quality and decision-ready reporting; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Subscription Retention Analysis Pack.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -8755,7 +9091,7 @@ Objectives: analytical SQL, data quality and decision-ready reporting; make deci
 #### Task 1: Define trustworthy retention metrics
 
 - Short description: Resolve ambiguous customer, subscription and cancellation definitions before writing queries. This task develops analytical SQL, data quality and decision-ready reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A subscription business wants to understand churn, failed payments and support workload from a synthetic warehouse.
 
@@ -8780,7 +9116,7 @@ Reference resources: https://www.postgresql.org/docs/current/tutorial.html; http
 #### Task 2: Build the churn analysis
 
 - Short description: Write auditable queries using CTEs and window functions to explain churn by cohort and plan. This task develops analytical SQL, data quality and decision-ready reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A subscription business wants to understand churn, failed payments and support workload from a synthetic warehouse.
 
@@ -8805,7 +9141,7 @@ Reference resources: https://www.postgresql.org/docs/current/tutorial.html; http
 #### Task 3: Challenge the dashboard numbers
 
 - Short description: Create reconciliation checks, investigate an injected data-quality issue and document metric limitations. This task develops analytical SQL, data quality and decision-ready reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A subscription business wants to understand churn, failed payments and support workload from a synthetic warehouse.
 
@@ -8838,9 +9174,13 @@ Objectives: analytical SQL, data quality and decision-ready reporting; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Subscription Retention Analysis Pack.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -8866,7 +9206,7 @@ Objectives: analytical SQL, data quality and decision-ready reporting; make deci
 #### Task 1: Frame the routing decision
 
 - Short description: Define labels, cost of wrong routing, data limitations and a human fallback for synthetic requests. This task develops applied intelligent systems, evaluation and responsible deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A campus help desk wants to route incoming requests to the right team while retaining human review for uncertain cases.
 
@@ -8891,7 +9231,7 @@ Reference resources: https://scikit-learn.org/stable/user_guide.html; https://ww
 #### Task 2: Prototype request routing
 
 - Short description: Build and compare a simple classifier or rule-assisted system using a documented train/test split. This task develops applied intelligent systems, evaluation and responsible deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A campus help desk wants to route incoming requests to the right team while retaining human review for uncertain cases.
 
@@ -8916,7 +9256,7 @@ Reference resources: https://scikit-learn.org/stable/user_guide.html; https://ww
 #### Task 3: Evaluate responsible use
 
 - Short description: Measure error categories, confidence thresholds and subgroup limitations, then recommend a safe rollout. This task develops applied intelligent systems, evaluation and responsible deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A campus help desk wants to route incoming requests to the right team while retaining human review for uncertain cases.
 
@@ -8949,9 +9289,13 @@ Objectives: applied intelligent systems, evaluation and responsible deployment; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Human-Reviewed Help Desk Router.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -8968,7 +9312,7 @@ Objectives: applied intelligent systems, evaluation and responsible deployment; 
 #### Task 1: Frame the routing decision
 
 - Short description: Define labels, cost of wrong routing, data limitations and a human fallback for synthetic requests. This task develops applied intelligent systems, evaluation and responsible deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A campus help desk wants to route incoming requests to the right team while retaining human review for uncertain cases.
 
@@ -8993,7 +9337,7 @@ Reference resources: https://scikit-learn.org/stable/user_guide.html; https://ww
 #### Task 2: Prototype request routing
 
 - Short description: Build and compare a simple classifier or rule-assisted system using a documented train/test split. This task develops applied intelligent systems, evaluation and responsible deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A campus help desk wants to route incoming requests to the right team while retaining human review for uncertain cases.
 
@@ -9018,7 +9362,7 @@ Reference resources: https://scikit-learn.org/stable/user_guide.html; https://ww
 #### Task 3: Evaluate responsible use
 
 - Short description: Measure error categories, confidence thresholds and subgroup limitations, then recommend a safe rollout. This task develops applied intelligent systems, evaluation and responsible deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A campus help desk wants to route incoming requests to the right team while retaining human review for uncertain cases.
 
@@ -9051,9 +9395,13 @@ Objectives: applied intelligent systems, evaluation and responsible deployment; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Human-Reviewed Help Desk Router.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -9070,7 +9418,7 @@ Objectives: applied intelligent systems, evaluation and responsible deployment; 
 #### Task 1: Frame the routing decision
 
 - Short description: Define labels, cost of wrong routing, data limitations and a human fallback for synthetic requests. This task develops applied intelligent systems, evaluation and responsible deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A campus help desk wants to route incoming requests to the right team while retaining human review for uncertain cases.
 
@@ -9095,7 +9443,7 @@ Reference resources: https://scikit-learn.org/stable/user_guide.html; https://ww
 #### Task 2: Prototype request routing
 
 - Short description: Build and compare a simple classifier or rule-assisted system using a documented train/test split. This task develops applied intelligent systems, evaluation and responsible deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A campus help desk wants to route incoming requests to the right team while retaining human review for uncertain cases.
 
@@ -9120,7 +9468,7 @@ Reference resources: https://scikit-learn.org/stable/user_guide.html; https://ww
 #### Task 3: Evaluate responsible use
 
 - Short description: Measure error categories, confidence thresholds and subgroup limitations, then recommend a safe rollout. This task develops applied intelligent systems, evaluation and responsible deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A campus help desk wants to route incoming requests to the right team while retaining human review for uncertain cases.
 
@@ -9153,9 +9501,13 @@ Objectives: applied intelligent systems, evaluation and responsible deployment; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Human-Reviewed Help Desk Router.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -9172,7 +9524,7 @@ Objectives: applied intelligent systems, evaluation and responsible deployment; 
 #### Task 1: Frame the routing decision
 
 - Short description: Define labels, cost of wrong routing, data limitations and a human fallback for synthetic requests. This task develops applied intelligent systems, evaluation and responsible deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A campus help desk wants to route incoming requests to the right team while retaining human review for uncertain cases.
 
@@ -9222,7 +9574,7 @@ Reference resources: https://scikit-learn.org/stable/user_guide.html; https://ww
 #### Task 3: Evaluate responsible use
 
 - Short description: Measure error categories, confidence thresholds and subgroup limitations, then recommend a safe rollout. This task develops applied intelligent systems, evaluation and responsible deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A campus help desk wants to route incoming requests to the right team while retaining human review for uncertain cases.
 
@@ -9255,9 +9607,13 @@ Objectives: applied intelligent systems, evaluation and responsible deployment; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Human-Reviewed Help Desk Router.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -9274,7 +9630,7 @@ Objectives: applied intelligent systems, evaluation and responsible deployment; 
 #### Task 1: Frame the routing decision
 
 - Short description: Define labels, cost of wrong routing, data limitations and a human fallback for synthetic requests. This task develops applied intelligent systems, evaluation and responsible deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A campus help desk wants to route incoming requests to the right team while retaining human review for uncertain cases.
 
@@ -9324,7 +9680,7 @@ Reference resources: https://scikit-learn.org/stable/user_guide.html; https://ww
 #### Task 3: Evaluate responsible use
 
 - Short description: Measure error categories, confidence thresholds and subgroup limitations, then recommend a safe rollout. This task develops applied intelligent systems, evaluation and responsible deployment.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A campus help desk wants to route incoming requests to the right team while retaining human review for uncertain cases.
 
@@ -9357,9 +9713,13 @@ Objectives: applied intelligent systems, evaluation and responsible deployment; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Human-Reviewed Help Desk Router.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -9385,7 +9745,7 @@ Objectives: applied intelligent systems, evaluation and responsible deployment; 
 #### Task 1: Prepare demand data
 
 - Short description: Inspect a synthetic time-indexed dataset, prevent leakage and define a forecast evaluation protocol. This task develops reproducible modelling, validation and decision-focused evaluation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A parts distributor wants to forecast next-week demand for common components without overstating model certainty.
 
@@ -9410,7 +9770,7 @@ Reference resources: https://scikit-learn.org/stable/model_selection.html; https
 #### Task 2: Compare forecasting baselines
 
 - Short description: Implement a baseline and at least two models, comparing them with metrics relevant to inventory decisions. This task develops reproducible modelling, validation and decision-focused evaluation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A parts distributor wants to forecast next-week demand for common components without overstating model certainty.
 
@@ -9435,7 +9795,7 @@ Reference resources: https://scikit-learn.org/stable/model_selection.html; https
 #### Task 3: Explain failure cases
 
 - Short description: Slice errors by product and season, calibrate expectations and propose an evidence-based improvement. This task develops reproducible modelling, validation and decision-focused evaluation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A parts distributor wants to forecast next-week demand for common components without overstating model certainty.
 
@@ -9468,9 +9828,13 @@ Objectives: reproducible modelling, validation and decision-focused evaluation; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Component Demand Forecasting Study.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -9487,7 +9851,7 @@ Objectives: reproducible modelling, validation and decision-focused evaluation; 
 #### Task 1: Prepare demand data
 
 - Short description: Inspect a synthetic time-indexed dataset, prevent leakage and define a forecast evaluation protocol. This task develops reproducible modelling, validation and decision-focused evaluation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A parts distributor wants to forecast next-week demand for common components without overstating model certainty.
 
@@ -9512,7 +9876,7 @@ Reference resources: https://scikit-learn.org/stable/model_selection.html; https
 #### Task 2: Compare forecasting baselines
 
 - Short description: Implement a baseline and at least two models, comparing them with metrics relevant to inventory decisions. This task develops reproducible modelling, validation and decision-focused evaluation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A parts distributor wants to forecast next-week demand for common components without overstating model certainty.
 
@@ -9537,7 +9901,7 @@ Reference resources: https://scikit-learn.org/stable/model_selection.html; https
 #### Task 3: Explain failure cases
 
 - Short description: Slice errors by product and season, calibrate expectations and propose an evidence-based improvement. This task develops reproducible modelling, validation and decision-focused evaluation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A parts distributor wants to forecast next-week demand for common components without overstating model certainty.
 
@@ -9570,9 +9934,13 @@ Objectives: reproducible modelling, validation and decision-focused evaluation; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Component Demand Forecasting Study.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -9589,7 +9957,7 @@ Objectives: reproducible modelling, validation and decision-focused evaluation; 
 #### Task 1: Prepare demand data
 
 - Short description: Inspect a synthetic time-indexed dataset, prevent leakage and define a forecast evaluation protocol. This task develops reproducible modelling, validation and decision-focused evaluation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A parts distributor wants to forecast next-week demand for common components without overstating model certainty.
 
@@ -9614,7 +9982,7 @@ Reference resources: https://scikit-learn.org/stable/model_selection.html; https
 #### Task 2: Compare forecasting baselines
 
 - Short description: Implement a baseline and at least two models, comparing them with metrics relevant to inventory decisions. This task develops reproducible modelling, validation and decision-focused evaluation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A parts distributor wants to forecast next-week demand for common components without overstating model certainty.
 
@@ -9639,7 +10007,7 @@ Reference resources: https://scikit-learn.org/stable/model_selection.html; https
 #### Task 3: Explain failure cases
 
 - Short description: Slice errors by product and season, calibrate expectations and propose an evidence-based improvement. This task develops reproducible modelling, validation and decision-focused evaluation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A parts distributor wants to forecast next-week demand for common components without overstating model certainty.
 
@@ -9672,9 +10040,13 @@ Objectives: reproducible modelling, validation and decision-focused evaluation; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Component Demand Forecasting Study.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -9691,7 +10063,7 @@ Objectives: reproducible modelling, validation and decision-focused evaluation; 
 #### Task 1: Prepare demand data
 
 - Short description: Inspect a synthetic time-indexed dataset, prevent leakage and define a forecast evaluation protocol. This task develops reproducible modelling, validation and decision-focused evaluation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A parts distributor wants to forecast next-week demand for common components without overstating model certainty.
 
@@ -9741,7 +10113,7 @@ Reference resources: https://scikit-learn.org/stable/model_selection.html; https
 #### Task 3: Explain failure cases
 
 - Short description: Slice errors by product and season, calibrate expectations and propose an evidence-based improvement. This task develops reproducible modelling, validation and decision-focused evaluation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A parts distributor wants to forecast next-week demand for common components without overstating model certainty.
 
@@ -9774,9 +10146,13 @@ Objectives: reproducible modelling, validation and decision-focused evaluation; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Component Demand Forecasting Study.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -9793,7 +10169,7 @@ Objectives: reproducible modelling, validation and decision-focused evaluation; 
 #### Task 1: Prepare demand data
 
 - Short description: Inspect a synthetic time-indexed dataset, prevent leakage and define a forecast evaluation protocol. This task develops reproducible modelling, validation and decision-focused evaluation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A parts distributor wants to forecast next-week demand for common components without overstating model certainty.
 
@@ -9843,7 +10219,7 @@ Reference resources: https://scikit-learn.org/stable/model_selection.html; https
 #### Task 3: Explain failure cases
 
 - Short description: Slice errors by product and season, calibrate expectations and propose an evidence-based improvement. This task develops reproducible modelling, validation and decision-focused evaluation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A parts distributor wants to forecast next-week demand for common components without overstating model certainty.
 
@@ -9876,9 +10252,13 @@ Objectives: reproducible modelling, validation and decision-focused evaluation; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Component Demand Forecasting Study.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -9904,7 +10284,7 @@ Objectives: reproducible modelling, validation and decision-focused evaluation; 
 #### Task 1: Audit the image dataset
 
 - Short description: Quantify class balance, duplicates, lighting variation and split leakage in a supplied small dataset. This task develops neural-network experimentation, reproducibility and failure analysis.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A quality team wants to classify images of manufactured parts, but lighting and class imbalance make accuracy misleading.
 
@@ -9929,7 +10309,7 @@ Reference resources: https://pytorch.org/tutorials/; https://www.tensorflow.org/
 #### Task 2: Train a transparent baseline
 
 - Short description: Train a reproducible image classifier and compare augmentation choices using validation metrics. This task develops neural-network experimentation, reproducibility and failure analysis.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A quality team wants to classify images of manufactured parts, but lighting and class imbalance make accuracy misleading.
 
@@ -9954,7 +10334,7 @@ Reference resources: https://pytorch.org/tutorials/; https://www.tensorflow.org/
 #### Task 3: Diagnose model mistakes
 
 - Short description: Use confusion matrices and example review to identify failure modes and propose a safe improvement. This task develops neural-network experimentation, reproducibility and failure analysis.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A quality team wants to classify images of manufactured parts, but lighting and class imbalance make accuracy misleading.
 
@@ -9987,9 +10367,13 @@ Objectives: neural-network experimentation, reproducibility and failure analysis
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Manufacturing Visual Defect Classifier.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -10006,7 +10390,7 @@ Objectives: neural-network experimentation, reproducibility and failure analysis
 #### Task 1: Audit the image dataset
 
 - Short description: Quantify class balance, duplicates, lighting variation and split leakage in a supplied small dataset. This task develops neural-network experimentation, reproducibility and failure analysis.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A quality team wants to classify images of manufactured parts, but lighting and class imbalance make accuracy misleading.
 
@@ -10031,7 +10415,7 @@ Reference resources: https://pytorch.org/tutorials/; https://www.tensorflow.org/
 #### Task 2: Train a transparent baseline
 
 - Short description: Train a reproducible image classifier and compare augmentation choices using validation metrics. This task develops neural-network experimentation, reproducibility and failure analysis.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A quality team wants to classify images of manufactured parts, but lighting and class imbalance make accuracy misleading.
 
@@ -10056,7 +10440,7 @@ Reference resources: https://pytorch.org/tutorials/; https://www.tensorflow.org/
 #### Task 3: Diagnose model mistakes
 
 - Short description: Use confusion matrices and example review to identify failure modes and propose a safe improvement. This task develops neural-network experimentation, reproducibility and failure analysis.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A quality team wants to classify images of manufactured parts, but lighting and class imbalance make accuracy misleading.
 
@@ -10089,9 +10473,13 @@ Objectives: neural-network experimentation, reproducibility and failure analysis
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Manufacturing Visual Defect Classifier.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -10108,7 +10496,7 @@ Objectives: neural-network experimentation, reproducibility and failure analysis
 #### Task 1: Audit the image dataset
 
 - Short description: Quantify class balance, duplicates, lighting variation and split leakage in a supplied small dataset. This task develops neural-network experimentation, reproducibility and failure analysis.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A quality team wants to classify images of manufactured parts, but lighting and class imbalance make accuracy misleading.
 
@@ -10133,7 +10521,7 @@ Reference resources: https://pytorch.org/tutorials/; https://www.tensorflow.org/
 #### Task 2: Train a transparent baseline
 
 - Short description: Train a reproducible image classifier and compare augmentation choices using validation metrics. This task develops neural-network experimentation, reproducibility and failure analysis.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A quality team wants to classify images of manufactured parts, but lighting and class imbalance make accuracy misleading.
 
@@ -10158,7 +10546,7 @@ Reference resources: https://pytorch.org/tutorials/; https://www.tensorflow.org/
 #### Task 3: Diagnose model mistakes
 
 - Short description: Use confusion matrices and example review to identify failure modes and propose a safe improvement. This task develops neural-network experimentation, reproducibility and failure analysis.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A quality team wants to classify images of manufactured parts, but lighting and class imbalance make accuracy misleading.
 
@@ -10191,9 +10579,13 @@ Objectives: neural-network experimentation, reproducibility and failure analysis
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Manufacturing Visual Defect Classifier.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -10210,7 +10602,7 @@ Objectives: neural-network experimentation, reproducibility and failure analysis
 #### Task 1: Audit the image dataset
 
 - Short description: Quantify class balance, duplicates, lighting variation and split leakage in a supplied small dataset. This task develops neural-network experimentation, reproducibility and failure analysis.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A quality team wants to classify images of manufactured parts, but lighting and class imbalance make accuracy misleading.
 
@@ -10260,7 +10652,7 @@ Reference resources: https://pytorch.org/tutorials/; https://www.tensorflow.org/
 #### Task 3: Diagnose model mistakes
 
 - Short description: Use confusion matrices and example review to identify failure modes and propose a safe improvement. This task develops neural-network experimentation, reproducibility and failure analysis.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A quality team wants to classify images of manufactured parts, but lighting and class imbalance make accuracy misleading.
 
@@ -10293,9 +10685,13 @@ Objectives: neural-network experimentation, reproducibility and failure analysis
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Manufacturing Visual Defect Classifier.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -10312,7 +10708,7 @@ Objectives: neural-network experimentation, reproducibility and failure analysis
 #### Task 1: Audit the image dataset
 
 - Short description: Quantify class balance, duplicates, lighting variation and split leakage in a supplied small dataset. This task develops neural-network experimentation, reproducibility and failure analysis.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A quality team wants to classify images of manufactured parts, but lighting and class imbalance make accuracy misleading.
 
@@ -10362,7 +10758,7 @@ Reference resources: https://pytorch.org/tutorials/; https://www.tensorflow.org/
 #### Task 3: Diagnose model mistakes
 
 - Short description: Use confusion matrices and example review to identify failure modes and propose a safe improvement. This task develops neural-network experimentation, reproducibility and failure analysis.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A quality team wants to classify images of manufactured parts, but lighting and class imbalance make accuracy misleading.
 
@@ -10395,9 +10791,13 @@ Objectives: neural-network experimentation, reproducibility and failure analysis
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Manufacturing Visual Defect Classifier.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -10423,7 +10823,7 @@ Objectives: neural-network experimentation, reproducibility and failure analysis
 #### Task 1: Audit delay data
 
 - Short description: Assess missingness, bias, time definitions and data quality before making comparisons. This task develops statistical reasoning, reproducible analysis and careful communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A hospital operations team wants to understand appointment delays while avoiding claims that the synthetic data proves clinical causes.
 
@@ -10448,7 +10848,7 @@ Reference resources: https://docs.scipy.org/doc/scipy/; https://seaborn.pydata.o
 #### Task 2: Explain operational variation
 
 - Short description: Use suitable summaries and uncertainty-aware comparisons to identify where delays differ in the synthetic data. This task develops statistical reasoning, reproducible analysis and careful communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A hospital operations team wants to understand appointment delays while avoiding claims that the synthetic data proves clinical causes.
 
@@ -10473,7 +10873,7 @@ Reference resources: https://docs.scipy.org/doc/scipy/; https://seaborn.pydata.o
 #### Task 3: Write a decision brief
 
 - Short description: Translate findings into operational options while separating association, uncertainty and unsupported causal claims. This task develops statistical reasoning, reproducible analysis and careful communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A hospital operations team wants to understand appointment delays while avoiding claims that the synthetic data proves clinical causes.
 
@@ -10506,9 +10906,13 @@ Objectives: statistical reasoning, reproducible analysis and careful communicati
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Appointment Delay Evidence Brief.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -10525,7 +10929,7 @@ Objectives: statistical reasoning, reproducible analysis and careful communicati
 #### Task 1: Audit delay data
 
 - Short description: Assess missingness, bias, time definitions and data quality before making comparisons. This task develops statistical reasoning, reproducible analysis and careful communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A hospital operations team wants to understand appointment delays while avoiding claims that the synthetic data proves clinical causes.
 
@@ -10550,7 +10954,7 @@ Reference resources: https://docs.scipy.org/doc/scipy/; https://seaborn.pydata.o
 #### Task 2: Explain operational variation
 
 - Short description: Use suitable summaries and uncertainty-aware comparisons to identify where delays differ in the synthetic data. This task develops statistical reasoning, reproducible analysis and careful communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A hospital operations team wants to understand appointment delays while avoiding claims that the synthetic data proves clinical causes.
 
@@ -10575,7 +10979,7 @@ Reference resources: https://docs.scipy.org/doc/scipy/; https://seaborn.pydata.o
 #### Task 3: Write a decision brief
 
 - Short description: Translate findings into operational options while separating association, uncertainty and unsupported causal claims. This task develops statistical reasoning, reproducible analysis and careful communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A hospital operations team wants to understand appointment delays while avoiding claims that the synthetic data proves clinical causes.
 
@@ -10608,9 +11012,13 @@ Objectives: statistical reasoning, reproducible analysis and careful communicati
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Appointment Delay Evidence Brief.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -10627,7 +11035,7 @@ Objectives: statistical reasoning, reproducible analysis and careful communicati
 #### Task 1: Audit delay data
 
 - Short description: Assess missingness, bias, time definitions and data quality before making comparisons. This task develops statistical reasoning, reproducible analysis and careful communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A hospital operations team wants to understand appointment delays while avoiding claims that the synthetic data proves clinical causes.
 
@@ -10652,7 +11060,7 @@ Reference resources: https://docs.scipy.org/doc/scipy/; https://seaborn.pydata.o
 #### Task 2: Explain operational variation
 
 - Short description: Use suitable summaries and uncertainty-aware comparisons to identify where delays differ in the synthetic data. This task develops statistical reasoning, reproducible analysis and careful communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A hospital operations team wants to understand appointment delays while avoiding claims that the synthetic data proves clinical causes.
 
@@ -10677,7 +11085,7 @@ Reference resources: https://docs.scipy.org/doc/scipy/; https://seaborn.pydata.o
 #### Task 3: Write a decision brief
 
 - Short description: Translate findings into operational options while separating association, uncertainty and unsupported causal claims. This task develops statistical reasoning, reproducible analysis and careful communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A hospital operations team wants to understand appointment delays while avoiding claims that the synthetic data proves clinical causes.
 
@@ -10710,9 +11118,13 @@ Objectives: statistical reasoning, reproducible analysis and careful communicati
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Appointment Delay Evidence Brief.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -10729,7 +11141,7 @@ Objectives: statistical reasoning, reproducible analysis and careful communicati
 #### Task 1: Audit delay data
 
 - Short description: Assess missingness, bias, time definitions and data quality before making comparisons. This task develops statistical reasoning, reproducible analysis and careful communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A hospital operations team wants to understand appointment delays while avoiding claims that the synthetic data proves clinical causes.
 
@@ -10779,7 +11191,7 @@ Reference resources: https://docs.scipy.org/doc/scipy/; https://seaborn.pydata.o
 #### Task 3: Write a decision brief
 
 - Short description: Translate findings into operational options while separating association, uncertainty and unsupported causal claims. This task develops statistical reasoning, reproducible analysis and careful communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A hospital operations team wants to understand appointment delays while avoiding claims that the synthetic data proves clinical causes.
 
@@ -10812,9 +11224,13 @@ Objectives: statistical reasoning, reproducible analysis and careful communicati
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Appointment Delay Evidence Brief.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -10831,7 +11247,7 @@ Objectives: statistical reasoning, reproducible analysis and careful communicati
 #### Task 1: Audit delay data
 
 - Short description: Assess missingness, bias, time definitions and data quality before making comparisons. This task develops statistical reasoning, reproducible analysis and careful communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A hospital operations team wants to understand appointment delays while avoiding claims that the synthetic data proves clinical causes.
 
@@ -10881,7 +11297,7 @@ Reference resources: https://docs.scipy.org/doc/scipy/; https://seaborn.pydata.o
 #### Task 3: Write a decision brief
 
 - Short description: Translate findings into operational options while separating association, uncertainty and unsupported causal claims. This task develops statistical reasoning, reproducible analysis and careful communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A hospital operations team wants to understand appointment delays while avoiding claims that the synthetic data proves clinical causes.
 
@@ -10914,9 +11330,13 @@ Objectives: statistical reasoning, reproducible analysis and careful communicati
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Appointment Delay Evidence Brief.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -10942,7 +11362,7 @@ Objectives: statistical reasoning, reproducible analysis and careful communicati
 #### Task 1: Define replenishment KPIs
 
 - Short description: Agree on measurable stockout, sell-through and delay definitions using a synthetic retail brief. This task develops decision-oriented analysis, dashboards and data storytelling.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A regional retailer has weekly sales and stock records but managers disagree about which stores need replenishment attention.
 
@@ -10967,7 +11387,7 @@ Reference resources: https://learn.microsoft.com/en-us/power-bi/; https://www.ta
 #### Task 2: Build the store analysis
 
 - Short description: Clean the data and produce a dashboard or report that lets a manager identify the highest-priority stores. This task develops decision-oriented analysis, dashboards and data storytelling.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A regional retailer has weekly sales and stock records but managers disagree about which stores need replenishment attention.
 
@@ -10992,7 +11412,7 @@ Reference resources: https://learn.microsoft.com/en-us/power-bi/; https://www.ta
 #### Task 3: Defend the recommendation
 
 - Short description: Perform a sensitivity check, document data caveats and present one action with measurable follow-up. This task develops decision-oriented analysis, dashboards and data storytelling.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A regional retailer has weekly sales and stock records but managers disagree about which stores need replenishment attention.
 
@@ -11025,9 +11445,13 @@ Objectives: decision-oriented analysis, dashboards and data storytelling; make d
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Retail Replenishment Decision Dashboard.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -11044,7 +11468,7 @@ Objectives: decision-oriented analysis, dashboards and data storytelling; make d
 #### Task 1: Define replenishment KPIs
 
 - Short description: Agree on measurable stockout, sell-through and delay definitions using a synthetic retail brief. This task develops decision-oriented analysis, dashboards and data storytelling.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A regional retailer has weekly sales and stock records but managers disagree about which stores need replenishment attention.
 
@@ -11069,7 +11493,7 @@ Reference resources: https://learn.microsoft.com/en-us/power-bi/; https://www.ta
 #### Task 2: Build the store analysis
 
 - Short description: Clean the data and produce a dashboard or report that lets a manager identify the highest-priority stores. This task develops decision-oriented analysis, dashboards and data storytelling.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A regional retailer has weekly sales and stock records but managers disagree about which stores need replenishment attention.
 
@@ -11094,7 +11518,7 @@ Reference resources: https://learn.microsoft.com/en-us/power-bi/; https://www.ta
 #### Task 3: Defend the recommendation
 
 - Short description: Perform a sensitivity check, document data caveats and present one action with measurable follow-up. This task develops decision-oriented analysis, dashboards and data storytelling.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A regional retailer has weekly sales and stock records but managers disagree about which stores need replenishment attention.
 
@@ -11127,9 +11551,13 @@ Objectives: decision-oriented analysis, dashboards and data storytelling; make d
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Retail Replenishment Decision Dashboard.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -11146,7 +11574,7 @@ Objectives: decision-oriented analysis, dashboards and data storytelling; make d
 #### Task 1: Define replenishment KPIs
 
 - Short description: Agree on measurable stockout, sell-through and delay definitions using a synthetic retail brief. This task develops decision-oriented analysis, dashboards and data storytelling.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A regional retailer has weekly sales and stock records but managers disagree about which stores need replenishment attention.
 
@@ -11171,7 +11599,7 @@ Reference resources: https://learn.microsoft.com/en-us/power-bi/; https://www.ta
 #### Task 2: Build the store analysis
 
 - Short description: Clean the data and produce a dashboard or report that lets a manager identify the highest-priority stores. This task develops decision-oriented analysis, dashboards and data storytelling.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A regional retailer has weekly sales and stock records but managers disagree about which stores need replenishment attention.
 
@@ -11196,7 +11624,7 @@ Reference resources: https://learn.microsoft.com/en-us/power-bi/; https://www.ta
 #### Task 3: Defend the recommendation
 
 - Short description: Perform a sensitivity check, document data caveats and present one action with measurable follow-up. This task develops decision-oriented analysis, dashboards and data storytelling.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A regional retailer has weekly sales and stock records but managers disagree about which stores need replenishment attention.
 
@@ -11229,9 +11657,13 @@ Objectives: decision-oriented analysis, dashboards and data storytelling; make d
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Retail Replenishment Decision Dashboard.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -11248,7 +11680,7 @@ Objectives: decision-oriented analysis, dashboards and data storytelling; make d
 #### Task 1: Define replenishment KPIs
 
 - Short description: Agree on measurable stockout, sell-through and delay definitions using a synthetic retail brief. This task develops decision-oriented analysis, dashboards and data storytelling.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A regional retailer has weekly sales and stock records but managers disagree about which stores need replenishment attention.
 
@@ -11298,7 +11730,7 @@ Reference resources: https://learn.microsoft.com/en-us/power-bi/; https://www.ta
 #### Task 3: Defend the recommendation
 
 - Short description: Perform a sensitivity check, document data caveats and present one action with measurable follow-up. This task develops decision-oriented analysis, dashboards and data storytelling.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A regional retailer has weekly sales and stock records but managers disagree about which stores need replenishment attention.
 
@@ -11331,9 +11763,13 @@ Objectives: decision-oriented analysis, dashboards and data storytelling; make d
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Retail Replenishment Decision Dashboard.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -11350,7 +11786,7 @@ Objectives: decision-oriented analysis, dashboards and data storytelling; make d
 #### Task 1: Define replenishment KPIs
 
 - Short description: Agree on measurable stockout, sell-through and delay definitions using a synthetic retail brief. This task develops decision-oriented analysis, dashboards and data storytelling.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A regional retailer has weekly sales and stock records but managers disagree about which stores need replenishment attention.
 
@@ -11400,7 +11836,7 @@ Reference resources: https://learn.microsoft.com/en-us/power-bi/; https://www.ta
 #### Task 3: Defend the recommendation
 
 - Short description: Perform a sensitivity check, document data caveats and present one action with measurable follow-up. This task develops decision-oriented analysis, dashboards and data storytelling.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A regional retailer has weekly sales and stock records but managers disagree about which stores need replenishment attention.
 
@@ -11433,9 +11869,13 @@ Objectives: decision-oriented analysis, dashboards and data storytelling; make d
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Retail Replenishment Decision Dashboard.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -11461,7 +11901,7 @@ Objectives: decision-oriented analysis, dashboards and data storytelling; make d
 #### Task 1: Design a support test set
 
 - Short description: Create synthetic policy questions with expected evidence, refusal cases and sensitive-data traps. This task develops grounded generation, evaluation, privacy and human review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A support team is testing an assistant that drafts replies but must not invent policy or expose customer information.
 
@@ -11486,7 +11926,7 @@ Reference resources: https://platform.openai.com/docs/guides/evals; https://www.
 #### Task 2: Build a grounded draft assistant
 
 - Short description: Implement retrieval or constrained prompting that cites supplied policy snippets and declines unsupported answers. This task develops grounded generation, evaluation, privacy and human review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A support team is testing an assistant that drafts replies but must not invent policy or expose customer information.
 
@@ -11511,7 +11951,7 @@ Reference resources: https://platform.openai.com/docs/guides/evals; https://www.
 #### Task 3: Evaluate hallucination risk
 
 - Short description: Score faithfulness, refusal, privacy and usefulness across the test set and recommend human-review thresholds. This task develops grounded generation, evaluation, privacy and human review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A support team is testing an assistant that drafts replies but must not invent policy or expose customer information.
 
@@ -11544,9 +11984,13 @@ Objectives: grounded generation, evaluation, privacy and human review; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Evidence-Grounded Support Drafting Assistant.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -11563,7 +12007,7 @@ Objectives: grounded generation, evaluation, privacy and human review; make deci
 #### Task 1: Design a support test set
 
 - Short description: Create synthetic policy questions with expected evidence, refusal cases and sensitive-data traps. This task develops grounded generation, evaluation, privacy and human review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A support team is testing an assistant that drafts replies but must not invent policy or expose customer information.
 
@@ -11588,7 +12032,7 @@ Reference resources: https://platform.openai.com/docs/guides/evals; https://www.
 #### Task 2: Build a grounded draft assistant
 
 - Short description: Implement retrieval or constrained prompting that cites supplied policy snippets and declines unsupported answers. This task develops grounded generation, evaluation, privacy and human review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A support team is testing an assistant that drafts replies but must not invent policy or expose customer information.
 
@@ -11613,7 +12057,7 @@ Reference resources: https://platform.openai.com/docs/guides/evals; https://www.
 #### Task 3: Evaluate hallucination risk
 
 - Short description: Score faithfulness, refusal, privacy and usefulness across the test set and recommend human-review thresholds. This task develops grounded generation, evaluation, privacy and human review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A support team is testing an assistant that drafts replies but must not invent policy or expose customer information.
 
@@ -11646,9 +12090,13 @@ Objectives: grounded generation, evaluation, privacy and human review; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Evidence-Grounded Support Drafting Assistant.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -11665,7 +12113,7 @@ Objectives: grounded generation, evaluation, privacy and human review; make deci
 #### Task 1: Design a support test set
 
 - Short description: Create synthetic policy questions with expected evidence, refusal cases and sensitive-data traps. This task develops grounded generation, evaluation, privacy and human review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A support team is testing an assistant that drafts replies but must not invent policy or expose customer information.
 
@@ -11690,7 +12138,7 @@ Reference resources: https://platform.openai.com/docs/guides/evals; https://www.
 #### Task 2: Build a grounded draft assistant
 
 - Short description: Implement retrieval or constrained prompting that cites supplied policy snippets and declines unsupported answers. This task develops grounded generation, evaluation, privacy and human review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A support team is testing an assistant that drafts replies but must not invent policy or expose customer information.
 
@@ -11715,7 +12163,7 @@ Reference resources: https://platform.openai.com/docs/guides/evals; https://www.
 #### Task 3: Evaluate hallucination risk
 
 - Short description: Score faithfulness, refusal, privacy and usefulness across the test set and recommend human-review thresholds. This task develops grounded generation, evaluation, privacy and human review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A support team is testing an assistant that drafts replies but must not invent policy or expose customer information.
 
@@ -11748,9 +12196,13 @@ Objectives: grounded generation, evaluation, privacy and human review; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Evidence-Grounded Support Drafting Assistant.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -11767,7 +12219,7 @@ Objectives: grounded generation, evaluation, privacy and human review; make deci
 #### Task 1: Design a support test set
 
 - Short description: Create synthetic policy questions with expected evidence, refusal cases and sensitive-data traps. This task develops grounded generation, evaluation, privacy and human review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A support team is testing an assistant that drafts replies but must not invent policy or expose customer information.
 
@@ -11817,7 +12269,7 @@ Reference resources: https://platform.openai.com/docs/guides/evals; https://www.
 #### Task 3: Evaluate hallucination risk
 
 - Short description: Score faithfulness, refusal, privacy and usefulness across the test set and recommend human-review thresholds. This task develops grounded generation, evaluation, privacy and human review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A support team is testing an assistant that drafts replies but must not invent policy or expose customer information.
 
@@ -11850,9 +12302,13 @@ Objectives: grounded generation, evaluation, privacy and human review; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Evidence-Grounded Support Drafting Assistant.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -11869,7 +12325,7 @@ Objectives: grounded generation, evaluation, privacy and human review; make deci
 #### Task 1: Design a support test set
 
 - Short description: Create synthetic policy questions with expected evidence, refusal cases and sensitive-data traps. This task develops grounded generation, evaluation, privacy and human review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A support team is testing an assistant that drafts replies but must not invent policy or expose customer information.
 
@@ -11919,7 +12375,7 @@ Reference resources: https://platform.openai.com/docs/guides/evals; https://www.
 #### Task 3: Evaluate hallucination risk
 
 - Short description: Score faithfulness, refusal, privacy and usefulness across the test set and recommend human-review thresholds. This task develops grounded generation, evaluation, privacy and human review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A support team is testing an assistant that drafts replies but must not invent policy or expose customer information.
 
@@ -11952,9 +12408,13 @@ Objectives: grounded generation, evaluation, privacy and human review; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Evidence-Grounded Support Drafting Assistant.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -11980,7 +12440,7 @@ Objectives: grounded generation, evaluation, privacy and human review; make deci
 #### Task 1: Create a feedback taxonomy
 
 - Short description: Define useful, non-overlapping themes and annotation guidance for synthetic comments. This task develops text preparation, classification, evaluation and interpretation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A public feedback team receives thousands of short comments and needs themes without treating automated labels as final truth.
 
@@ -12005,7 +12465,7 @@ Reference resources: https://spacy.io/usage; https://scikit-learn.org/stable/tut
 #### Task 2: Build a theme classifier
 
 - Short description: Train a transparent baseline, measure class imbalance and expose uncertain predictions for review. This task develops text preparation, classification, evaluation and interpretation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A public feedback team receives thousands of short comments and needs themes without treating automated labels as final truth.
 
@@ -12030,7 +12490,7 @@ Reference resources: https://spacy.io/usage; https://scikit-learn.org/stable/tut
 #### Task 3: Review language failure modes
 
 - Short description: Inspect sarcasm, multilingual or ambiguous examples and document limits and next data needs. This task develops text preparation, classification, evaluation and interpretation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A public feedback team receives thousands of short comments and needs themes without treating automated labels as final truth.
 
@@ -12063,9 +12523,13 @@ Objectives: text preparation, classification, evaluation and interpretation; mak
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Public Feedback Theme Explorer.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -12082,7 +12546,7 @@ Objectives: text preparation, classification, evaluation and interpretation; mak
 #### Task 1: Create a feedback taxonomy
 
 - Short description: Define useful, non-overlapping themes and annotation guidance for synthetic comments. This task develops text preparation, classification, evaluation and interpretation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A public feedback team receives thousands of short comments and needs themes without treating automated labels as final truth.
 
@@ -12107,7 +12571,7 @@ Reference resources: https://spacy.io/usage; https://scikit-learn.org/stable/tut
 #### Task 2: Build a theme classifier
 
 - Short description: Train a transparent baseline, measure class imbalance and expose uncertain predictions for review. This task develops text preparation, classification, evaluation and interpretation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A public feedback team receives thousands of short comments and needs themes without treating automated labels as final truth.
 
@@ -12132,7 +12596,7 @@ Reference resources: https://spacy.io/usage; https://scikit-learn.org/stable/tut
 #### Task 3: Review language failure modes
 
 - Short description: Inspect sarcasm, multilingual or ambiguous examples and document limits and next data needs. This task develops text preparation, classification, evaluation and interpretation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A public feedback team receives thousands of short comments and needs themes without treating automated labels as final truth.
 
@@ -12165,9 +12629,13 @@ Objectives: text preparation, classification, evaluation and interpretation; mak
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Public Feedback Theme Explorer.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -12184,7 +12652,7 @@ Objectives: text preparation, classification, evaluation and interpretation; mak
 #### Task 1: Create a feedback taxonomy
 
 - Short description: Define useful, non-overlapping themes and annotation guidance for synthetic comments. This task develops text preparation, classification, evaluation and interpretation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A public feedback team receives thousands of short comments and needs themes without treating automated labels as final truth.
 
@@ -12209,7 +12677,7 @@ Reference resources: https://spacy.io/usage; https://scikit-learn.org/stable/tut
 #### Task 2: Build a theme classifier
 
 - Short description: Train a transparent baseline, measure class imbalance and expose uncertain predictions for review. This task develops text preparation, classification, evaluation and interpretation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A public feedback team receives thousands of short comments and needs themes without treating automated labels as final truth.
 
@@ -12234,7 +12702,7 @@ Reference resources: https://spacy.io/usage; https://scikit-learn.org/stable/tut
 #### Task 3: Review language failure modes
 
 - Short description: Inspect sarcasm, multilingual or ambiguous examples and document limits and next data needs. This task develops text preparation, classification, evaluation and interpretation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A public feedback team receives thousands of short comments and needs themes without treating automated labels as final truth.
 
@@ -12267,9 +12735,13 @@ Objectives: text preparation, classification, evaluation and interpretation; mak
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Public Feedback Theme Explorer.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -12286,7 +12758,7 @@ Objectives: text preparation, classification, evaluation and interpretation; mak
 #### Task 1: Create a feedback taxonomy
 
 - Short description: Define useful, non-overlapping themes and annotation guidance for synthetic comments. This task develops text preparation, classification, evaluation and interpretation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A public feedback team receives thousands of short comments and needs themes without treating automated labels as final truth.
 
@@ -12336,7 +12808,7 @@ Reference resources: https://spacy.io/usage; https://scikit-learn.org/stable/tut
 #### Task 3: Review language failure modes
 
 - Short description: Inspect sarcasm, multilingual or ambiguous examples and document limits and next data needs. This task develops text preparation, classification, evaluation and interpretation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A public feedback team receives thousands of short comments and needs themes without treating automated labels as final truth.
 
@@ -12369,9 +12841,13 @@ Objectives: text preparation, classification, evaluation and interpretation; mak
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Public Feedback Theme Explorer.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -12388,7 +12864,7 @@ Objectives: text preparation, classification, evaluation and interpretation; mak
 #### Task 1: Create a feedback taxonomy
 
 - Short description: Define useful, non-overlapping themes and annotation guidance for synthetic comments. This task develops text preparation, classification, evaluation and interpretation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A public feedback team receives thousands of short comments and needs themes without treating automated labels as final truth.
 
@@ -12438,7 +12914,7 @@ Reference resources: https://spacy.io/usage; https://scikit-learn.org/stable/tut
 #### Task 3: Review language failure modes
 
 - Short description: Inspect sarcasm, multilingual or ambiguous examples and document limits and next data needs. This task develops text preparation, classification, evaluation and interpretation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A public feedback team receives thousands of short comments and needs themes without treating automated labels as final truth.
 
@@ -12471,9 +12947,13 @@ Objectives: text preparation, classification, evaluation and interpretation; mak
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Public Feedback Theme Explorer.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -12499,7 +12979,7 @@ Objectives: text preparation, classification, evaluation and interpretation; mak
 #### Task 1: Define the inspection protocol
 
 - Short description: Specify labels, camera assumptions, privacy handling and acceptable detection errors for staged images. This task develops image pipelines, detection evaluation and operational safeguards.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A warehouse wants to count safety helmets in staged camera frames while understanding when the system is unreliable.
 
@@ -12524,7 +13004,7 @@ Reference resources: https://opencv.org/opencv-python/; https://docs.ultralytics
 #### Task 2: Implement helmet detection
 
 - Short description: Build a small detector or classical baseline and evaluate it on held-out images with suitable metrics. This task develops image pipelines, detection evaluation and operational safeguards.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A warehouse wants to count safety helmets in staged camera frames while understanding when the system is unreliable.
 
@@ -12549,7 +13029,7 @@ Reference resources: https://opencv.org/opencv-python/; https://docs.ultralytics
 #### Task 3: Design an operator fallback
 
 - Short description: Analyse lighting, occlusion and false alarms, then define confidence thresholds and manual review steps. This task develops image pipelines, detection evaluation and operational safeguards.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A warehouse wants to count safety helmets in staged camera frames while understanding when the system is unreliable.
 
@@ -12582,9 +13062,13 @@ Objectives: image pipelines, detection evaluation and operational safeguards; ma
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Warehouse Safety-Helmet Inspection.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -12601,7 +13085,7 @@ Objectives: image pipelines, detection evaluation and operational safeguards; ma
 #### Task 1: Define the inspection protocol
 
 - Short description: Specify labels, camera assumptions, privacy handling and acceptable detection errors for staged images. This task develops image pipelines, detection evaluation and operational safeguards.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A warehouse wants to count safety helmets in staged camera frames while understanding when the system is unreliable.
 
@@ -12626,7 +13110,7 @@ Reference resources: https://opencv.org/opencv-python/; https://docs.ultralytics
 #### Task 2: Implement helmet detection
 
 - Short description: Build a small detector or classical baseline and evaluate it on held-out images with suitable metrics. This task develops image pipelines, detection evaluation and operational safeguards.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A warehouse wants to count safety helmets in staged camera frames while understanding when the system is unreliable.
 
@@ -12651,7 +13135,7 @@ Reference resources: https://opencv.org/opencv-python/; https://docs.ultralytics
 #### Task 3: Design an operator fallback
 
 - Short description: Analyse lighting, occlusion and false alarms, then define confidence thresholds and manual review steps. This task develops image pipelines, detection evaluation and operational safeguards.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A warehouse wants to count safety helmets in staged camera frames while understanding when the system is unreliable.
 
@@ -12684,9 +13168,13 @@ Objectives: image pipelines, detection evaluation and operational safeguards; ma
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Warehouse Safety-Helmet Inspection.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -12703,7 +13191,7 @@ Objectives: image pipelines, detection evaluation and operational safeguards; ma
 #### Task 1: Define the inspection protocol
 
 - Short description: Specify labels, camera assumptions, privacy handling and acceptable detection errors for staged images. This task develops image pipelines, detection evaluation and operational safeguards.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A warehouse wants to count safety helmets in staged camera frames while understanding when the system is unreliable.
 
@@ -12728,7 +13216,7 @@ Reference resources: https://opencv.org/opencv-python/; https://docs.ultralytics
 #### Task 2: Implement helmet detection
 
 - Short description: Build a small detector or classical baseline and evaluate it on held-out images with suitable metrics. This task develops image pipelines, detection evaluation and operational safeguards.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A warehouse wants to count safety helmets in staged camera frames while understanding when the system is unreliable.
 
@@ -12753,7 +13241,7 @@ Reference resources: https://opencv.org/opencv-python/; https://docs.ultralytics
 #### Task 3: Design an operator fallback
 
 - Short description: Analyse lighting, occlusion and false alarms, then define confidence thresholds and manual review steps. This task develops image pipelines, detection evaluation and operational safeguards.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A warehouse wants to count safety helmets in staged camera frames while understanding when the system is unreliable.
 
@@ -12786,9 +13274,13 @@ Objectives: image pipelines, detection evaluation and operational safeguards; ma
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Warehouse Safety-Helmet Inspection.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -12805,7 +13297,7 @@ Objectives: image pipelines, detection evaluation and operational safeguards; ma
 #### Task 1: Define the inspection protocol
 
 - Short description: Specify labels, camera assumptions, privacy handling and acceptable detection errors for staged images. This task develops image pipelines, detection evaluation and operational safeguards.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A warehouse wants to count safety helmets in staged camera frames while understanding when the system is unreliable.
 
@@ -12855,7 +13347,7 @@ Reference resources: https://opencv.org/opencv-python/; https://docs.ultralytics
 #### Task 3: Design an operator fallback
 
 - Short description: Analyse lighting, occlusion and false alarms, then define confidence thresholds and manual review steps. This task develops image pipelines, detection evaluation and operational safeguards.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A warehouse wants to count safety helmets in staged camera frames while understanding when the system is unreliable.
 
@@ -12888,9 +13380,13 @@ Objectives: image pipelines, detection evaluation and operational safeguards; ma
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Warehouse Safety-Helmet Inspection.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -12907,7 +13403,7 @@ Objectives: image pipelines, detection evaluation and operational safeguards; ma
 #### Task 1: Define the inspection protocol
 
 - Short description: Specify labels, camera assumptions, privacy handling and acceptable detection errors for staged images. This task develops image pipelines, detection evaluation and operational safeguards.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A warehouse wants to count safety helmets in staged camera frames while understanding when the system is unreliable.
 
@@ -12957,7 +13453,7 @@ Reference resources: https://opencv.org/opencv-python/; https://docs.ultralytics
 #### Task 3: Design an operator fallback
 
 - Short description: Analyse lighting, occlusion and false alarms, then define confidence thresholds and manual review steps. This task develops image pipelines, detection evaluation and operational safeguards.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A warehouse wants to count safety helmets in staged camera frames while understanding when the system is unreliable.
 
@@ -12990,9 +13486,13 @@ Objectives: image pipelines, detection evaluation and operational safeguards; ma
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Warehouse Safety-Helmet Inspection.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -13101,9 +13601,13 @@ Objectives: distributed ledgers, contract safety and verifiable records; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Verifiable Certificate Hash Registry.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -13203,9 +13707,13 @@ Objectives: distributed ledgers, contract safety and verifiable records; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Verifiable Certificate Hash Registry.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -13305,9 +13813,13 @@ Objectives: distributed ledgers, contract safety and verifiable records; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Verifiable Certificate Hash Registry.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -13407,9 +13919,13 @@ Objectives: distributed ledgers, contract safety and verifiable records; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Verifiable Certificate Hash Registry.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -13509,9 +14025,13 @@ Objectives: distributed ledgers, contract safety and verifiable records; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Verifiable Certificate Hash Registry.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -13537,7 +14057,7 @@ Objectives: distributed ledgers, contract safety and verifiable records; make de
 #### Task 1: Define telemetry contracts
 
 - Short description: Specify units, timestamps, device identity and invalid/stale readings for synthetic greenhouse data. This task develops connected sensing, telemetry quality and edge-to-dashboard workflows.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A greenhouse operator receives temperature and humidity readings from low-power nodes and needs to detect stale sensors.
 
@@ -13562,7 +14082,7 @@ Reference resources: https://mqtt.org/mqtt-specification/; https://nodered.org/d
 #### Task 2: Build a sensor pipeline
 
 - Short description: Publish, validate, store and visualise telemetry with clear handling for missing and out-of-range readings. This task develops connected sensing, telemetry quality and edge-to-dashboard workflows.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A greenhouse operator receives temperature and humidity readings from low-power nodes and needs to detect stale sensors.
 
@@ -13587,7 +14107,7 @@ Reference resources: https://mqtt.org/mqtt-specification/; https://nodered.org/d
 #### Task 3: Investigate a silent node
 
 - Short description: Simulate delayed messages, distinguish network from sensor faults and define alert and recovery behaviour. This task develops connected sensing, telemetry quality and edge-to-dashboard workflows.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A greenhouse operator receives temperature and humidity readings from low-power nodes and needs to detect stale sensors.
 
@@ -13620,9 +14140,13 @@ Objectives: connected sensing, telemetry quality and edge-to-dashboard workflows
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Greenhouse Sensor Reliability Monitor.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -13639,7 +14163,7 @@ Objectives: connected sensing, telemetry quality and edge-to-dashboard workflows
 #### Task 1: Define telemetry contracts
 
 - Short description: Specify units, timestamps, device identity and invalid/stale readings for synthetic greenhouse data. This task develops connected sensing, telemetry quality and edge-to-dashboard workflows.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A greenhouse operator receives temperature and humidity readings from low-power nodes and needs to detect stale sensors.
 
@@ -13664,7 +14188,7 @@ Reference resources: https://mqtt.org/mqtt-specification/; https://nodered.org/d
 #### Task 2: Build a sensor pipeline
 
 - Short description: Publish, validate, store and visualise telemetry with clear handling for missing and out-of-range readings. This task develops connected sensing, telemetry quality and edge-to-dashboard workflows.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A greenhouse operator receives temperature and humidity readings from low-power nodes and needs to detect stale sensors.
 
@@ -13689,7 +14213,7 @@ Reference resources: https://mqtt.org/mqtt-specification/; https://nodered.org/d
 #### Task 3: Investigate a silent node
 
 - Short description: Simulate delayed messages, distinguish network from sensor faults and define alert and recovery behaviour. This task develops connected sensing, telemetry quality and edge-to-dashboard workflows.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A greenhouse operator receives temperature and humidity readings from low-power nodes and needs to detect stale sensors.
 
@@ -13722,9 +14246,13 @@ Objectives: connected sensing, telemetry quality and edge-to-dashboard workflows
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Greenhouse Sensor Reliability Monitor.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -13741,7 +14269,7 @@ Objectives: connected sensing, telemetry quality and edge-to-dashboard workflows
 #### Task 1: Define telemetry contracts
 
 - Short description: Specify units, timestamps, device identity and invalid/stale readings for synthetic greenhouse data. This task develops connected sensing, telemetry quality and edge-to-dashboard workflows.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A greenhouse operator receives temperature and humidity readings from low-power nodes and needs to detect stale sensors.
 
@@ -13766,7 +14294,7 @@ Reference resources: https://mqtt.org/mqtt-specification/; https://nodered.org/d
 #### Task 2: Build a sensor pipeline
 
 - Short description: Publish, validate, store and visualise telemetry with clear handling for missing and out-of-range readings. This task develops connected sensing, telemetry quality and edge-to-dashboard workflows.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A greenhouse operator receives temperature and humidity readings from low-power nodes and needs to detect stale sensors.
 
@@ -13791,7 +14319,7 @@ Reference resources: https://mqtt.org/mqtt-specification/; https://nodered.org/d
 #### Task 3: Investigate a silent node
 
 - Short description: Simulate delayed messages, distinguish network from sensor faults and define alert and recovery behaviour. This task develops connected sensing, telemetry quality and edge-to-dashboard workflows.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A greenhouse operator receives temperature and humidity readings from low-power nodes and needs to detect stale sensors.
 
@@ -13824,9 +14352,13 @@ Objectives: connected sensing, telemetry quality and edge-to-dashboard workflows
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Greenhouse Sensor Reliability Monitor.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -13843,7 +14375,7 @@ Objectives: connected sensing, telemetry quality and edge-to-dashboard workflows
 #### Task 1: Define telemetry contracts
 
 - Short description: Specify units, timestamps, device identity and invalid/stale readings for synthetic greenhouse data. This task develops connected sensing, telemetry quality and edge-to-dashboard workflows.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A greenhouse operator receives temperature and humidity readings from low-power nodes and needs to detect stale sensors.
 
@@ -13893,7 +14425,7 @@ Reference resources: https://mqtt.org/mqtt-specification/; https://nodered.org/d
 #### Task 3: Investigate a silent node
 
 - Short description: Simulate delayed messages, distinguish network from sensor faults and define alert and recovery behaviour. This task develops connected sensing, telemetry quality and edge-to-dashboard workflows.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A greenhouse operator receives temperature and humidity readings from low-power nodes and needs to detect stale sensors.
 
@@ -13926,9 +14458,13 @@ Objectives: connected sensing, telemetry quality and edge-to-dashboard workflows
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Greenhouse Sensor Reliability Monitor.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -13945,7 +14481,7 @@ Objectives: connected sensing, telemetry quality and edge-to-dashboard workflows
 #### Task 1: Define telemetry contracts
 
 - Short description: Specify units, timestamps, device identity and invalid/stale readings for synthetic greenhouse data. This task develops connected sensing, telemetry quality and edge-to-dashboard workflows.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A greenhouse operator receives temperature and humidity readings from low-power nodes and needs to detect stale sensors.
 
@@ -13995,7 +14531,7 @@ Reference resources: https://mqtt.org/mqtt-specification/; https://nodered.org/d
 #### Task 3: Investigate a silent node
 
 - Short description: Simulate delayed messages, distinguish network from sensor faults and define alert and recovery behaviour. This task develops connected sensing, telemetry quality and edge-to-dashboard workflows.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A greenhouse operator receives temperature and humidity readings from low-power nodes and needs to detect stale sensors.
 
@@ -14028,9 +14564,13 @@ Objectives: connected sensing, telemetry quality and edge-to-dashboard workflows
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Greenhouse Sensor Reliability Monitor.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -14056,7 +14596,7 @@ Objectives: connected sensing, telemetry quality and edge-to-dashboard workflows
 #### Task 1: Specify station states
 
 - Short description: Model navigation, pickup, blocked-lane, retry and emergency-stop states for a simulated robot. This task develops robot control, planning, simulation and safe failure behaviour.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small warehouse robot must move a test cart through marked stations while avoiding blocked lanes in simulation.
 
@@ -14081,7 +14621,7 @@ Reference resources: https://docs.ros.org/en/jazzy/; https://cyberbotics.com/doc
 #### Task 2: Implement route planning
 
 - Short description: Plan and execute routes between stations while handling an obstacle and reporting progress. This task develops robot control, planning, simulation and safe failure behaviour.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small warehouse robot must move a test cart through marked stations while avoiding blocked lanes in simulation.
 
@@ -14106,7 +14646,7 @@ Reference resources: https://docs.ros.org/en/jazzy/; https://cyberbotics.com/doc
 #### Task 3: Test unsafe edge cases
 
 - Short description: Simulate sensor dropout, blocked destinations and recovery, documenting why the robot fails safely. This task develops robot control, planning, simulation and safe failure behaviour.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small warehouse robot must move a test cart through marked stations while avoiding blocked lanes in simulation.
 
@@ -14139,9 +14679,13 @@ Objectives: robot control, planning, simulation and safe failure behaviour; make
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Simulated Warehouse Cart Robot.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -14158,7 +14702,7 @@ Objectives: robot control, planning, simulation and safe failure behaviour; make
 #### Task 1: Specify station states
 
 - Short description: Model navigation, pickup, blocked-lane, retry and emergency-stop states for a simulated robot. This task develops robot control, planning, simulation and safe failure behaviour.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small warehouse robot must move a test cart through marked stations while avoiding blocked lanes in simulation.
 
@@ -14183,7 +14727,7 @@ Reference resources: https://docs.ros.org/en/jazzy/; https://cyberbotics.com/doc
 #### Task 2: Implement route planning
 
 - Short description: Plan and execute routes between stations while handling an obstacle and reporting progress. This task develops robot control, planning, simulation and safe failure behaviour.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small warehouse robot must move a test cart through marked stations while avoiding blocked lanes in simulation.
 
@@ -14208,7 +14752,7 @@ Reference resources: https://docs.ros.org/en/jazzy/; https://cyberbotics.com/doc
 #### Task 3: Test unsafe edge cases
 
 - Short description: Simulate sensor dropout, blocked destinations and recovery, documenting why the robot fails safely. This task develops robot control, planning, simulation and safe failure behaviour.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small warehouse robot must move a test cart through marked stations while avoiding blocked lanes in simulation.
 
@@ -14241,9 +14785,13 @@ Objectives: robot control, planning, simulation and safe failure behaviour; make
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Simulated Warehouse Cart Robot.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -14260,7 +14808,7 @@ Objectives: robot control, planning, simulation and safe failure behaviour; make
 #### Task 1: Specify station states
 
 - Short description: Model navigation, pickup, blocked-lane, retry and emergency-stop states for a simulated robot. This task develops robot control, planning, simulation and safe failure behaviour.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small warehouse robot must move a test cart through marked stations while avoiding blocked lanes in simulation.
 
@@ -14285,7 +14833,7 @@ Reference resources: https://docs.ros.org/en/jazzy/; https://cyberbotics.com/doc
 #### Task 2: Implement route planning
 
 - Short description: Plan and execute routes between stations while handling an obstacle and reporting progress. This task develops robot control, planning, simulation and safe failure behaviour.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small warehouse robot must move a test cart through marked stations while avoiding blocked lanes in simulation.
 
@@ -14310,7 +14858,7 @@ Reference resources: https://docs.ros.org/en/jazzy/; https://cyberbotics.com/doc
 #### Task 3: Test unsafe edge cases
 
 - Short description: Simulate sensor dropout, blocked destinations and recovery, documenting why the robot fails safely. This task develops robot control, planning, simulation and safe failure behaviour.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small warehouse robot must move a test cart through marked stations while avoiding blocked lanes in simulation.
 
@@ -14343,9 +14891,13 @@ Objectives: robot control, planning, simulation and safe failure behaviour; make
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Simulated Warehouse Cart Robot.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -14362,7 +14914,7 @@ Objectives: robot control, planning, simulation and safe failure behaviour; make
 #### Task 1: Specify station states
 
 - Short description: Model navigation, pickup, blocked-lane, retry and emergency-stop states for a simulated robot. This task develops robot control, planning, simulation and safe failure behaviour.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small warehouse robot must move a test cart through marked stations while avoiding blocked lanes in simulation.
 
@@ -14387,7 +14939,7 @@ Reference resources: https://docs.ros.org/en/jazzy/; https://cyberbotics.com/doc
 #### Task 2: Implement route planning
 
 - Short description: Plan and execute routes between stations while handling an obstacle and reporting progress. This task develops robot control, planning, simulation and safe failure behaviour.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small warehouse robot must move a test cart through marked stations while avoiding blocked lanes in simulation.
 
@@ -14412,7 +14964,7 @@ Reference resources: https://docs.ros.org/en/jazzy/; https://cyberbotics.com/doc
 #### Task 3: Test unsafe edge cases
 
 - Short description: Simulate sensor dropout, blocked destinations and recovery, documenting why the robot fails safely. This task develops robot control, planning, simulation and safe failure behaviour.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small warehouse robot must move a test cart through marked stations while avoiding blocked lanes in simulation.
 
@@ -14445,9 +14997,13 @@ Objectives: robot control, planning, simulation and safe failure behaviour; make
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Simulated Warehouse Cart Robot.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -14464,7 +15020,7 @@ Objectives: robot control, planning, simulation and safe failure behaviour; make
 #### Task 1: Specify station states
 
 - Short description: Model navigation, pickup, blocked-lane, retry and emergency-stop states for a simulated robot. This task develops robot control, planning, simulation and safe failure behaviour.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small warehouse robot must move a test cart through marked stations while avoiding blocked lanes in simulation.
 
@@ -14489,7 +15045,7 @@ Reference resources: https://docs.ros.org/en/jazzy/; https://cyberbotics.com/doc
 #### Task 2: Implement route planning
 
 - Short description: Plan and execute routes between stations while handling an obstacle and reporting progress. This task develops robot control, planning, simulation and safe failure behaviour.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small warehouse robot must move a test cart through marked stations while avoiding blocked lanes in simulation.
 
@@ -14514,7 +15070,7 @@ Reference resources: https://docs.ros.org/en/jazzy/; https://cyberbotics.com/doc
 #### Task 3: Test unsafe edge cases
 
 - Short description: Simulate sensor dropout, blocked destinations and recovery, documenting why the robot fails safely. This task develops robot control, planning, simulation and safe failure behaviour.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small warehouse robot must move a test cart through marked stations while avoiding blocked lanes in simulation.
 
@@ -14547,9 +15103,13 @@ Objectives: robot control, planning, simulation and safe failure behaviour; make
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Simulated Warehouse Cart Robot.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -14575,7 +15135,7 @@ Objectives: robot control, planning, simulation and safe failure behaviour; make
 #### Task 1: Characterise a noisy link
 
 - Short description: Define signal, noise and bit-error measurements for a reproducible simulated communication channel. This task develops signals, communication links and measurement-based engineering.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A communication lab wants to compare two digital links under noise and explain why packet errors increase.
 
@@ -14600,7 +15160,7 @@ Reference resources: https://wiki.gnuradio.org/; https://octave.org/doc/
 #### Task 2: Compare two modulation schemes
 
 - Short description: Simulate two schemes across noise levels and produce a fair comparison with plotted evidence. This task develops signals, communication links and measurement-based engineering.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A communication lab wants to compare two digital links under noise and explain why packet errors increase.
 
@@ -14625,7 +15185,7 @@ Reference resources: https://wiki.gnuradio.org/; https://octave.org/doc/
 #### Task 3: Recommend a link configuration
 
 - Short description: Use the measurements to select a configuration under a bandwidth and reliability constraint. This task develops signals, communication links and measurement-based engineering.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A communication lab wants to compare two digital links under noise and explain why packet errors increase.
 
@@ -14658,9 +15218,13 @@ Objectives: signals, communication links and measurement-based engineering; make
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Noise-Aware Digital Link Study.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -14677,7 +15241,7 @@ Objectives: signals, communication links and measurement-based engineering; make
 #### Task 1: Characterise a noisy link
 
 - Short description: Define signal, noise and bit-error measurements for a reproducible simulated communication channel. This task develops signals, communication links and measurement-based engineering.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A communication lab wants to compare two digital links under noise and explain why packet errors increase.
 
@@ -14702,7 +15266,7 @@ Reference resources: https://wiki.gnuradio.org/; https://octave.org/doc/
 #### Task 2: Compare two modulation schemes
 
 - Short description: Simulate two schemes across noise levels and produce a fair comparison with plotted evidence. This task develops signals, communication links and measurement-based engineering.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A communication lab wants to compare two digital links under noise and explain why packet errors increase.
 
@@ -14727,7 +15291,7 @@ Reference resources: https://wiki.gnuradio.org/; https://octave.org/doc/
 #### Task 3: Recommend a link configuration
 
 - Short description: Use the measurements to select a configuration under a bandwidth and reliability constraint. This task develops signals, communication links and measurement-based engineering.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A communication lab wants to compare two digital links under noise and explain why packet errors increase.
 
@@ -14760,9 +15324,13 @@ Objectives: signals, communication links and measurement-based engineering; make
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Noise-Aware Digital Link Study.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -14779,7 +15347,7 @@ Objectives: signals, communication links and measurement-based engineering; make
 #### Task 1: Characterise a noisy link
 
 - Short description: Define signal, noise and bit-error measurements for a reproducible simulated communication channel. This task develops signals, communication links and measurement-based engineering.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A communication lab wants to compare two digital links under noise and explain why packet errors increase.
 
@@ -14804,7 +15372,7 @@ Reference resources: https://wiki.gnuradio.org/; https://octave.org/doc/
 #### Task 2: Compare two modulation schemes
 
 - Short description: Simulate two schemes across noise levels and produce a fair comparison with plotted evidence. This task develops signals, communication links and measurement-based engineering.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A communication lab wants to compare two digital links under noise and explain why packet errors increase.
 
@@ -14829,7 +15397,7 @@ Reference resources: https://wiki.gnuradio.org/; https://octave.org/doc/
 #### Task 3: Recommend a link configuration
 
 - Short description: Use the measurements to select a configuration under a bandwidth and reliability constraint. This task develops signals, communication links and measurement-based engineering.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A communication lab wants to compare two digital links under noise and explain why packet errors increase.
 
@@ -14862,9 +15430,13 @@ Objectives: signals, communication links and measurement-based engineering; make
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Noise-Aware Digital Link Study.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -14881,7 +15453,7 @@ Objectives: signals, communication links and measurement-based engineering; make
 #### Task 1: Characterise a noisy link
 
 - Short description: Define signal, noise and bit-error measurements for a reproducible simulated communication channel. This task develops signals, communication links and measurement-based engineering.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A communication lab wants to compare two digital links under noise and explain why packet errors increase.
 
@@ -14906,7 +15478,7 @@ Reference resources: https://wiki.gnuradio.org/; https://octave.org/doc/
 #### Task 2: Compare two modulation schemes
 
 - Short description: Simulate two schemes across noise levels and produce a fair comparison with plotted evidence. This task develops signals, communication links and measurement-based engineering.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A communication lab wants to compare two digital links under noise and explain why packet errors increase.
 
@@ -14931,7 +15503,7 @@ Reference resources: https://wiki.gnuradio.org/; https://octave.org/doc/
 #### Task 3: Recommend a link configuration
 
 - Short description: Use the measurements to select a configuration under a bandwidth and reliability constraint. This task develops signals, communication links and measurement-based engineering.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A communication lab wants to compare two digital links under noise and explain why packet errors increase.
 
@@ -14964,9 +15536,13 @@ Objectives: signals, communication links and measurement-based engineering; make
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Noise-Aware Digital Link Study.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -14983,7 +15559,7 @@ Objectives: signals, communication links and measurement-based engineering; make
 #### Task 1: Characterise a noisy link
 
 - Short description: Define signal, noise and bit-error measurements for a reproducible simulated communication channel. This task develops signals, communication links and measurement-based engineering.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A communication lab wants to compare two digital links under noise and explain why packet errors increase.
 
@@ -15008,7 +15584,7 @@ Reference resources: https://wiki.gnuradio.org/; https://octave.org/doc/
 #### Task 2: Compare two modulation schemes
 
 - Short description: Simulate two schemes across noise levels and produce a fair comparison with plotted evidence. This task develops signals, communication links and measurement-based engineering.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A communication lab wants to compare two digital links under noise and explain why packet errors increase.
 
@@ -15033,7 +15609,7 @@ Reference resources: https://wiki.gnuradio.org/; https://octave.org/doc/
 #### Task 3: Recommend a link configuration
 
 - Short description: Use the measurements to select a configuration under a bandwidth and reliability constraint. This task develops signals, communication links and measurement-based engineering.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A communication lab wants to compare two digital links under noise and explain why packet errors increase.
 
@@ -15066,9 +15642,13 @@ Objectives: signals, communication links and measurement-based engineering; make
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Noise-Aware Digital Link Study.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -15094,7 +15674,7 @@ Objectives: signals, communication links and measurement-based engineering; make
 #### Task 1: Specify the monitor states
 
 - Short description: Define sampling, normal, warning, invalid-reading and startup behaviour with timing assumptions. This task develops firmware structure, peripherals, timing and defensive embedded code.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A low-power room monitor must sample a sensor, display a warning and continue behaving predictably after bad readings.
 
@@ -15119,7 +15699,7 @@ Reference resources: https://docs.platformio.org/; https://wokwi.com/docs
 #### Task 2: Implement simulated firmware
 
 - Short description: Read simulated sensor data, debounce a control, update an indicator and log useful diagnostics. This task develops firmware structure, peripherals, timing and defensive embedded code.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A low-power room monitor must sample a sensor, display a warning and continue behaving predictably after bad readings.
 
@@ -15144,7 +15724,7 @@ Reference resources: https://docs.platformio.org/; https://wokwi.com/docs
 #### Task 3: Test timing and faults
 
 - Short description: Inject missing and out-of-range readings, record timing behaviour and demonstrate a safe fallback. This task develops firmware structure, peripherals, timing and defensive embedded code.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A low-power room monitor must sample a sensor, display a warning and continue behaving predictably after bad readings.
 
@@ -15177,9 +15757,13 @@ Objectives: firmware structure, peripherals, timing and defensive embedded code;
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Defensive Indoor Air Monitor Firmware.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -15196,7 +15780,7 @@ Objectives: firmware structure, peripherals, timing and defensive embedded code;
 #### Task 1: Specify the monitor states
 
 - Short description: Define sampling, normal, warning, invalid-reading and startup behaviour with timing assumptions. This task develops firmware structure, peripherals, timing and defensive embedded code.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A low-power room monitor must sample a sensor, display a warning and continue behaving predictably after bad readings.
 
@@ -15221,7 +15805,7 @@ Reference resources: https://docs.platformio.org/; https://wokwi.com/docs
 #### Task 2: Implement simulated firmware
 
 - Short description: Read simulated sensor data, debounce a control, update an indicator and log useful diagnostics. This task develops firmware structure, peripherals, timing and defensive embedded code.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A low-power room monitor must sample a sensor, display a warning and continue behaving predictably after bad readings.
 
@@ -15246,7 +15830,7 @@ Reference resources: https://docs.platformio.org/; https://wokwi.com/docs
 #### Task 3: Test timing and faults
 
 - Short description: Inject missing and out-of-range readings, record timing behaviour and demonstrate a safe fallback. This task develops firmware structure, peripherals, timing and defensive embedded code.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A low-power room monitor must sample a sensor, display a warning and continue behaving predictably after bad readings.
 
@@ -15279,9 +15863,13 @@ Objectives: firmware structure, peripherals, timing and defensive embedded code;
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Defensive Indoor Air Monitor Firmware.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -15298,7 +15886,7 @@ Objectives: firmware structure, peripherals, timing and defensive embedded code;
 #### Task 1: Specify the monitor states
 
 - Short description: Define sampling, normal, warning, invalid-reading and startup behaviour with timing assumptions. This task develops firmware structure, peripherals, timing and defensive embedded code.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A low-power room monitor must sample a sensor, display a warning and continue behaving predictably after bad readings.
 
@@ -15323,7 +15911,7 @@ Reference resources: https://docs.platformio.org/; https://wokwi.com/docs
 #### Task 2: Implement simulated firmware
 
 - Short description: Read simulated sensor data, debounce a control, update an indicator and log useful diagnostics. This task develops firmware structure, peripherals, timing and defensive embedded code.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A low-power room monitor must sample a sensor, display a warning and continue behaving predictably after bad readings.
 
@@ -15348,7 +15936,7 @@ Reference resources: https://docs.platformio.org/; https://wokwi.com/docs
 #### Task 3: Test timing and faults
 
 - Short description: Inject missing and out-of-range readings, record timing behaviour and demonstrate a safe fallback. This task develops firmware structure, peripherals, timing and defensive embedded code.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A low-power room monitor must sample a sensor, display a warning and continue behaving predictably after bad readings.
 
@@ -15381,9 +15969,13 @@ Objectives: firmware structure, peripherals, timing and defensive embedded code;
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Defensive Indoor Air Monitor Firmware.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -15400,7 +15992,7 @@ Objectives: firmware structure, peripherals, timing and defensive embedded code;
 #### Task 1: Specify the monitor states
 
 - Short description: Define sampling, normal, warning, invalid-reading and startup behaviour with timing assumptions. This task develops firmware structure, peripherals, timing and defensive embedded code.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A low-power room monitor must sample a sensor, display a warning and continue behaving predictably after bad readings.
 
@@ -15425,7 +16017,7 @@ Reference resources: https://docs.platformio.org/; https://wokwi.com/docs
 #### Task 2: Implement simulated firmware
 
 - Short description: Read simulated sensor data, debounce a control, update an indicator and log useful diagnostics. This task develops firmware structure, peripherals, timing and defensive embedded code.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A low-power room monitor must sample a sensor, display a warning and continue behaving predictably after bad readings.
 
@@ -15450,7 +16042,7 @@ Reference resources: https://docs.platformio.org/; https://wokwi.com/docs
 #### Task 3: Test timing and faults
 
 - Short description: Inject missing and out-of-range readings, record timing behaviour and demonstrate a safe fallback. This task develops firmware structure, peripherals, timing and defensive embedded code.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A low-power room monitor must sample a sensor, display a warning and continue behaving predictably after bad readings.
 
@@ -15483,9 +16075,13 @@ Objectives: firmware structure, peripherals, timing and defensive embedded code;
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Defensive Indoor Air Monitor Firmware.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -15502,7 +16098,7 @@ Objectives: firmware structure, peripherals, timing and defensive embedded code;
 #### Task 1: Specify the monitor states
 
 - Short description: Define sampling, normal, warning, invalid-reading and startup behaviour with timing assumptions. This task develops firmware structure, peripherals, timing and defensive embedded code.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A low-power room monitor must sample a sensor, display a warning and continue behaving predictably after bad readings.
 
@@ -15527,7 +16123,7 @@ Reference resources: https://docs.platformio.org/; https://wokwi.com/docs
 #### Task 2: Implement simulated firmware
 
 - Short description: Read simulated sensor data, debounce a control, update an indicator and log useful diagnostics. This task develops firmware structure, peripherals, timing and defensive embedded code.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A low-power room monitor must sample a sensor, display a warning and continue behaving predictably after bad readings.
 
@@ -15552,7 +16148,7 @@ Reference resources: https://docs.platformio.org/; https://wokwi.com/docs
 #### Task 3: Test timing and faults
 
 - Short description: Inject missing and out-of-range readings, record timing behaviour and demonstrate a safe fallback. This task develops firmware structure, peripherals, timing and defensive embedded code.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A low-power room monitor must sample a sensor, display a warning and continue behaving predictably after bad readings.
 
@@ -15585,9 +16181,13 @@ Objectives: firmware structure, peripherals, timing and defensive embedded code;
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Defensive Indoor Air Monitor Firmware.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -15613,7 +16213,7 @@ Objectives: firmware structure, peripherals, timing and defensive embedded code;
 #### Task 1: Define an RTL contract
 
 - Short description: Specify inputs, outputs, reset, overflow and latency for a parameterised arithmetic block. This task develops RTL design, verification, timing awareness and synthesis discipline.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A digital design team needs a small arithmetic block verified before it is considered for synthesis.
 
@@ -15638,7 +16238,7 @@ Reference resources: https://verilogguide.readthedocs.io/; https://yosyshq.net/y
 #### Task 2: Implement and verify the block
 
 - Short description: Write synthesizable RTL and a self-checking testbench covering normal, boundary and reset cases. This task develops RTL design, verification, timing awareness and synthesis discipline.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A digital design team needs a small arithmetic block verified before it is considered for synthesis.
 
@@ -15663,7 +16263,7 @@ Reference resources: https://verilogguide.readthedocs.io/; https://yosyshq.net/y
 #### Task 3: Inspect synthesis trade-offs
 
 - Short description: Synthesize the design, review timing/area reports and justify one change without breaking behaviour. This task develops RTL design, verification, timing awareness and synthesis discipline.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A digital design team needs a small arithmetic block verified before it is considered for synthesis.
 
@@ -15696,9 +16296,13 @@ Objectives: RTL design, verification, timing awareness and synthesis discipline;
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Verified Parameterised Arithmetic IP.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -15715,7 +16319,7 @@ Objectives: RTL design, verification, timing awareness and synthesis discipline;
 #### Task 1: Define an RTL contract
 
 - Short description: Specify inputs, outputs, reset, overflow and latency for a parameterised arithmetic block. This task develops RTL design, verification, timing awareness and synthesis discipline.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A digital design team needs a small arithmetic block verified before it is considered for synthesis.
 
@@ -15740,7 +16344,7 @@ Reference resources: https://verilogguide.readthedocs.io/; https://yosyshq.net/y
 #### Task 2: Implement and verify the block
 
 - Short description: Write synthesizable RTL and a self-checking testbench covering normal, boundary and reset cases. This task develops RTL design, verification, timing awareness and synthesis discipline.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A digital design team needs a small arithmetic block verified before it is considered for synthesis.
 
@@ -15765,7 +16369,7 @@ Reference resources: https://verilogguide.readthedocs.io/; https://yosyshq.net/y
 #### Task 3: Inspect synthesis trade-offs
 
 - Short description: Synthesize the design, review timing/area reports and justify one change without breaking behaviour. This task develops RTL design, verification, timing awareness and synthesis discipline.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A digital design team needs a small arithmetic block verified before it is considered for synthesis.
 
@@ -15798,9 +16402,13 @@ Objectives: RTL design, verification, timing awareness and synthesis discipline;
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Verified Parameterised Arithmetic IP.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -15817,7 +16425,7 @@ Objectives: RTL design, verification, timing awareness and synthesis discipline;
 #### Task 1: Define an RTL contract
 
 - Short description: Specify inputs, outputs, reset, overflow and latency for a parameterised arithmetic block. This task develops RTL design, verification, timing awareness and synthesis discipline.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A digital design team needs a small arithmetic block verified before it is considered for synthesis.
 
@@ -15842,7 +16450,7 @@ Reference resources: https://verilogguide.readthedocs.io/; https://yosyshq.net/y
 #### Task 2: Implement and verify the block
 
 - Short description: Write synthesizable RTL and a self-checking testbench covering normal, boundary and reset cases. This task develops RTL design, verification, timing awareness and synthesis discipline.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A digital design team needs a small arithmetic block verified before it is considered for synthesis.
 
@@ -15867,7 +16475,7 @@ Reference resources: https://verilogguide.readthedocs.io/; https://yosyshq.net/y
 #### Task 3: Inspect synthesis trade-offs
 
 - Short description: Synthesize the design, review timing/area reports and justify one change without breaking behaviour. This task develops RTL design, verification, timing awareness and synthesis discipline.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A digital design team needs a small arithmetic block verified before it is considered for synthesis.
 
@@ -15900,9 +16508,13 @@ Objectives: RTL design, verification, timing awareness and synthesis discipline;
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Verified Parameterised Arithmetic IP.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -15919,7 +16531,7 @@ Objectives: RTL design, verification, timing awareness and synthesis discipline;
 #### Task 1: Define an RTL contract
 
 - Short description: Specify inputs, outputs, reset, overflow and latency for a parameterised arithmetic block. This task develops RTL design, verification, timing awareness and synthesis discipline.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A digital design team needs a small arithmetic block verified before it is considered for synthesis.
 
@@ -15944,7 +16556,7 @@ Reference resources: https://verilogguide.readthedocs.io/; https://yosyshq.net/y
 #### Task 2: Implement and verify the block
 
 - Short description: Write synthesizable RTL and a self-checking testbench covering normal, boundary and reset cases. This task develops RTL design, verification, timing awareness and synthesis discipline.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A digital design team needs a small arithmetic block verified before it is considered for synthesis.
 
@@ -15969,7 +16581,7 @@ Reference resources: https://verilogguide.readthedocs.io/; https://yosyshq.net/y
 #### Task 3: Inspect synthesis trade-offs
 
 - Short description: Synthesize the design, review timing/area reports and justify one change without breaking behaviour. This task develops RTL design, verification, timing awareness and synthesis discipline.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A digital design team needs a small arithmetic block verified before it is considered for synthesis.
 
@@ -16002,9 +16614,13 @@ Objectives: RTL design, verification, timing awareness and synthesis discipline;
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Verified Parameterised Arithmetic IP.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -16021,7 +16637,7 @@ Objectives: RTL design, verification, timing awareness and synthesis discipline;
 #### Task 1: Define an RTL contract
 
 - Short description: Specify inputs, outputs, reset, overflow and latency for a parameterised arithmetic block. This task develops RTL design, verification, timing awareness and synthesis discipline.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A digital design team needs a small arithmetic block verified before it is considered for synthesis.
 
@@ -16046,7 +16662,7 @@ Reference resources: https://verilogguide.readthedocs.io/; https://yosyshq.net/y
 #### Task 2: Implement and verify the block
 
 - Short description: Write synthesizable RTL and a self-checking testbench covering normal, boundary and reset cases. This task develops RTL design, verification, timing awareness and synthesis discipline.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A digital design team needs a small arithmetic block verified before it is considered for synthesis.
 
@@ -16071,7 +16687,7 @@ Reference resources: https://verilogguide.readthedocs.io/; https://yosyshq.net/y
 #### Task 3: Inspect synthesis trade-offs
 
 - Short description: Synthesize the design, review timing/area reports and justify one change without breaking behaviour. This task develops RTL design, verification, timing awareness and synthesis discipline.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A digital design team needs a small arithmetic block verified before it is considered for synthesis.
 
@@ -16104,9 +16720,13 @@ Objectives: RTL design, verification, timing awareness and synthesis discipline;
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Verified Parameterised Arithmetic IP.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -16132,7 +16752,7 @@ Objectives: RTL design, verification, timing awareness and synthesis discipline;
 #### Task 1: Design the monitoring datapath
 
 - Short description: Specify counter width, rollover, sampling interval and status encoding for the board requirement. This task develops FPGA datapaths, timing constraints and board-independent verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A monitoring board needs a hardware counter and serial status output that can be demonstrated without expensive hardware.
 
@@ -16157,7 +16777,7 @@ Reference resources: https://projectf.io/posts/; https://verilator.org/guide/lat
 #### Task 2: Implement a synthesizable core
 
 - Short description: Build the counter and serial/status interface with a simulation-first testbench. This task develops FPGA datapaths, timing constraints and board-independent verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A monitoring board needs a hardware counter and serial status output that can be demonstrated without expensive hardware.
 
@@ -16182,7 +16802,7 @@ Reference resources: https://projectf.io/posts/; https://verilator.org/guide/lat
 #### Task 3: Close the timing story
 
 - Short description: Add constraints or timing assumptions, inspect simulation/synthesis results and document hardware limitations. This task develops FPGA datapaths, timing constraints and board-independent verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A monitoring board needs a hardware counter and serial status output that can be demonstrated without expensive hardware.
 
@@ -16215,9 +16835,13 @@ Objectives: FPGA datapaths, timing constraints and board-independent verificatio
 **Requirements:**
 - A domain-specific implementation or engineering analysis for FPGA Equipment Runtime Monitor.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -16234,7 +16858,7 @@ Objectives: FPGA datapaths, timing constraints and board-independent verificatio
 #### Task 1: Design the monitoring datapath
 
 - Short description: Specify counter width, rollover, sampling interval and status encoding for the board requirement. This task develops FPGA datapaths, timing constraints and board-independent verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A monitoring board needs a hardware counter and serial status output that can be demonstrated without expensive hardware.
 
@@ -16259,7 +16883,7 @@ Reference resources: https://projectf.io/posts/; https://verilator.org/guide/lat
 #### Task 2: Implement a synthesizable core
 
 - Short description: Build the counter and serial/status interface with a simulation-first testbench. This task develops FPGA datapaths, timing constraints and board-independent verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A monitoring board needs a hardware counter and serial status output that can be demonstrated without expensive hardware.
 
@@ -16284,7 +16908,7 @@ Reference resources: https://projectf.io/posts/; https://verilator.org/guide/lat
 #### Task 3: Close the timing story
 
 - Short description: Add constraints or timing assumptions, inspect simulation/synthesis results and document hardware limitations. This task develops FPGA datapaths, timing constraints and board-independent verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A monitoring board needs a hardware counter and serial status output that can be demonstrated without expensive hardware.
 
@@ -16317,9 +16941,13 @@ Objectives: FPGA datapaths, timing constraints and board-independent verificatio
 **Requirements:**
 - A domain-specific implementation or engineering analysis for FPGA Equipment Runtime Monitor.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -16336,7 +16964,7 @@ Objectives: FPGA datapaths, timing constraints and board-independent verificatio
 #### Task 1: Design the monitoring datapath
 
 - Short description: Specify counter width, rollover, sampling interval and status encoding for the board requirement. This task develops FPGA datapaths, timing constraints and board-independent verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A monitoring board needs a hardware counter and serial status output that can be demonstrated without expensive hardware.
 
@@ -16361,7 +16989,7 @@ Reference resources: https://projectf.io/posts/; https://verilator.org/guide/lat
 #### Task 2: Implement a synthesizable core
 
 - Short description: Build the counter and serial/status interface with a simulation-first testbench. This task develops FPGA datapaths, timing constraints and board-independent verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A monitoring board needs a hardware counter and serial status output that can be demonstrated without expensive hardware.
 
@@ -16386,7 +17014,7 @@ Reference resources: https://projectf.io/posts/; https://verilator.org/guide/lat
 #### Task 3: Close the timing story
 
 - Short description: Add constraints or timing assumptions, inspect simulation/synthesis results and document hardware limitations. This task develops FPGA datapaths, timing constraints and board-independent verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A monitoring board needs a hardware counter and serial status output that can be demonstrated without expensive hardware.
 
@@ -16419,9 +17047,13 @@ Objectives: FPGA datapaths, timing constraints and board-independent verificatio
 **Requirements:**
 - A domain-specific implementation or engineering analysis for FPGA Equipment Runtime Monitor.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -16438,7 +17070,7 @@ Objectives: FPGA datapaths, timing constraints and board-independent verificatio
 #### Task 1: Design the monitoring datapath
 
 - Short description: Specify counter width, rollover, sampling interval and status encoding for the board requirement. This task develops FPGA datapaths, timing constraints and board-independent verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A monitoring board needs a hardware counter and serial status output that can be demonstrated without expensive hardware.
 
@@ -16463,7 +17095,7 @@ Reference resources: https://projectf.io/posts/; https://verilator.org/guide/lat
 #### Task 2: Implement a synthesizable core
 
 - Short description: Build the counter and serial/status interface with a simulation-first testbench. This task develops FPGA datapaths, timing constraints and board-independent verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A monitoring board needs a hardware counter and serial status output that can be demonstrated without expensive hardware.
 
@@ -16488,7 +17120,7 @@ Reference resources: https://projectf.io/posts/; https://verilator.org/guide/lat
 #### Task 3: Close the timing story
 
 - Short description: Add constraints or timing assumptions, inspect simulation/synthesis results and document hardware limitations. This task develops FPGA datapaths, timing constraints and board-independent verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A monitoring board needs a hardware counter and serial status output that can be demonstrated without expensive hardware.
 
@@ -16521,9 +17153,13 @@ Objectives: FPGA datapaths, timing constraints and board-independent verificatio
 **Requirements:**
 - A domain-specific implementation or engineering analysis for FPGA Equipment Runtime Monitor.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -16540,7 +17176,7 @@ Objectives: FPGA datapaths, timing constraints and board-independent verificatio
 #### Task 1: Design the monitoring datapath
 
 - Short description: Specify counter width, rollover, sampling interval and status encoding for the board requirement. This task develops FPGA datapaths, timing constraints and board-independent verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A monitoring board needs a hardware counter and serial status output that can be demonstrated without expensive hardware.
 
@@ -16565,7 +17201,7 @@ Reference resources: https://projectf.io/posts/; https://verilator.org/guide/lat
 #### Task 2: Implement a synthesizable core
 
 - Short description: Build the counter and serial/status interface with a simulation-first testbench. This task develops FPGA datapaths, timing constraints and board-independent verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A monitoring board needs a hardware counter and serial status output that can be demonstrated without expensive hardware.
 
@@ -16590,7 +17226,7 @@ Reference resources: https://projectf.io/posts/; https://verilator.org/guide/lat
 #### Task 3: Close the timing story
 
 - Short description: Add constraints or timing assumptions, inspect simulation/synthesis results and document hardware limitations. This task develops FPGA datapaths, timing constraints and board-independent verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A monitoring board needs a hardware counter and serial status output that can be demonstrated without expensive hardware.
 
@@ -16623,9 +17259,13 @@ Objectives: FPGA datapaths, timing constraints and board-independent verificatio
 **Requirements:**
 - A domain-specific implementation or engineering analysis for FPGA Equipment Runtime Monitor.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -16651,7 +17291,7 @@ Objectives: FPGA datapaths, timing constraints and board-independent verificatio
 #### Task 1: Capture the sensor schematic
 
 - Short description: Create a complete schematic with power protection, decoupling, connectors and labelled test points. This task develops schematic capture, PCB layout, manufacturability and review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small sensor board needs a compact, manufacturable two-layer layout with clear power and test access.
 
@@ -16676,7 +17316,7 @@ Reference resources: https://docs.kicad.org/; https://ngspice.sourceforge.io/doc
 #### Task 2: Lay out the two-layer board
 
 - Short description: Place and route the board under size, clearance and return-path constraints while keeping the design reviewable. This task develops schematic capture, PCB layout, manufacturability and review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small sensor board needs a compact, manufacturable two-layer layout with clear power and test access.
 
@@ -16701,7 +17341,7 @@ Reference resources: https://docs.kicad.org/; https://ngspice.sourceforge.io/doc
 #### Task 3: Prepare manufacturing evidence
 
 - Short description: Run ERC/DRC, inspect Gerbers, produce a BOM and record unresolved risks and assembly assumptions. This task develops schematic capture, PCB layout, manufacturability and review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small sensor board needs a compact, manufacturable two-layer layout with clear power and test access.
 
@@ -16734,9 +17374,13 @@ Objectives: schematic capture, PCB layout, manufacturability and review; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Manufacturable Environmental Sensor PCB.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -16753,7 +17397,7 @@ Objectives: schematic capture, PCB layout, manufacturability and review; make de
 #### Task 1: Capture the sensor schematic
 
 - Short description: Create a complete schematic with power protection, decoupling, connectors and labelled test points. This task develops schematic capture, PCB layout, manufacturability and review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small sensor board needs a compact, manufacturable two-layer layout with clear power and test access.
 
@@ -16778,7 +17422,7 @@ Reference resources: https://docs.kicad.org/; https://ngspice.sourceforge.io/doc
 #### Task 2: Lay out the two-layer board
 
 - Short description: Place and route the board under size, clearance and return-path constraints while keeping the design reviewable. This task develops schematic capture, PCB layout, manufacturability and review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small sensor board needs a compact, manufacturable two-layer layout with clear power and test access.
 
@@ -16803,7 +17447,7 @@ Reference resources: https://docs.kicad.org/; https://ngspice.sourceforge.io/doc
 #### Task 3: Prepare manufacturing evidence
 
 - Short description: Run ERC/DRC, inspect Gerbers, produce a BOM and record unresolved risks and assembly assumptions. This task develops schematic capture, PCB layout, manufacturability and review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small sensor board needs a compact, manufacturable two-layer layout with clear power and test access.
 
@@ -16836,9 +17480,13 @@ Objectives: schematic capture, PCB layout, manufacturability and review; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Manufacturable Environmental Sensor PCB.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -16855,7 +17503,7 @@ Objectives: schematic capture, PCB layout, manufacturability and review; make de
 #### Task 1: Capture the sensor schematic
 
 - Short description: Create a complete schematic with power protection, decoupling, connectors and labelled test points. This task develops schematic capture, PCB layout, manufacturability and review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small sensor board needs a compact, manufacturable two-layer layout with clear power and test access.
 
@@ -16880,7 +17528,7 @@ Reference resources: https://docs.kicad.org/; https://ngspice.sourceforge.io/doc
 #### Task 2: Lay out the two-layer board
 
 - Short description: Place and route the board under size, clearance and return-path constraints while keeping the design reviewable. This task develops schematic capture, PCB layout, manufacturability and review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small sensor board needs a compact, manufacturable two-layer layout with clear power and test access.
 
@@ -16905,7 +17553,7 @@ Reference resources: https://docs.kicad.org/; https://ngspice.sourceforge.io/doc
 #### Task 3: Prepare manufacturing evidence
 
 - Short description: Run ERC/DRC, inspect Gerbers, produce a BOM and record unresolved risks and assembly assumptions. This task develops schematic capture, PCB layout, manufacturability and review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small sensor board needs a compact, manufacturable two-layer layout with clear power and test access.
 
@@ -16938,9 +17586,13 @@ Objectives: schematic capture, PCB layout, manufacturability and review; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Manufacturable Environmental Sensor PCB.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -16957,7 +17609,7 @@ Objectives: schematic capture, PCB layout, manufacturability and review; make de
 #### Task 1: Capture the sensor schematic
 
 - Short description: Create a complete schematic with power protection, decoupling, connectors and labelled test points. This task develops schematic capture, PCB layout, manufacturability and review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small sensor board needs a compact, manufacturable two-layer layout with clear power and test access.
 
@@ -16982,7 +17634,7 @@ Reference resources: https://docs.kicad.org/; https://ngspice.sourceforge.io/doc
 #### Task 2: Lay out the two-layer board
 
 - Short description: Place and route the board under size, clearance and return-path constraints while keeping the design reviewable. This task develops schematic capture, PCB layout, manufacturability and review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small sensor board needs a compact, manufacturable two-layer layout with clear power and test access.
 
@@ -17007,7 +17659,7 @@ Reference resources: https://docs.kicad.org/; https://ngspice.sourceforge.io/doc
 #### Task 3: Prepare manufacturing evidence
 
 - Short description: Run ERC/DRC, inspect Gerbers, produce a BOM and record unresolved risks and assembly assumptions. This task develops schematic capture, PCB layout, manufacturability and review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small sensor board needs a compact, manufacturable two-layer layout with clear power and test access.
 
@@ -17040,9 +17692,13 @@ Objectives: schematic capture, PCB layout, manufacturability and review; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Manufacturable Environmental Sensor PCB.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -17059,7 +17715,7 @@ Objectives: schematic capture, PCB layout, manufacturability and review; make de
 #### Task 1: Capture the sensor schematic
 
 - Short description: Create a complete schematic with power protection, decoupling, connectors and labelled test points. This task develops schematic capture, PCB layout, manufacturability and review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small sensor board needs a compact, manufacturable two-layer layout with clear power and test access.
 
@@ -17084,7 +17740,7 @@ Reference resources: https://docs.kicad.org/; https://ngspice.sourceforge.io/doc
 #### Task 2: Lay out the two-layer board
 
 - Short description: Place and route the board under size, clearance and return-path constraints while keeping the design reviewable. This task develops schematic capture, PCB layout, manufacturability and review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small sensor board needs a compact, manufacturable two-layer layout with clear power and test access.
 
@@ -17109,7 +17765,7 @@ Reference resources: https://docs.kicad.org/; https://ngspice.sourceforge.io/doc
 #### Task 3: Prepare manufacturing evidence
 
 - Short description: Run ERC/DRC, inspect Gerbers, produce a BOM and record unresolved risks and assembly assumptions. This task develops schematic capture, PCB layout, manufacturability and review.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small sensor board needs a compact, manufacturable two-layer layout with clear power and test access.
 
@@ -17142,9 +17798,13 @@ Objectives: schematic capture, PCB layout, manufacturability and review; make de
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Manufacturable Environmental Sensor PCB.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -17170,7 +17830,7 @@ Objectives: schematic capture, PCB layout, manufacturability and review; make de
 #### Task 1: Model the conveyor plant
 
 - Short description: Derive a simple plant model and define speed, overshoot, settling and actuator constraints. This task develops feedback modelling, controller tuning and stability-aware validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A simulated conveyor must maintain belt speed when load changes without oscillating or saturating the actuator.
 
@@ -17195,7 +17855,7 @@ Reference resources: https://python-control.readthedocs.io/; https://ctms.engin.
 #### Task 2: Tune a controller
 
 - Short description: Compare a baseline and tuned controller in simulation under load changes and sensor noise. This task develops feedback modelling, controller tuning and stability-aware validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A simulated conveyor must maintain belt speed when load changes without oscillating or saturating the actuator.
 
@@ -17220,7 +17880,7 @@ Reference resources: https://python-control.readthedocs.io/; https://ctms.engin.
 #### Task 3: Validate safe behaviour
 
 - Short description: Test saturation, sensor dropout and setpoint changes, explaining stability and remaining limitations. This task develops feedback modelling, controller tuning and stability-aware validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A simulated conveyor must maintain belt speed when load changes without oscillating or saturating the actuator.
 
@@ -17253,9 +17913,13 @@ Objectives: feedback modelling, controller tuning and stability-aware validation
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Load-Adaptive Conveyor Speed Controller.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -17272,7 +17936,7 @@ Objectives: feedback modelling, controller tuning and stability-aware validation
 #### Task 1: Model the conveyor plant
 
 - Short description: Derive a simple plant model and define speed, overshoot, settling and actuator constraints. This task develops feedback modelling, controller tuning and stability-aware validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A simulated conveyor must maintain belt speed when load changes without oscillating or saturating the actuator.
 
@@ -17297,7 +17961,7 @@ Reference resources: https://python-control.readthedocs.io/; https://ctms.engin.
 #### Task 2: Tune a controller
 
 - Short description: Compare a baseline and tuned controller in simulation under load changes and sensor noise. This task develops feedback modelling, controller tuning and stability-aware validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A simulated conveyor must maintain belt speed when load changes without oscillating or saturating the actuator.
 
@@ -17322,7 +17986,7 @@ Reference resources: https://python-control.readthedocs.io/; https://ctms.engin.
 #### Task 3: Validate safe behaviour
 
 - Short description: Test saturation, sensor dropout and setpoint changes, explaining stability and remaining limitations. This task develops feedback modelling, controller tuning and stability-aware validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A simulated conveyor must maintain belt speed when load changes without oscillating or saturating the actuator.
 
@@ -17355,9 +18019,13 @@ Objectives: feedback modelling, controller tuning and stability-aware validation
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Load-Adaptive Conveyor Speed Controller.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -17374,7 +18042,7 @@ Objectives: feedback modelling, controller tuning and stability-aware validation
 #### Task 1: Model the conveyor plant
 
 - Short description: Derive a simple plant model and define speed, overshoot, settling and actuator constraints. This task develops feedback modelling, controller tuning and stability-aware validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A simulated conveyor must maintain belt speed when load changes without oscillating or saturating the actuator.
 
@@ -17399,7 +18067,7 @@ Reference resources: https://python-control.readthedocs.io/; https://ctms.engin.
 #### Task 2: Tune a controller
 
 - Short description: Compare a baseline and tuned controller in simulation under load changes and sensor noise. This task develops feedback modelling, controller tuning and stability-aware validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A simulated conveyor must maintain belt speed when load changes without oscillating or saturating the actuator.
 
@@ -17424,7 +18092,7 @@ Reference resources: https://python-control.readthedocs.io/; https://ctms.engin.
 #### Task 3: Validate safe behaviour
 
 - Short description: Test saturation, sensor dropout and setpoint changes, explaining stability and remaining limitations. This task develops feedback modelling, controller tuning and stability-aware validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A simulated conveyor must maintain belt speed when load changes without oscillating or saturating the actuator.
 
@@ -17457,9 +18125,13 @@ Objectives: feedback modelling, controller tuning and stability-aware validation
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Load-Adaptive Conveyor Speed Controller.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -17476,7 +18148,7 @@ Objectives: feedback modelling, controller tuning and stability-aware validation
 #### Task 1: Model the conveyor plant
 
 - Short description: Derive a simple plant model and define speed, overshoot, settling and actuator constraints. This task develops feedback modelling, controller tuning and stability-aware validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A simulated conveyor must maintain belt speed when load changes without oscillating or saturating the actuator.
 
@@ -17501,7 +18173,7 @@ Reference resources: https://python-control.readthedocs.io/; https://ctms.engin.
 #### Task 2: Tune a controller
 
 - Short description: Compare a baseline and tuned controller in simulation under load changes and sensor noise. This task develops feedback modelling, controller tuning and stability-aware validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A simulated conveyor must maintain belt speed when load changes without oscillating or saturating the actuator.
 
@@ -17526,7 +18198,7 @@ Reference resources: https://python-control.readthedocs.io/; https://ctms.engin.
 #### Task 3: Validate safe behaviour
 
 - Short description: Test saturation, sensor dropout and setpoint changes, explaining stability and remaining limitations. This task develops feedback modelling, controller tuning and stability-aware validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A simulated conveyor must maintain belt speed when load changes without oscillating or saturating the actuator.
 
@@ -17559,9 +18231,13 @@ Objectives: feedback modelling, controller tuning and stability-aware validation
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Load-Adaptive Conveyor Speed Controller.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -17578,7 +18254,7 @@ Objectives: feedback modelling, controller tuning and stability-aware validation
 #### Task 1: Model the conveyor plant
 
 - Short description: Derive a simple plant model and define speed, overshoot, settling and actuator constraints. This task develops feedback modelling, controller tuning and stability-aware validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A simulated conveyor must maintain belt speed when load changes without oscillating or saturating the actuator.
 
@@ -17603,7 +18279,7 @@ Reference resources: https://python-control.readthedocs.io/; https://ctms.engin.
 #### Task 2: Tune a controller
 
 - Short description: Compare a baseline and tuned controller in simulation under load changes and sensor noise. This task develops feedback modelling, controller tuning and stability-aware validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A simulated conveyor must maintain belt speed when load changes without oscillating or saturating the actuator.
 
@@ -17628,7 +18304,7 @@ Reference resources: https://python-control.readthedocs.io/; https://ctms.engin.
 #### Task 3: Validate safe behaviour
 
 - Short description: Test saturation, sensor dropout and setpoint changes, explaining stability and remaining limitations. This task develops feedback modelling, controller tuning and stability-aware validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A simulated conveyor must maintain belt speed when load changes without oscillating or saturating the actuator.
 
@@ -17661,9 +18337,13 @@ Objectives: feedback modelling, controller tuning and stability-aware validation
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Load-Adaptive Conveyor Speed Controller.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -17689,7 +18369,7 @@ Objectives: feedback modelling, controller tuning and stability-aware validation
 #### Task 1: Audit the circuit assumptions
 
 - Short description: Translate a building branch sketch into a clear low-voltage equivalent circuit and identify missing parameters. This task develops circuit analysis, simulation and safe engineering communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A facilities team wants to understand why a simulated building circuit exceeds its expected voltage drop.
 
@@ -17714,7 +18394,7 @@ Reference resources: https://www.analog.com/en/resources/design-tools-and-calcul
 #### Task 2: Simulate voltage drop
 
 - Short description: Run operating cases, calculate currents and compare simulated results with hand calculations. This task develops circuit analysis, simulation and safe engineering communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A facilities team wants to understand why a simulated building circuit exceeds its expected voltage drop.
 
@@ -17739,7 +18419,7 @@ Reference resources: https://www.analog.com/en/resources/design-tools-and-calcul
 #### Task 3: Recommend a safe correction
 
 - Short description: Evaluate conductor/load options under stated assumptions and present a qualified-review checklist. This task develops circuit analysis, simulation and safe engineering communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A facilities team wants to understand why a simulated building circuit exceeds its expected voltage drop.
 
@@ -17772,9 +18452,13 @@ Objectives: circuit analysis, simulation and safe engineering communication; mak
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Low-Voltage Distribution Analysis.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -17791,7 +18475,7 @@ Objectives: circuit analysis, simulation and safe engineering communication; mak
 #### Task 1: Audit the circuit assumptions
 
 - Short description: Translate a building branch sketch into a clear low-voltage equivalent circuit and identify missing parameters. This task develops circuit analysis, simulation and safe engineering communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A facilities team wants to understand why a simulated building circuit exceeds its expected voltage drop.
 
@@ -17816,7 +18500,7 @@ Reference resources: https://www.analog.com/en/resources/design-tools-and-calcul
 #### Task 2: Simulate voltage drop
 
 - Short description: Run operating cases, calculate currents and compare simulated results with hand calculations. This task develops circuit analysis, simulation and safe engineering communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A facilities team wants to understand why a simulated building circuit exceeds its expected voltage drop.
 
@@ -17841,7 +18525,7 @@ Reference resources: https://www.analog.com/en/resources/design-tools-and-calcul
 #### Task 3: Recommend a safe correction
 
 - Short description: Evaluate conductor/load options under stated assumptions and present a qualified-review checklist. This task develops circuit analysis, simulation and safe engineering communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A facilities team wants to understand why a simulated building circuit exceeds its expected voltage drop.
 
@@ -17874,9 +18558,13 @@ Objectives: circuit analysis, simulation and safe engineering communication; mak
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Low-Voltage Distribution Analysis.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -17893,7 +18581,7 @@ Objectives: circuit analysis, simulation and safe engineering communication; mak
 #### Task 1: Audit the circuit assumptions
 
 - Short description: Translate a building branch sketch into a clear low-voltage equivalent circuit and identify missing parameters. This task develops circuit analysis, simulation and safe engineering communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A facilities team wants to understand why a simulated building circuit exceeds its expected voltage drop.
 
@@ -17918,7 +18606,7 @@ Reference resources: https://www.analog.com/en/resources/design-tools-and-calcul
 #### Task 2: Simulate voltage drop
 
 - Short description: Run operating cases, calculate currents and compare simulated results with hand calculations. This task develops circuit analysis, simulation and safe engineering communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A facilities team wants to understand why a simulated building circuit exceeds its expected voltage drop.
 
@@ -17943,7 +18631,7 @@ Reference resources: https://www.analog.com/en/resources/design-tools-and-calcul
 #### Task 3: Recommend a safe correction
 
 - Short description: Evaluate conductor/load options under stated assumptions and present a qualified-review checklist. This task develops circuit analysis, simulation and safe engineering communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A facilities team wants to understand why a simulated building circuit exceeds its expected voltage drop.
 
@@ -17976,9 +18664,13 @@ Objectives: circuit analysis, simulation and safe engineering communication; mak
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Low-Voltage Distribution Analysis.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -17995,7 +18687,7 @@ Objectives: circuit analysis, simulation and safe engineering communication; mak
 #### Task 1: Audit the circuit assumptions
 
 - Short description: Translate a building branch sketch into a clear low-voltage equivalent circuit and identify missing parameters. This task develops circuit analysis, simulation and safe engineering communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A facilities team wants to understand why a simulated building circuit exceeds its expected voltage drop.
 
@@ -18020,7 +18712,7 @@ Reference resources: https://www.analog.com/en/resources/design-tools-and-calcul
 #### Task 2: Simulate voltage drop
 
 - Short description: Run operating cases, calculate currents and compare simulated results with hand calculations. This task develops circuit analysis, simulation and safe engineering communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A facilities team wants to understand why a simulated building circuit exceeds its expected voltage drop.
 
@@ -18045,7 +18737,7 @@ Reference resources: https://www.analog.com/en/resources/design-tools-and-calcul
 #### Task 3: Recommend a safe correction
 
 - Short description: Evaluate conductor/load options under stated assumptions and present a qualified-review checklist. This task develops circuit analysis, simulation and safe engineering communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A facilities team wants to understand why a simulated building circuit exceeds its expected voltage drop.
 
@@ -18078,9 +18770,13 @@ Objectives: circuit analysis, simulation and safe engineering communication; mak
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Low-Voltage Distribution Analysis.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -18097,7 +18793,7 @@ Objectives: circuit analysis, simulation and safe engineering communication; mak
 #### Task 1: Audit the circuit assumptions
 
 - Short description: Translate a building branch sketch into a clear low-voltage equivalent circuit and identify missing parameters. This task develops circuit analysis, simulation and safe engineering communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A facilities team wants to understand why a simulated building circuit exceeds its expected voltage drop.
 
@@ -18122,7 +18818,7 @@ Reference resources: https://www.analog.com/en/resources/design-tools-and-calcul
 #### Task 2: Simulate voltage drop
 
 - Short description: Run operating cases, calculate currents and compare simulated results with hand calculations. This task develops circuit analysis, simulation and safe engineering communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A facilities team wants to understand why a simulated building circuit exceeds its expected voltage drop.
 
@@ -18147,7 +18843,7 @@ Reference resources: https://www.analog.com/en/resources/design-tools-and-calcul
 #### Task 3: Recommend a safe correction
 
 - Short description: Evaluate conductor/load options under stated assumptions and present a qualified-review checklist. This task develops circuit analysis, simulation and safe engineering communication.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A facilities team wants to understand why a simulated building circuit exceeds its expected voltage drop.
 
@@ -18180,9 +18876,13 @@ Objectives: circuit analysis, simulation and safe engineering communication; mak
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Low-Voltage Distribution Analysis.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -18208,7 +18908,7 @@ Objectives: circuit analysis, simulation and safe engineering communication; mak
 #### Task 1: Build the feeder model
 
 - Short description: Represent a small synthetic feeder, loads and limits with explicit voltage and thermal assumptions. This task develops power-flow reasoning, scenario analysis and engineering reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A utility planning team is screening a small feeder for voltage issues and overload under different demand scenarios.
 
@@ -18233,7 +18933,7 @@ Reference resources: https://pandapower.readthedocs.io/; https://opendss.epri.co
 #### Task 2: Run operating scenarios
 
 - Short description: Compare normal, peak and one-outage cases and identify violations using reproducible calculations. This task develops power-flow reasoning, scenario analysis and engineering reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A utility planning team is screening a small feeder for voltage issues and overload under different demand scenarios.
 
@@ -18258,7 +18958,7 @@ Reference resources: https://pandapower.readthedocs.io/; https://opendss.epri.co
 #### Task 3: Evaluate a mitigation
 
 - Short description: Compare one engineering mitigation, quantify its effect and state why real deployment requires qualified review. This task develops power-flow reasoning, scenario analysis and engineering reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A utility planning team is screening a small feeder for voltage issues and overload under different demand scenarios.
 
@@ -18291,9 +18991,13 @@ Objectives: power-flow reasoning, scenario analysis and engineering reporting; m
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Small Feeder Contingency Study.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -18310,7 +19014,7 @@ Objectives: power-flow reasoning, scenario analysis and engineering reporting; m
 #### Task 1: Build the feeder model
 
 - Short description: Represent a small synthetic feeder, loads and limits with explicit voltage and thermal assumptions. This task develops power-flow reasoning, scenario analysis and engineering reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A utility planning team is screening a small feeder for voltage issues and overload under different demand scenarios.
 
@@ -18335,7 +19039,7 @@ Reference resources: https://pandapower.readthedocs.io/; https://opendss.epri.co
 #### Task 2: Run operating scenarios
 
 - Short description: Compare normal, peak and one-outage cases and identify violations using reproducible calculations. This task develops power-flow reasoning, scenario analysis and engineering reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A utility planning team is screening a small feeder for voltage issues and overload under different demand scenarios.
 
@@ -18360,7 +19064,7 @@ Reference resources: https://pandapower.readthedocs.io/; https://opendss.epri.co
 #### Task 3: Evaluate a mitigation
 
 - Short description: Compare one engineering mitigation, quantify its effect and state why real deployment requires qualified review. This task develops power-flow reasoning, scenario analysis and engineering reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A utility planning team is screening a small feeder for voltage issues and overload under different demand scenarios.
 
@@ -18393,9 +19097,13 @@ Objectives: power-flow reasoning, scenario analysis and engineering reporting; m
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Small Feeder Contingency Study.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -18412,7 +19120,7 @@ Objectives: power-flow reasoning, scenario analysis and engineering reporting; m
 #### Task 1: Build the feeder model
 
 - Short description: Represent a small synthetic feeder, loads and limits with explicit voltage and thermal assumptions. This task develops power-flow reasoning, scenario analysis and engineering reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A utility planning team is screening a small feeder for voltage issues and overload under different demand scenarios.
 
@@ -18437,7 +19145,7 @@ Reference resources: https://pandapower.readthedocs.io/; https://opendss.epri.co
 #### Task 2: Run operating scenarios
 
 - Short description: Compare normal, peak and one-outage cases and identify violations using reproducible calculations. This task develops power-flow reasoning, scenario analysis and engineering reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A utility planning team is screening a small feeder for voltage issues and overload under different demand scenarios.
 
@@ -18462,7 +19170,7 @@ Reference resources: https://pandapower.readthedocs.io/; https://opendss.epri.co
 #### Task 3: Evaluate a mitigation
 
 - Short description: Compare one engineering mitigation, quantify its effect and state why real deployment requires qualified review. This task develops power-flow reasoning, scenario analysis and engineering reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A utility planning team is screening a small feeder for voltage issues and overload under different demand scenarios.
 
@@ -18495,9 +19203,13 @@ Objectives: power-flow reasoning, scenario analysis and engineering reporting; m
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Small Feeder Contingency Study.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -18514,7 +19226,7 @@ Objectives: power-flow reasoning, scenario analysis and engineering reporting; m
 #### Task 1: Build the feeder model
 
 - Short description: Represent a small synthetic feeder, loads and limits with explicit voltage and thermal assumptions. This task develops power-flow reasoning, scenario analysis and engineering reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A utility planning team is screening a small feeder for voltage issues and overload under different demand scenarios.
 
@@ -18539,7 +19251,7 @@ Reference resources: https://pandapower.readthedocs.io/; https://opendss.epri.co
 #### Task 2: Run operating scenarios
 
 - Short description: Compare normal, peak and one-outage cases and identify violations using reproducible calculations. This task develops power-flow reasoning, scenario analysis and engineering reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A utility planning team is screening a small feeder for voltage issues and overload under different demand scenarios.
 
@@ -18564,7 +19276,7 @@ Reference resources: https://pandapower.readthedocs.io/; https://opendss.epri.co
 #### Task 3: Evaluate a mitigation
 
 - Short description: Compare one engineering mitigation, quantify its effect and state why real deployment requires qualified review. This task develops power-flow reasoning, scenario analysis and engineering reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A utility planning team is screening a small feeder for voltage issues and overload under different demand scenarios.
 
@@ -18597,9 +19309,13 @@ Objectives: power-flow reasoning, scenario analysis and engineering reporting; m
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Small Feeder Contingency Study.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -18616,7 +19332,7 @@ Objectives: power-flow reasoning, scenario analysis and engineering reporting; m
 #### Task 1: Build the feeder model
 
 - Short description: Represent a small synthetic feeder, loads and limits with explicit voltage and thermal assumptions. This task develops power-flow reasoning, scenario analysis and engineering reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A utility planning team is screening a small feeder for voltage issues and overload under different demand scenarios.
 
@@ -18641,7 +19357,7 @@ Reference resources: https://pandapower.readthedocs.io/; https://opendss.epri.co
 #### Task 2: Run operating scenarios
 
 - Short description: Compare normal, peak and one-outage cases and identify violations using reproducible calculations. This task develops power-flow reasoning, scenario analysis and engineering reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A utility planning team is screening a small feeder for voltage issues and overload under different demand scenarios.
 
@@ -18666,7 +19382,7 @@ Reference resources: https://pandapower.readthedocs.io/; https://opendss.epri.co
 #### Task 3: Evaluate a mitigation
 
 - Short description: Compare one engineering mitigation, quantify its effect and state why real deployment requires qualified review. This task develops power-flow reasoning, scenario analysis and engineering reporting.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A utility planning team is screening a small feeder for voltage issues and overload under different demand scenarios.
 
@@ -18699,9 +19415,13 @@ Objectives: power-flow reasoning, scenario analysis and engineering reporting; m
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Small Feeder Contingency Study.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -18727,7 +19447,7 @@ Objectives: power-flow reasoning, scenario analysis and engineering reporting; m
 #### Task 1: Audit generation measurements
 
 - Short description: Check timestamps, units, missing intervals and irradiance assumptions before comparing days. This task develops renewable generation analysis, uncertainty and practical recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A solar operator sees lower-than-expected daily output and needs to separate weather effects from equipment underperformance.
 
@@ -18752,7 +19472,7 @@ Reference resources: https://pvlib-python.readthedocs.io/; https://www.nrel.gov/
 #### Task 2: Estimate expected solar yield
 
 - Short description: Use a simplified model to compare expected and measured output across representative conditions. This task develops renewable generation analysis, uncertainty and practical recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A solar operator sees lower-than-expected daily output and needs to separate weather effects from equipment underperformance.
 
@@ -18777,7 +19497,7 @@ Reference resources: https://pvlib-python.readthedocs.io/; https://www.nrel.gov/
 #### Task 3: Investigate underperformance
 
 - Short description: Separate plausible shading, soiling, sensor and inverter explanations and recommend safe next measurements. This task develops renewable generation analysis, uncertainty and practical recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A solar operator sees lower-than-expected daily output and needs to separate weather effects from equipment underperformance.
 
@@ -18810,9 +19530,13 @@ Objectives: renewable generation analysis, uncertainty and practical recommendat
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Solar Farm Performance Diagnostic.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -18829,7 +19553,7 @@ Objectives: renewable generation analysis, uncertainty and practical recommendat
 #### Task 1: Audit generation measurements
 
 - Short description: Check timestamps, units, missing intervals and irradiance assumptions before comparing days. This task develops renewable generation analysis, uncertainty and practical recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A solar operator sees lower-than-expected daily output and needs to separate weather effects from equipment underperformance.
 
@@ -18854,7 +19578,7 @@ Reference resources: https://pvlib-python.readthedocs.io/; https://www.nrel.gov/
 #### Task 2: Estimate expected solar yield
 
 - Short description: Use a simplified model to compare expected and measured output across representative conditions. This task develops renewable generation analysis, uncertainty and practical recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A solar operator sees lower-than-expected daily output and needs to separate weather effects from equipment underperformance.
 
@@ -18879,7 +19603,7 @@ Reference resources: https://pvlib-python.readthedocs.io/; https://www.nrel.gov/
 #### Task 3: Investigate underperformance
 
 - Short description: Separate plausible shading, soiling, sensor and inverter explanations and recommend safe next measurements. This task develops renewable generation analysis, uncertainty and practical recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A solar operator sees lower-than-expected daily output and needs to separate weather effects from equipment underperformance.
 
@@ -18912,9 +19636,13 @@ Objectives: renewable generation analysis, uncertainty and practical recommendat
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Solar Farm Performance Diagnostic.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -18931,7 +19659,7 @@ Objectives: renewable generation analysis, uncertainty and practical recommendat
 #### Task 1: Audit generation measurements
 
 - Short description: Check timestamps, units, missing intervals and irradiance assumptions before comparing days. This task develops renewable generation analysis, uncertainty and practical recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A solar operator sees lower-than-expected daily output and needs to separate weather effects from equipment underperformance.
 
@@ -18956,7 +19684,7 @@ Reference resources: https://pvlib-python.readthedocs.io/; https://www.nrel.gov/
 #### Task 2: Estimate expected solar yield
 
 - Short description: Use a simplified model to compare expected and measured output across representative conditions. This task develops renewable generation analysis, uncertainty and practical recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A solar operator sees lower-than-expected daily output and needs to separate weather effects from equipment underperformance.
 
@@ -18981,7 +19709,7 @@ Reference resources: https://pvlib-python.readthedocs.io/; https://www.nrel.gov/
 #### Task 3: Investigate underperformance
 
 - Short description: Separate plausible shading, soiling, sensor and inverter explanations and recommend safe next measurements. This task develops renewable generation analysis, uncertainty and practical recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A solar operator sees lower-than-expected daily output and needs to separate weather effects from equipment underperformance.
 
@@ -19014,9 +19742,13 @@ Objectives: renewable generation analysis, uncertainty and practical recommendat
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Solar Farm Performance Diagnostic.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -19033,7 +19765,7 @@ Objectives: renewable generation analysis, uncertainty and practical recommendat
 #### Task 1: Audit generation measurements
 
 - Short description: Check timestamps, units, missing intervals and irradiance assumptions before comparing days. This task develops renewable generation analysis, uncertainty and practical recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A solar operator sees lower-than-expected daily output and needs to separate weather effects from equipment underperformance.
 
@@ -19058,7 +19790,7 @@ Reference resources: https://pvlib-python.readthedocs.io/; https://www.nrel.gov/
 #### Task 2: Estimate expected solar yield
 
 - Short description: Use a simplified model to compare expected and measured output across representative conditions. This task develops renewable generation analysis, uncertainty and practical recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A solar operator sees lower-than-expected daily output and needs to separate weather effects from equipment underperformance.
 
@@ -19083,7 +19815,7 @@ Reference resources: https://pvlib-python.readthedocs.io/; https://www.nrel.gov/
 #### Task 3: Investigate underperformance
 
 - Short description: Separate plausible shading, soiling, sensor and inverter explanations and recommend safe next measurements. This task develops renewable generation analysis, uncertainty and practical recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A solar operator sees lower-than-expected daily output and needs to separate weather effects from equipment underperformance.
 
@@ -19116,9 +19848,13 @@ Objectives: renewable generation analysis, uncertainty and practical recommendat
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Solar Farm Performance Diagnostic.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -19135,7 +19871,7 @@ Objectives: renewable generation analysis, uncertainty and practical recommendat
 #### Task 1: Audit generation measurements
 
 - Short description: Check timestamps, units, missing intervals and irradiance assumptions before comparing days. This task develops renewable generation analysis, uncertainty and practical recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A solar operator sees lower-than-expected daily output and needs to separate weather effects from equipment underperformance.
 
@@ -19160,7 +19896,7 @@ Reference resources: https://pvlib-python.readthedocs.io/; https://www.nrel.gov/
 #### Task 2: Estimate expected solar yield
 
 - Short description: Use a simplified model to compare expected and measured output across representative conditions. This task develops renewable generation analysis, uncertainty and practical recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A solar operator sees lower-than-expected daily output and needs to separate weather effects from equipment underperformance.
 
@@ -19185,7 +19921,7 @@ Reference resources: https://pvlib-python.readthedocs.io/; https://www.nrel.gov/
 #### Task 3: Investigate underperformance
 
 - Short description: Separate plausible shading, soiling, sensor and inverter explanations and recommend safe next measurements. This task develops renewable generation analysis, uncertainty and practical recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A solar operator sees lower-than-expected daily output and needs to separate weather effects from equipment underperformance.
 
@@ -19218,9 +19954,13 @@ Objectives: renewable generation analysis, uncertainty and practical recommendat
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Solar Farm Performance Diagnostic.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -19246,7 +19986,7 @@ Objectives: renewable generation analysis, uncertainty and practical recommendat
 #### Task 1: Define the bracket load case
 
 - Short description: Convert a fictional fixture requirement into loads, constraints, material assumptions and a factor-of-safety target. This task develops mechanical design, loading assumptions and engineering documentation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A workshop is redesigning a bracket that bends during repeated loading and needs an evidence-based design comparison.
 
@@ -19271,7 +20011,7 @@ Reference resources: https://www.freecad.org/documentation.php; https://calculix
 #### Task 2: Compare two designs
 
 - Short description: Create and calculate two bracket concepts, identifying where geometry changes affect stress and manufacturability. This task develops mechanical design, loading assumptions and engineering documentation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A workshop is redesigning a bracket that bends during repeated loading and needs an evidence-based design comparison.
 
@@ -19296,7 +20036,7 @@ Reference resources: https://www.freecad.org/documentation.php; https://calculix
 #### Task 3: Prepare a design review
 
 - Short description: Document the selected concept, verification evidence, limitations and questions requiring professional review. This task develops mechanical design, loading assumptions and engineering documentation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A workshop is redesigning a bracket that bends during repeated loading and needs an evidence-based design comparison.
 
@@ -19329,9 +20069,13 @@ Objectives: mechanical design, loading assumptions and engineering documentation
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Load-Resistant Workshop Bracket.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -19348,7 +20092,7 @@ Objectives: mechanical design, loading assumptions and engineering documentation
 #### Task 1: Define the bracket load case
 
 - Short description: Convert a fictional fixture requirement into loads, constraints, material assumptions and a factor-of-safety target. This task develops mechanical design, loading assumptions and engineering documentation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A workshop is redesigning a bracket that bends during repeated loading and needs an evidence-based design comparison.
 
@@ -19373,7 +20117,7 @@ Reference resources: https://www.freecad.org/documentation.php; https://calculix
 #### Task 2: Compare two designs
 
 - Short description: Create and calculate two bracket concepts, identifying where geometry changes affect stress and manufacturability. This task develops mechanical design, loading assumptions and engineering documentation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A workshop is redesigning a bracket that bends during repeated loading and needs an evidence-based design comparison.
 
@@ -19398,7 +20142,7 @@ Reference resources: https://www.freecad.org/documentation.php; https://calculix
 #### Task 3: Prepare a design review
 
 - Short description: Document the selected concept, verification evidence, limitations and questions requiring professional review. This task develops mechanical design, loading assumptions and engineering documentation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A workshop is redesigning a bracket that bends during repeated loading and needs an evidence-based design comparison.
 
@@ -19431,9 +20175,13 @@ Objectives: mechanical design, loading assumptions and engineering documentation
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Load-Resistant Workshop Bracket.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -19450,7 +20198,7 @@ Objectives: mechanical design, loading assumptions and engineering documentation
 #### Task 1: Define the bracket load case
 
 - Short description: Convert a fictional fixture requirement into loads, constraints, material assumptions and a factor-of-safety target. This task develops mechanical design, loading assumptions and engineering documentation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A workshop is redesigning a bracket that bends during repeated loading and needs an evidence-based design comparison.
 
@@ -19475,7 +20223,7 @@ Reference resources: https://www.freecad.org/documentation.php; https://calculix
 #### Task 2: Compare two designs
 
 - Short description: Create and calculate two bracket concepts, identifying where geometry changes affect stress and manufacturability. This task develops mechanical design, loading assumptions and engineering documentation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A workshop is redesigning a bracket that bends during repeated loading and needs an evidence-based design comparison.
 
@@ -19500,7 +20248,7 @@ Reference resources: https://www.freecad.org/documentation.php; https://calculix
 #### Task 3: Prepare a design review
 
 - Short description: Document the selected concept, verification evidence, limitations and questions requiring professional review. This task develops mechanical design, loading assumptions and engineering documentation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A workshop is redesigning a bracket that bends during repeated loading and needs an evidence-based design comparison.
 
@@ -19533,9 +20281,13 @@ Objectives: mechanical design, loading assumptions and engineering documentation
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Load-Resistant Workshop Bracket.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -19552,7 +20304,7 @@ Objectives: mechanical design, loading assumptions and engineering documentation
 #### Task 1: Define the bracket load case
 
 - Short description: Convert a fictional fixture requirement into loads, constraints, material assumptions and a factor-of-safety target. This task develops mechanical design, loading assumptions and engineering documentation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A workshop is redesigning a bracket that bends during repeated loading and needs an evidence-based design comparison.
 
@@ -19577,7 +20329,7 @@ Reference resources: https://www.freecad.org/documentation.php; https://calculix
 #### Task 2: Compare two designs
 
 - Short description: Create and calculate two bracket concepts, identifying where geometry changes affect stress and manufacturability. This task develops mechanical design, loading assumptions and engineering documentation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A workshop is redesigning a bracket that bends during repeated loading and needs an evidence-based design comparison.
 
@@ -19602,7 +20354,7 @@ Reference resources: https://www.freecad.org/documentation.php; https://calculix
 #### Task 3: Prepare a design review
 
 - Short description: Document the selected concept, verification evidence, limitations and questions requiring professional review. This task develops mechanical design, loading assumptions and engineering documentation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A workshop is redesigning a bracket that bends during repeated loading and needs an evidence-based design comparison.
 
@@ -19635,9 +20387,13 @@ Objectives: mechanical design, loading assumptions and engineering documentation
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Load-Resistant Workshop Bracket.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -19654,7 +20410,7 @@ Objectives: mechanical design, loading assumptions and engineering documentation
 #### Task 1: Define the bracket load case
 
 - Short description: Convert a fictional fixture requirement into loads, constraints, material assumptions and a factor-of-safety target. This task develops mechanical design, loading assumptions and engineering documentation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A workshop is redesigning a bracket that bends during repeated loading and needs an evidence-based design comparison.
 
@@ -19679,7 +20435,7 @@ Reference resources: https://www.freecad.org/documentation.php; https://calculix
 #### Task 2: Compare two designs
 
 - Short description: Create and calculate two bracket concepts, identifying where geometry changes affect stress and manufacturability. This task develops mechanical design, loading assumptions and engineering documentation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A workshop is redesigning a bracket that bends during repeated loading and needs an evidence-based design comparison.
 
@@ -19704,7 +20460,7 @@ Reference resources: https://www.freecad.org/documentation.php; https://calculix
 #### Task 3: Prepare a design review
 
 - Short description: Document the selected concept, verification evidence, limitations and questions requiring professional review. This task develops mechanical design, loading assumptions and engineering documentation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A workshop is redesigning a bracket that bends during repeated loading and needs an evidence-based design comparison.
 
@@ -19737,9 +20493,13 @@ Objectives: mechanical design, loading assumptions and engineering documentation
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Load-Resistant Workshop Bracket.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -19765,7 +20525,7 @@ Objectives: mechanical design, loading assumptions and engineering documentation
 #### Task 1: Decode the vehicle signals
 
 - Short description: Map a synthetic CAN log to wheel-speed expectations, units and plausibility limits. This task develops vehicle signals, diagnostic reasoning and safe engineering validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: An automotive test team is investigating intermittent wheel-speed readings from a simulated vehicle data logger.
 
@@ -19790,7 +20550,7 @@ Reference resources: https://cantools.readthedocs.io/; https://www.autosar.org/s
 #### Task 2: Investigate intermittent readings
 
 - Short description: Correlate timestamps and operating conditions to distinguish sensor, wiring and decoding hypotheses. This task develops vehicle signals, diagnostic reasoning and safe engineering validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: An automotive test team is investigating intermittent wheel-speed readings from a simulated vehicle data logger.
 
@@ -19815,7 +20575,7 @@ Reference resources: https://cantools.readthedocs.io/; https://www.autosar.org/s
 #### Task 3: Design a validation drive
 
 - Short description: Create a safe simulated test matrix with pass/fail criteria and explain why real vehicle testing needs qualified oversight. This task develops vehicle signals, diagnostic reasoning and safe engineering validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: An automotive test team is investigating intermittent wheel-speed readings from a simulated vehicle data logger.
 
@@ -19848,9 +20608,13 @@ Objectives: vehicle signals, diagnostic reasoning and safe engineering validatio
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Wheel-Speed Signal Diagnostic Workbook.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -19867,7 +20631,7 @@ Objectives: vehicle signals, diagnostic reasoning and safe engineering validatio
 #### Task 1: Decode the vehicle signals
 
 - Short description: Map a synthetic CAN log to wheel-speed expectations, units and plausibility limits. This task develops vehicle signals, diagnostic reasoning and safe engineering validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: An automotive test team is investigating intermittent wheel-speed readings from a simulated vehicle data logger.
 
@@ -19892,7 +20656,7 @@ Reference resources: https://cantools.readthedocs.io/; https://www.autosar.org/s
 #### Task 2: Investigate intermittent readings
 
 - Short description: Correlate timestamps and operating conditions to distinguish sensor, wiring and decoding hypotheses. This task develops vehicle signals, diagnostic reasoning and safe engineering validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: An automotive test team is investigating intermittent wheel-speed readings from a simulated vehicle data logger.
 
@@ -19917,7 +20681,7 @@ Reference resources: https://cantools.readthedocs.io/; https://www.autosar.org/s
 #### Task 3: Design a validation drive
 
 - Short description: Create a safe simulated test matrix with pass/fail criteria and explain why real vehicle testing needs qualified oversight. This task develops vehicle signals, diagnostic reasoning and safe engineering validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: An automotive test team is investigating intermittent wheel-speed readings from a simulated vehicle data logger.
 
@@ -19950,9 +20714,13 @@ Objectives: vehicle signals, diagnostic reasoning and safe engineering validatio
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Wheel-Speed Signal Diagnostic Workbook.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -19969,7 +20737,7 @@ Objectives: vehicle signals, diagnostic reasoning and safe engineering validatio
 #### Task 1: Decode the vehicle signals
 
 - Short description: Map a synthetic CAN log to wheel-speed expectations, units and plausibility limits. This task develops vehicle signals, diagnostic reasoning and safe engineering validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: An automotive test team is investigating intermittent wheel-speed readings from a simulated vehicle data logger.
 
@@ -19994,7 +20762,7 @@ Reference resources: https://cantools.readthedocs.io/; https://www.autosar.org/s
 #### Task 2: Investigate intermittent readings
 
 - Short description: Correlate timestamps and operating conditions to distinguish sensor, wiring and decoding hypotheses. This task develops vehicle signals, diagnostic reasoning and safe engineering validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: An automotive test team is investigating intermittent wheel-speed readings from a simulated vehicle data logger.
 
@@ -20019,7 +20787,7 @@ Reference resources: https://cantools.readthedocs.io/; https://www.autosar.org/s
 #### Task 3: Design a validation drive
 
 - Short description: Create a safe simulated test matrix with pass/fail criteria and explain why real vehicle testing needs qualified oversight. This task develops vehicle signals, diagnostic reasoning and safe engineering validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: An automotive test team is investigating intermittent wheel-speed readings from a simulated vehicle data logger.
 
@@ -20052,9 +20820,13 @@ Objectives: vehicle signals, diagnostic reasoning and safe engineering validatio
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Wheel-Speed Signal Diagnostic Workbook.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -20071,7 +20843,7 @@ Objectives: vehicle signals, diagnostic reasoning and safe engineering validatio
 #### Task 1: Decode the vehicle signals
 
 - Short description: Map a synthetic CAN log to wheel-speed expectations, units and plausibility limits. This task develops vehicle signals, diagnostic reasoning and safe engineering validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: An automotive test team is investigating intermittent wheel-speed readings from a simulated vehicle data logger.
 
@@ -20096,7 +20868,7 @@ Reference resources: https://cantools.readthedocs.io/; https://www.autosar.org/s
 #### Task 2: Investigate intermittent readings
 
 - Short description: Correlate timestamps and operating conditions to distinguish sensor, wiring and decoding hypotheses. This task develops vehicle signals, diagnostic reasoning and safe engineering validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: An automotive test team is investigating intermittent wheel-speed readings from a simulated vehicle data logger.
 
@@ -20121,7 +20893,7 @@ Reference resources: https://cantools.readthedocs.io/; https://www.autosar.org/s
 #### Task 3: Design a validation drive
 
 - Short description: Create a safe simulated test matrix with pass/fail criteria and explain why real vehicle testing needs qualified oversight. This task develops vehicle signals, diagnostic reasoning and safe engineering validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: An automotive test team is investigating intermittent wheel-speed readings from a simulated vehicle data logger.
 
@@ -20154,9 +20926,13 @@ Objectives: vehicle signals, diagnostic reasoning and safe engineering validatio
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Wheel-Speed Signal Diagnostic Workbook.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -20173,7 +20949,7 @@ Objectives: vehicle signals, diagnostic reasoning and safe engineering validatio
 #### Task 1: Decode the vehicle signals
 
 - Short description: Map a synthetic CAN log to wheel-speed expectations, units and plausibility limits. This task develops vehicle signals, diagnostic reasoning and safe engineering validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: An automotive test team is investigating intermittent wheel-speed readings from a simulated vehicle data logger.
 
@@ -20198,7 +20974,7 @@ Reference resources: https://cantools.readthedocs.io/; https://www.autosar.org/s
 #### Task 2: Investigate intermittent readings
 
 - Short description: Correlate timestamps and operating conditions to distinguish sensor, wiring and decoding hypotheses. This task develops vehicle signals, diagnostic reasoning and safe engineering validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: An automotive test team is investigating intermittent wheel-speed readings from a simulated vehicle data logger.
 
@@ -20223,7 +20999,7 @@ Reference resources: https://cantools.readthedocs.io/; https://www.autosar.org/s
 #### Task 3: Design a validation drive
 
 - Short description: Create a safe simulated test matrix with pass/fail criteria and explain why real vehicle testing needs qualified oversight. This task develops vehicle signals, diagnostic reasoning and safe engineering validation.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: An automotive test team is investigating intermittent wheel-speed readings from a simulated vehicle data logger.
 
@@ -20256,9 +21032,13 @@ Objectives: vehicle signals, diagnostic reasoning and safe engineering validatio
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Wheel-Speed Signal Diagnostic Workbook.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -20284,7 +21064,7 @@ Objectives: vehicle signals, diagnostic reasoning and safe engineering validatio
 #### Task 1: Capture enclosure requirements
 
 - Short description: Translate component clearances, fasteners, vents and assembly access into measurable CAD requirements. This task develops parametric modelling, drawing standards and design intent.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small product team needs a configurable enclosure model that can be reviewed, dimensioned and exported for prototyping.
 
@@ -20309,7 +21089,7 @@ Reference resources: https://www.freecad.org/documentation.php; https://www.onsh
 #### Task 2: Build a parametric enclosure
 
 - Short description: Create a constrained model with named parameters and at least two valid size configurations. This task develops parametric modelling, drawing standards and design intent.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small product team needs a configurable enclosure model that can be reviewed, dimensioned and exported for prototyping.
 
@@ -20334,7 +21114,7 @@ Reference resources: https://www.freecad.org/documentation.php; https://www.onsh
 #### Task 3: Prepare prototype documentation
 
 - Short description: Produce a dimensioned drawing, neutral export and design review note covering tolerance and print assumptions. This task develops parametric modelling, drawing standards and design intent.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small product team needs a configurable enclosure model that can be reviewed, dimensioned and exported for prototyping.
 
@@ -20367,9 +21147,13 @@ Objectives: parametric modelling, drawing standards and design intent; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Configurable Electronics Enclosure.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -20386,7 +21170,7 @@ Objectives: parametric modelling, drawing standards and design intent; make deci
 #### Task 1: Capture enclosure requirements
 
 - Short description: Translate component clearances, fasteners, vents and assembly access into measurable CAD requirements. This task develops parametric modelling, drawing standards and design intent.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small product team needs a configurable enclosure model that can be reviewed, dimensioned and exported for prototyping.
 
@@ -20411,7 +21195,7 @@ Reference resources: https://www.freecad.org/documentation.php; https://www.onsh
 #### Task 2: Build a parametric enclosure
 
 - Short description: Create a constrained model with named parameters and at least two valid size configurations. This task develops parametric modelling, drawing standards and design intent.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small product team needs a configurable enclosure model that can be reviewed, dimensioned and exported for prototyping.
 
@@ -20436,7 +21220,7 @@ Reference resources: https://www.freecad.org/documentation.php; https://www.onsh
 #### Task 3: Prepare prototype documentation
 
 - Short description: Produce a dimensioned drawing, neutral export and design review note covering tolerance and print assumptions. This task develops parametric modelling, drawing standards and design intent.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small product team needs a configurable enclosure model that can be reviewed, dimensioned and exported for prototyping.
 
@@ -20469,9 +21253,13 @@ Objectives: parametric modelling, drawing standards and design intent; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Configurable Electronics Enclosure.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -20488,7 +21276,7 @@ Objectives: parametric modelling, drawing standards and design intent; make deci
 #### Task 1: Capture enclosure requirements
 
 - Short description: Translate component clearances, fasteners, vents and assembly access into measurable CAD requirements. This task develops parametric modelling, drawing standards and design intent.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small product team needs a configurable enclosure model that can be reviewed, dimensioned and exported for prototyping.
 
@@ -20513,7 +21301,7 @@ Reference resources: https://www.freecad.org/documentation.php; https://www.onsh
 #### Task 2: Build a parametric enclosure
 
 - Short description: Create a constrained model with named parameters and at least two valid size configurations. This task develops parametric modelling, drawing standards and design intent.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small product team needs a configurable enclosure model that can be reviewed, dimensioned and exported for prototyping.
 
@@ -20538,7 +21326,7 @@ Reference resources: https://www.freecad.org/documentation.php; https://www.onsh
 #### Task 3: Prepare prototype documentation
 
 - Short description: Produce a dimensioned drawing, neutral export and design review note covering tolerance and print assumptions. This task develops parametric modelling, drawing standards and design intent.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small product team needs a configurable enclosure model that can be reviewed, dimensioned and exported for prototyping.
 
@@ -20571,9 +21359,13 @@ Objectives: parametric modelling, drawing standards and design intent; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Configurable Electronics Enclosure.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -20590,7 +21382,7 @@ Objectives: parametric modelling, drawing standards and design intent; make deci
 #### Task 1: Capture enclosure requirements
 
 - Short description: Translate component clearances, fasteners, vents and assembly access into measurable CAD requirements. This task develops parametric modelling, drawing standards and design intent.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small product team needs a configurable enclosure model that can be reviewed, dimensioned and exported for prototyping.
 
@@ -20615,7 +21407,7 @@ Reference resources: https://www.freecad.org/documentation.php; https://www.onsh
 #### Task 2: Build a parametric enclosure
 
 - Short description: Create a constrained model with named parameters and at least two valid size configurations. This task develops parametric modelling, drawing standards and design intent.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small product team needs a configurable enclosure model that can be reviewed, dimensioned and exported for prototyping.
 
@@ -20640,7 +21432,7 @@ Reference resources: https://www.freecad.org/documentation.php; https://www.onsh
 #### Task 3: Prepare prototype documentation
 
 - Short description: Produce a dimensioned drawing, neutral export and design review note covering tolerance and print assumptions. This task develops parametric modelling, drawing standards and design intent.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small product team needs a configurable enclosure model that can be reviewed, dimensioned and exported for prototyping.
 
@@ -20673,9 +21465,13 @@ Objectives: parametric modelling, drawing standards and design intent; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Configurable Electronics Enclosure.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -20692,7 +21488,7 @@ Objectives: parametric modelling, drawing standards and design intent; make deci
 #### Task 1: Capture enclosure requirements
 
 - Short description: Translate component clearances, fasteners, vents and assembly access into measurable CAD requirements. This task develops parametric modelling, drawing standards and design intent.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small product team needs a configurable enclosure model that can be reviewed, dimensioned and exported for prototyping.
 
@@ -20717,7 +21513,7 @@ Reference resources: https://www.freecad.org/documentation.php; https://www.onsh
 #### Task 2: Build a parametric enclosure
 
 - Short description: Create a constrained model with named parameters and at least two valid size configurations. This task develops parametric modelling, drawing standards and design intent.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small product team needs a configurable enclosure model that can be reviewed, dimensioned and exported for prototyping.
 
@@ -20742,7 +21538,7 @@ Reference resources: https://www.freecad.org/documentation.php; https://www.onsh
 #### Task 3: Prepare prototype documentation
 
 - Short description: Produce a dimensioned drawing, neutral export and design review note covering tolerance and print assumptions. This task develops parametric modelling, drawing standards and design intent.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small product team needs a configurable enclosure model that can be reviewed, dimensioned and exported for prototyping.
 
@@ -20775,9 +21571,13 @@ Objectives: parametric modelling, drawing standards and design intent; make deci
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Configurable Electronics Enclosure.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -20803,7 +21603,7 @@ Objectives: parametric modelling, drawing standards and design intent; make deci
 #### Task 1: Plan the machining setup
 
 - Short description: Choose stock, datum, workholding and operations for a synthetic plate while documenting safety assumptions. This task develops manufacturing setup, toolpath reasoning and verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A prototyping lab wants a safe toolpath for a simple plate with holes and a pocket on a simulated CNC machine.
 
@@ -20828,7 +21628,7 @@ Reference resources: https://camotics.org/; https://wiki.freecad.org/Path_Workbe
 #### Task 2: Generate and simulate toolpaths
 
 - Short description: Create roughing, finishing and drilling paths and verify clearance and order in simulation. This task develops manufacturing setup, toolpath reasoning and verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A prototyping lab wants a safe toolpath for a simple plate with holes and a pocket on a simulated CNC machine.
 
@@ -20853,7 +21653,7 @@ Reference resources: https://camotics.org/; https://wiki.freecad.org/Path_Workbe
 #### Task 3: Review manufacturability
 
 - Short description: Check feeds, tool access, tolerances and setup changes, then provide a safe operator handoff. This task develops manufacturing setup, toolpath reasoning and verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A prototyping lab wants a safe toolpath for a simple plate with holes and a pocket on a simulated CNC machine.
 
@@ -20886,9 +21686,13 @@ Objectives: manufacturing setup, toolpath reasoning and verification; make decis
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Simulated CNC Fixture Plate.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -20905,7 +21709,7 @@ Objectives: manufacturing setup, toolpath reasoning and verification; make decis
 #### Task 1: Plan the machining setup
 
 - Short description: Choose stock, datum, workholding and operations for a synthetic plate while documenting safety assumptions. This task develops manufacturing setup, toolpath reasoning and verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A prototyping lab wants a safe toolpath for a simple plate with holes and a pocket on a simulated CNC machine.
 
@@ -20930,7 +21734,7 @@ Reference resources: https://camotics.org/; https://wiki.freecad.org/Path_Workbe
 #### Task 2: Generate and simulate toolpaths
 
 - Short description: Create roughing, finishing and drilling paths and verify clearance and order in simulation. This task develops manufacturing setup, toolpath reasoning and verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A prototyping lab wants a safe toolpath for a simple plate with holes and a pocket on a simulated CNC machine.
 
@@ -20955,7 +21759,7 @@ Reference resources: https://camotics.org/; https://wiki.freecad.org/Path_Workbe
 #### Task 3: Review manufacturability
 
 - Short description: Check feeds, tool access, tolerances and setup changes, then provide a safe operator handoff. This task develops manufacturing setup, toolpath reasoning and verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A prototyping lab wants a safe toolpath for a simple plate with holes and a pocket on a simulated CNC machine.
 
@@ -20988,9 +21792,13 @@ Objectives: manufacturing setup, toolpath reasoning and verification; make decis
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Simulated CNC Fixture Plate.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -21007,7 +21815,7 @@ Objectives: manufacturing setup, toolpath reasoning and verification; make decis
 #### Task 1: Plan the machining setup
 
 - Short description: Choose stock, datum, workholding and operations for a synthetic plate while documenting safety assumptions. This task develops manufacturing setup, toolpath reasoning and verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A prototyping lab wants a safe toolpath for a simple plate with holes and a pocket on a simulated CNC machine.
 
@@ -21032,7 +21840,7 @@ Reference resources: https://camotics.org/; https://wiki.freecad.org/Path_Workbe
 #### Task 2: Generate and simulate toolpaths
 
 - Short description: Create roughing, finishing and drilling paths and verify clearance and order in simulation. This task develops manufacturing setup, toolpath reasoning and verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A prototyping lab wants a safe toolpath for a simple plate with holes and a pocket on a simulated CNC machine.
 
@@ -21057,7 +21865,7 @@ Reference resources: https://camotics.org/; https://wiki.freecad.org/Path_Workbe
 #### Task 3: Review manufacturability
 
 - Short description: Check feeds, tool access, tolerances and setup changes, then provide a safe operator handoff. This task develops manufacturing setup, toolpath reasoning and verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A prototyping lab wants a safe toolpath for a simple plate with holes and a pocket on a simulated CNC machine.
 
@@ -21090,9 +21898,13 @@ Objectives: manufacturing setup, toolpath reasoning and verification; make decis
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Simulated CNC Fixture Plate.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -21109,7 +21921,7 @@ Objectives: manufacturing setup, toolpath reasoning and verification; make decis
 #### Task 1: Plan the machining setup
 
 - Short description: Choose stock, datum, workholding and operations for a synthetic plate while documenting safety assumptions. This task develops manufacturing setup, toolpath reasoning and verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A prototyping lab wants a safe toolpath for a simple plate with holes and a pocket on a simulated CNC machine.
 
@@ -21134,7 +21946,7 @@ Reference resources: https://camotics.org/; https://wiki.freecad.org/Path_Workbe
 #### Task 2: Generate and simulate toolpaths
 
 - Short description: Create roughing, finishing and drilling paths and verify clearance and order in simulation. This task develops manufacturing setup, toolpath reasoning and verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A prototyping lab wants a safe toolpath for a simple plate with holes and a pocket on a simulated CNC machine.
 
@@ -21159,7 +21971,7 @@ Reference resources: https://camotics.org/; https://wiki.freecad.org/Path_Workbe
 #### Task 3: Review manufacturability
 
 - Short description: Check feeds, tool access, tolerances and setup changes, then provide a safe operator handoff. This task develops manufacturing setup, toolpath reasoning and verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A prototyping lab wants a safe toolpath for a simple plate with holes and a pocket on a simulated CNC machine.
 
@@ -21192,9 +22004,13 @@ Objectives: manufacturing setup, toolpath reasoning and verification; make decis
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Simulated CNC Fixture Plate.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -21211,7 +22027,7 @@ Objectives: manufacturing setup, toolpath reasoning and verification; make decis
 #### Task 1: Plan the machining setup
 
 - Short description: Choose stock, datum, workholding and operations for a synthetic plate while documenting safety assumptions. This task develops manufacturing setup, toolpath reasoning and verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A prototyping lab wants a safe toolpath for a simple plate with holes and a pocket on a simulated CNC machine.
 
@@ -21236,7 +22052,7 @@ Reference resources: https://camotics.org/; https://wiki.freecad.org/Path_Workbe
 #### Task 2: Generate and simulate toolpaths
 
 - Short description: Create roughing, finishing and drilling paths and verify clearance and order in simulation. This task develops manufacturing setup, toolpath reasoning and verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A prototyping lab wants a safe toolpath for a simple plate with holes and a pocket on a simulated CNC machine.
 
@@ -21261,7 +22077,7 @@ Reference resources: https://camotics.org/; https://wiki.freecad.org/Path_Workbe
 #### Task 3: Review manufacturability
 
 - Short description: Check feeds, tool access, tolerances and setup changes, then provide a safe operator handoff. This task develops manufacturing setup, toolpath reasoning and verification.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A prototyping lab wants a safe toolpath for a simple plate with holes and a pocket on a simulated CNC machine.
 
@@ -21294,9 +22110,13 @@ Objectives: manufacturing setup, toolpath reasoning and verification; make decis
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Simulated CNC Fixture Plate.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -21322,7 +22142,7 @@ Objectives: manufacturing setup, toolpath reasoning and verification; make decis
 #### Task 1: Map the defect process
 
 - Short description: Turn synthetic production and rework records into a process map and prioritised defect hypotheses. This task develops process capability, root-cause analysis and controlled improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small factory is losing time to repeat defects on one assembly station and needs a data-backed improvement trial.
 
@@ -21347,7 +22167,7 @@ Reference resources: https://asq.org/quality-resources/pareto; https://www.nist.
 #### Task 2: Analyse process variation
 
 - Short description: Use Pareto and simple control charts to distinguish common from special-cause patterns. This task develops process capability, root-cause analysis and controlled improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small factory is losing time to repeat defects on one assembly station and needs a data-backed improvement trial.
 
@@ -21372,7 +22192,7 @@ Reference resources: https://asq.org/quality-resources/pareto; https://www.nist.
 #### Task 3: Design an improvement trial
 
 - Short description: Propose a controlled change, define measures and explain how the team would decide whether to standardise it. This task develops process capability, root-cause analysis and controlled improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small factory is losing time to repeat defects on one assembly station and needs a data-backed improvement trial.
 
@@ -21405,9 +22225,13 @@ Objectives: process capability, root-cause analysis and controlled improvement; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Assembly Defect Reduction Trial.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -21424,7 +22248,7 @@ Objectives: process capability, root-cause analysis and controlled improvement; 
 #### Task 1: Map the defect process
 
 - Short description: Turn synthetic production and rework records into a process map and prioritised defect hypotheses. This task develops process capability, root-cause analysis and controlled improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small factory is losing time to repeat defects on one assembly station and needs a data-backed improvement trial.
 
@@ -21449,7 +22273,7 @@ Reference resources: https://asq.org/quality-resources/pareto; https://www.nist.
 #### Task 2: Analyse process variation
 
 - Short description: Use Pareto and simple control charts to distinguish common from special-cause patterns. This task develops process capability, root-cause analysis and controlled improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small factory is losing time to repeat defects on one assembly station and needs a data-backed improvement trial.
 
@@ -21474,7 +22298,7 @@ Reference resources: https://asq.org/quality-resources/pareto; https://www.nist.
 #### Task 3: Design an improvement trial
 
 - Short description: Propose a controlled change, define measures and explain how the team would decide whether to standardise it. This task develops process capability, root-cause analysis and controlled improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small factory is losing time to repeat defects on one assembly station and needs a data-backed improvement trial.
 
@@ -21507,9 +22331,13 @@ Objectives: process capability, root-cause analysis and controlled improvement; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Assembly Defect Reduction Trial.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -21526,7 +22354,7 @@ Objectives: process capability, root-cause analysis and controlled improvement; 
 #### Task 1: Map the defect process
 
 - Short description: Turn synthetic production and rework records into a process map and prioritised defect hypotheses. This task develops process capability, root-cause analysis and controlled improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small factory is losing time to repeat defects on one assembly station and needs a data-backed improvement trial.
 
@@ -21551,7 +22379,7 @@ Reference resources: https://asq.org/quality-resources/pareto; https://www.nist.
 #### Task 2: Analyse process variation
 
 - Short description: Use Pareto and simple control charts to distinguish common from special-cause patterns. This task develops process capability, root-cause analysis and controlled improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small factory is losing time to repeat defects on one assembly station and needs a data-backed improvement trial.
 
@@ -21576,7 +22404,7 @@ Reference resources: https://asq.org/quality-resources/pareto; https://www.nist.
 #### Task 3: Design an improvement trial
 
 - Short description: Propose a controlled change, define measures and explain how the team would decide whether to standardise it. This task develops process capability, root-cause analysis and controlled improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small factory is losing time to repeat defects on one assembly station and needs a data-backed improvement trial.
 
@@ -21609,9 +22437,13 @@ Objectives: process capability, root-cause analysis and controlled improvement; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Assembly Defect Reduction Trial.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -21628,7 +22460,7 @@ Objectives: process capability, root-cause analysis and controlled improvement; 
 #### Task 1: Map the defect process
 
 - Short description: Turn synthetic production and rework records into a process map and prioritised defect hypotheses. This task develops process capability, root-cause analysis and controlled improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small factory is losing time to repeat defects on one assembly station and needs a data-backed improvement trial.
 
@@ -21653,7 +22485,7 @@ Reference resources: https://asq.org/quality-resources/pareto; https://www.nist.
 #### Task 2: Analyse process variation
 
 - Short description: Use Pareto and simple control charts to distinguish common from special-cause patterns. This task develops process capability, root-cause analysis and controlled improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small factory is losing time to repeat defects on one assembly station and needs a data-backed improvement trial.
 
@@ -21678,7 +22510,7 @@ Reference resources: https://asq.org/quality-resources/pareto; https://www.nist.
 #### Task 3: Design an improvement trial
 
 - Short description: Propose a controlled change, define measures and explain how the team would decide whether to standardise it. This task develops process capability, root-cause analysis and controlled improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small factory is losing time to repeat defects on one assembly station and needs a data-backed improvement trial.
 
@@ -21711,9 +22543,13 @@ Objectives: process capability, root-cause analysis and controlled improvement; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Assembly Defect Reduction Trial.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -21730,7 +22566,7 @@ Objectives: process capability, root-cause analysis and controlled improvement; 
 #### Task 1: Map the defect process
 
 - Short description: Turn synthetic production and rework records into a process map and prioritised defect hypotheses. This task develops process capability, root-cause analysis and controlled improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small factory is losing time to repeat defects on one assembly station and needs a data-backed improvement trial.
 
@@ -21755,7 +22591,7 @@ Reference resources: https://asq.org/quality-resources/pareto; https://www.nist.
 #### Task 2: Analyse process variation
 
 - Short description: Use Pareto and simple control charts to distinguish common from special-cause patterns. This task develops process capability, root-cause analysis and controlled improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small factory is losing time to repeat defects on one assembly station and needs a data-backed improvement trial.
 
@@ -21780,7 +22616,7 @@ Reference resources: https://asq.org/quality-resources/pareto; https://www.nist.
 #### Task 3: Design an improvement trial
 
 - Short description: Propose a controlled change, define measures and explain how the team would decide whether to standardise it. This task develops process capability, root-cause analysis and controlled improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A small factory is losing time to repeat defects on one assembly station and needs a data-backed improvement trial.
 
@@ -21813,9 +22649,13 @@ Objectives: process capability, root-cause analysis and controlled improvement; 
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Assembly Defect Reduction Trial.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -21841,7 +22681,7 @@ Objectives: process capability, root-cause analysis and controlled improvement; 
 #### Task 1: Measure the fulfilment flow
 
 - Short description: Calculate cycle time, waiting time, throughput and bottlenecks from synthetic event records. This task develops process analysis, capacity and evidence-based operations improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fulfilment cell misses dispatch targets because work arrives unevenly and staff move between stations inefficiently.
 
@@ -21866,7 +22706,7 @@ Reference resources: https://simpy.readthedocs.io/; https://www.lean.org/explore
 #### Task 2: Model a staffing option
 
 - Short description: Compare two scheduling or layout options with transparent assumptions and a simple simulation or calculation. This task develops process analysis, capacity and evidence-based operations improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fulfilment cell misses dispatch targets because work arrives unevenly and staff move between stations inefficiently.
 
@@ -21891,7 +22731,7 @@ Reference resources: https://simpy.readthedocs.io/; https://www.lean.org/explore
 #### Task 3: Present the improvement case
 
 - Short description: Recommend one change, define risks and propose a pilot with measurable success criteria. This task develops process analysis, capacity and evidence-based operations improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fulfilment cell misses dispatch targets because work arrives unevenly and staff move between stations inefficiently.
 
@@ -21924,9 +22764,13 @@ Objectives: process analysis, capacity and evidence-based operations improvement
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Fulfilment Cell Flow Improvement.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -21943,7 +22787,7 @@ Objectives: process analysis, capacity and evidence-based operations improvement
 #### Task 1: Measure the fulfilment flow
 
 - Short description: Calculate cycle time, waiting time, throughput and bottlenecks from synthetic event records. This task develops process analysis, capacity and evidence-based operations improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fulfilment cell misses dispatch targets because work arrives unevenly and staff move between stations inefficiently.
 
@@ -21968,7 +22812,7 @@ Reference resources: https://simpy.readthedocs.io/; https://www.lean.org/explore
 #### Task 2: Model a staffing option
 
 - Short description: Compare two scheduling or layout options with transparent assumptions and a simple simulation or calculation. This task develops process analysis, capacity and evidence-based operations improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fulfilment cell misses dispatch targets because work arrives unevenly and staff move between stations inefficiently.
 
@@ -21993,7 +22837,7 @@ Reference resources: https://simpy.readthedocs.io/; https://www.lean.org/explore
 #### Task 3: Present the improvement case
 
 - Short description: Recommend one change, define risks and propose a pilot with measurable success criteria. This task develops process analysis, capacity and evidence-based operations improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fulfilment cell misses dispatch targets because work arrives unevenly and staff move between stations inefficiently.
 
@@ -22026,9 +22870,13 @@ Objectives: process analysis, capacity and evidence-based operations improvement
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Fulfilment Cell Flow Improvement.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -22045,7 +22893,7 @@ Objectives: process analysis, capacity and evidence-based operations improvement
 #### Task 1: Measure the fulfilment flow
 
 - Short description: Calculate cycle time, waiting time, throughput and bottlenecks from synthetic event records. This task develops process analysis, capacity and evidence-based operations improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fulfilment cell misses dispatch targets because work arrives unevenly and staff move between stations inefficiently.
 
@@ -22070,7 +22918,7 @@ Reference resources: https://simpy.readthedocs.io/; https://www.lean.org/explore
 #### Task 2: Model a staffing option
 
 - Short description: Compare two scheduling or layout options with transparent assumptions and a simple simulation or calculation. This task develops process analysis, capacity and evidence-based operations improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fulfilment cell misses dispatch targets because work arrives unevenly and staff move between stations inefficiently.
 
@@ -22095,7 +22943,7 @@ Reference resources: https://simpy.readthedocs.io/; https://www.lean.org/explore
 #### Task 3: Present the improvement case
 
 - Short description: Recommend one change, define risks and propose a pilot with measurable success criteria. This task develops process analysis, capacity and evidence-based operations improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fulfilment cell misses dispatch targets because work arrives unevenly and staff move between stations inefficiently.
 
@@ -22128,9 +22976,13 @@ Objectives: process analysis, capacity and evidence-based operations improvement
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Fulfilment Cell Flow Improvement.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -22147,7 +22999,7 @@ Objectives: process analysis, capacity and evidence-based operations improvement
 #### Task 1: Measure the fulfilment flow
 
 - Short description: Calculate cycle time, waiting time, throughput and bottlenecks from synthetic event records. This task develops process analysis, capacity and evidence-based operations improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fulfilment cell misses dispatch targets because work arrives unevenly and staff move between stations inefficiently.
 
@@ -22172,7 +23024,7 @@ Reference resources: https://simpy.readthedocs.io/; https://www.lean.org/explore
 #### Task 2: Model a staffing option
 
 - Short description: Compare two scheduling or layout options with transparent assumptions and a simple simulation or calculation. This task develops process analysis, capacity and evidence-based operations improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fulfilment cell misses dispatch targets because work arrives unevenly and staff move between stations inefficiently.
 
@@ -22197,7 +23049,7 @@ Reference resources: https://simpy.readthedocs.io/; https://www.lean.org/explore
 #### Task 3: Present the improvement case
 
 - Short description: Recommend one change, define risks and propose a pilot with measurable success criteria. This task develops process analysis, capacity and evidence-based operations improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fulfilment cell misses dispatch targets because work arrives unevenly and staff move between stations inefficiently.
 
@@ -22230,9 +23082,13 @@ Objectives: process analysis, capacity and evidence-based operations improvement
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Fulfilment Cell Flow Improvement.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -22249,7 +23105,7 @@ Objectives: process analysis, capacity and evidence-based operations improvement
 #### Task 1: Measure the fulfilment flow
 
 - Short description: Calculate cycle time, waiting time, throughput and bottlenecks from synthetic event records. This task develops process analysis, capacity and evidence-based operations improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fulfilment cell misses dispatch targets because work arrives unevenly and staff move between stations inefficiently.
 
@@ -22274,7 +23130,7 @@ Reference resources: https://simpy.readthedocs.io/; https://www.lean.org/explore
 #### Task 2: Model a staffing option
 
 - Short description: Compare two scheduling or layout options with transparent assumptions and a simple simulation or calculation. This task develops process analysis, capacity and evidence-based operations improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fulfilment cell misses dispatch targets because work arrives unevenly and staff move between stations inefficiently.
 
@@ -22299,7 +23155,7 @@ Reference resources: https://simpy.readthedocs.io/; https://www.lean.org/explore
 #### Task 3: Present the improvement case
 
 - Short description: Recommend one change, define risks and propose a pilot with measurable success criteria. This task develops process analysis, capacity and evidence-based operations improvement.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A fulfilment cell misses dispatch targets because work arrives unevenly and staff move between stations inefficiently.
 
@@ -22332,9 +23188,13 @@ Objectives: process analysis, capacity and evidence-based operations improvement
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Fulfilment Cell Flow Improvement.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -22360,7 +23220,7 @@ Objectives: process analysis, capacity and evidence-based operations improvement
 #### Task 1: Read the site constraints
 
 - Short description: Use a supplied or public site plan to identify levels, access, drainage and environmental constraints. This task develops civil site planning, quantities, drainage reasoning and assumptions.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A municipal team is screening a small pedestrian path alignment and needs a clear quantity and drainage concept before detailed design.
 
@@ -22385,7 +23245,7 @@ Reference resources: https://qgis.org/en/docs/; https://www.usgs.gov/programs/na
 #### Task 2: Prepare a preliminary take-off
 
 - Short description: Calculate transparent quantities for the path section and identify assumptions that require survey confirmation. This task develops civil site planning, quantities, drainage reasoning and assumptions.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A municipal team is screening a small pedestrian path alignment and needs a clear quantity and drainage concept before detailed design.
 
@@ -22410,7 +23270,7 @@ Reference resources: https://qgis.org/en/docs/; https://www.usgs.gov/programs/na
 #### Task 3: Draft a drainage concept
 
 - Short description: Propose surface flow and collection points, explain slope logic and flag safety and approval dependencies. This task develops civil site planning, quantities, drainage reasoning and assumptions.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A municipal team is screening a small pedestrian path alignment and needs a clear quantity and drainage concept before detailed design.
 
@@ -22443,9 +23303,13 @@ Objectives: civil site planning, quantities, drainage reasoning and assumptions;
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Accessible Pedestrian Path Screening Pack.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -22462,7 +23326,7 @@ Objectives: civil site planning, quantities, drainage reasoning and assumptions;
 #### Task 1: Read the site constraints
 
 - Short description: Use a supplied or public site plan to identify levels, access, drainage and environmental constraints. This task develops civil site planning, quantities, drainage reasoning and assumptions.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A municipal team is screening a small pedestrian path alignment and needs a clear quantity and drainage concept before detailed design.
 
@@ -22487,7 +23351,7 @@ Reference resources: https://qgis.org/en/docs/; https://www.usgs.gov/programs/na
 #### Task 2: Prepare a preliminary take-off
 
 - Short description: Calculate transparent quantities for the path section and identify assumptions that require survey confirmation. This task develops civil site planning, quantities, drainage reasoning and assumptions.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A municipal team is screening a small pedestrian path alignment and needs a clear quantity and drainage concept before detailed design.
 
@@ -22512,7 +23376,7 @@ Reference resources: https://qgis.org/en/docs/; https://www.usgs.gov/programs/na
 #### Task 3: Draft a drainage concept
 
 - Short description: Propose surface flow and collection points, explain slope logic and flag safety and approval dependencies. This task develops civil site planning, quantities, drainage reasoning and assumptions.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A municipal team is screening a small pedestrian path alignment and needs a clear quantity and drainage concept before detailed design.
 
@@ -22545,9 +23409,13 @@ Objectives: civil site planning, quantities, drainage reasoning and assumptions;
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Accessible Pedestrian Path Screening Pack.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -22564,7 +23432,7 @@ Objectives: civil site planning, quantities, drainage reasoning and assumptions;
 #### Task 1: Read the site constraints
 
 - Short description: Use a supplied or public site plan to identify levels, access, drainage and environmental constraints. This task develops civil site planning, quantities, drainage reasoning and assumptions.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A municipal team is screening a small pedestrian path alignment and needs a clear quantity and drainage concept before detailed design.
 
@@ -22589,7 +23457,7 @@ Reference resources: https://qgis.org/en/docs/; https://www.usgs.gov/programs/na
 #### Task 2: Prepare a preliminary take-off
 
 - Short description: Calculate transparent quantities for the path section and identify assumptions that require survey confirmation. This task develops civil site planning, quantities, drainage reasoning and assumptions.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A municipal team is screening a small pedestrian path alignment and needs a clear quantity and drainage concept before detailed design.
 
@@ -22614,7 +23482,7 @@ Reference resources: https://qgis.org/en/docs/; https://www.usgs.gov/programs/na
 #### Task 3: Draft a drainage concept
 
 - Short description: Propose surface flow and collection points, explain slope logic and flag safety and approval dependencies. This task develops civil site planning, quantities, drainage reasoning and assumptions.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A municipal team is screening a small pedestrian path alignment and needs a clear quantity and drainage concept before detailed design.
 
@@ -22647,9 +23515,13 @@ Objectives: civil site planning, quantities, drainage reasoning and assumptions;
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Accessible Pedestrian Path Screening Pack.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -22666,7 +23538,7 @@ Objectives: civil site planning, quantities, drainage reasoning and assumptions;
 #### Task 1: Read the site constraints
 
 - Short description: Use a supplied or public site plan to identify levels, access, drainage and environmental constraints. This task develops civil site planning, quantities, drainage reasoning and assumptions.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A municipal team is screening a small pedestrian path alignment and needs a clear quantity and drainage concept before detailed design.
 
@@ -22691,7 +23563,7 @@ Reference resources: https://qgis.org/en/docs/; https://www.usgs.gov/programs/na
 #### Task 2: Prepare a preliminary take-off
 
 - Short description: Calculate transparent quantities for the path section and identify assumptions that require survey confirmation. This task develops civil site planning, quantities, drainage reasoning and assumptions.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A municipal team is screening a small pedestrian path alignment and needs a clear quantity and drainage concept before detailed design.
 
@@ -22716,7 +23588,7 @@ Reference resources: https://qgis.org/en/docs/; https://www.usgs.gov/programs/na
 #### Task 3: Draft a drainage concept
 
 - Short description: Propose surface flow and collection points, explain slope logic and flag safety and approval dependencies. This task develops civil site planning, quantities, drainage reasoning and assumptions.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A municipal team is screening a small pedestrian path alignment and needs a clear quantity and drainage concept before detailed design.
 
@@ -22749,9 +23621,13 @@ Objectives: civil site planning, quantities, drainage reasoning and assumptions;
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Accessible Pedestrian Path Screening Pack.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -22768,7 +23644,7 @@ Objectives: civil site planning, quantities, drainage reasoning and assumptions;
 #### Task 1: Read the site constraints
 
 - Short description: Use a supplied or public site plan to identify levels, access, drainage and environmental constraints. This task develops civil site planning, quantities, drainage reasoning and assumptions.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A municipal team is screening a small pedestrian path alignment and needs a clear quantity and drainage concept before detailed design.
 
@@ -22793,7 +23669,7 @@ Reference resources: https://qgis.org/en/docs/; https://www.usgs.gov/programs/na
 #### Task 2: Prepare a preliminary take-off
 
 - Short description: Calculate transparent quantities for the path section and identify assumptions that require survey confirmation. This task develops civil site planning, quantities, drainage reasoning and assumptions.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A municipal team is screening a small pedestrian path alignment and needs a clear quantity and drainage concept before detailed design.
 
@@ -22818,7 +23694,7 @@ Reference resources: https://qgis.org/en/docs/; https://www.usgs.gov/programs/na
 #### Task 3: Draft a drainage concept
 
 - Short description: Propose surface flow and collection points, explain slope logic and flag safety and approval dependencies. This task develops civil site planning, quantities, drainage reasoning and assumptions.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A municipal team is screening a small pedestrian path alignment and needs a clear quantity and drainage concept before detailed design.
 
@@ -22851,9 +23727,13 @@ Objectives: civil site planning, quantities, drainage reasoning and assumptions;
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Accessible Pedestrian Path Screening Pack.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -22879,7 +23759,7 @@ Objectives: civil site planning, quantities, drainage reasoning and assumptions;
 #### Task 1: Define the frame assumptions
 
 - Short description: State geometry, supports, loads, material properties and combinations for a clearly educational frame model. This task develops structural idealisation, load paths and transparent calculations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A design office is checking a simple educational steel frame under stated gravity loads before a qualified engineer reviews it.
 
@@ -22904,7 +23784,7 @@ Reference resources: https://www.engineeringtoolbox.com/; https://opensees.berke
 #### Task 2: Run member checks
 
 - Short description: Calculate reactions and selected member demand/capacity checks using a reproducible method. This task develops structural idealisation, load paths and transparent calculations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A design office is checking a simple educational steel frame under stated gravity loads before a qualified engineer reviews it.
 
@@ -22929,7 +23809,7 @@ Reference resources: https://www.engineeringtoolbox.com/; https://opensees.berke
 #### Task 3: Prepare a qualified-review package
 
 - Short description: Explain sensitivity, limitations, safety factors and the exact checks a professional must complete before use. This task develops structural idealisation, load paths and transparent calculations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A design office is checking a simple educational steel frame under stated gravity loads before a qualified engineer reviews it.
 
@@ -22962,9 +23842,13 @@ Objectives: structural idealisation, load paths and transparent calculations; ma
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Educational Steel Frame Check.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -22981,7 +23865,7 @@ Objectives: structural idealisation, load paths and transparent calculations; ma
 #### Task 1: Define the frame assumptions
 
 - Short description: State geometry, supports, loads, material properties and combinations for a clearly educational frame model. This task develops structural idealisation, load paths and transparent calculations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A design office is checking a simple educational steel frame under stated gravity loads before a qualified engineer reviews it.
 
@@ -23006,7 +23890,7 @@ Reference resources: https://www.engineeringtoolbox.com/; https://opensees.berke
 #### Task 2: Run member checks
 
 - Short description: Calculate reactions and selected member demand/capacity checks using a reproducible method. This task develops structural idealisation, load paths and transparent calculations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A design office is checking a simple educational steel frame under stated gravity loads before a qualified engineer reviews it.
 
@@ -23031,7 +23915,7 @@ Reference resources: https://www.engineeringtoolbox.com/; https://opensees.berke
 #### Task 3: Prepare a qualified-review package
 
 - Short description: Explain sensitivity, limitations, safety factors and the exact checks a professional must complete before use. This task develops structural idealisation, load paths and transparent calculations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A design office is checking a simple educational steel frame under stated gravity loads before a qualified engineer reviews it.
 
@@ -23064,9 +23948,13 @@ Objectives: structural idealisation, load paths and transparent calculations; ma
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Educational Steel Frame Check.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -23083,7 +23971,7 @@ Objectives: structural idealisation, load paths and transparent calculations; ma
 #### Task 1: Define the frame assumptions
 
 - Short description: State geometry, supports, loads, material properties and combinations for a clearly educational frame model. This task develops structural idealisation, load paths and transparent calculations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A design office is checking a simple educational steel frame under stated gravity loads before a qualified engineer reviews it.
 
@@ -23108,7 +23996,7 @@ Reference resources: https://www.engineeringtoolbox.com/; https://opensees.berke
 #### Task 2: Run member checks
 
 - Short description: Calculate reactions and selected member demand/capacity checks using a reproducible method. This task develops structural idealisation, load paths and transparent calculations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A design office is checking a simple educational steel frame under stated gravity loads before a qualified engineer reviews it.
 
@@ -23133,7 +24021,7 @@ Reference resources: https://www.engineeringtoolbox.com/; https://opensees.berke
 #### Task 3: Prepare a qualified-review package
 
 - Short description: Explain sensitivity, limitations, safety factors and the exact checks a professional must complete before use. This task develops structural idealisation, load paths and transparent calculations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A design office is checking a simple educational steel frame under stated gravity loads before a qualified engineer reviews it.
 
@@ -23166,9 +24054,13 @@ Objectives: structural idealisation, load paths and transparent calculations; ma
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Educational Steel Frame Check.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -23185,7 +24077,7 @@ Objectives: structural idealisation, load paths and transparent calculations; ma
 #### Task 1: Define the frame assumptions
 
 - Short description: State geometry, supports, loads, material properties and combinations for a clearly educational frame model. This task develops structural idealisation, load paths and transparent calculations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A design office is checking a simple educational steel frame under stated gravity loads before a qualified engineer reviews it.
 
@@ -23210,7 +24102,7 @@ Reference resources: https://www.engineeringtoolbox.com/; https://opensees.berke
 #### Task 2: Run member checks
 
 - Short description: Calculate reactions and selected member demand/capacity checks using a reproducible method. This task develops structural idealisation, load paths and transparent calculations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A design office is checking a simple educational steel frame under stated gravity loads before a qualified engineer reviews it.
 
@@ -23235,7 +24127,7 @@ Reference resources: https://www.engineeringtoolbox.com/; https://opensees.berke
 #### Task 3: Prepare a qualified-review package
 
 - Short description: Explain sensitivity, limitations, safety factors and the exact checks a professional must complete before use. This task develops structural idealisation, load paths and transparent calculations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A design office is checking a simple educational steel frame under stated gravity loads before a qualified engineer reviews it.
 
@@ -23268,9 +24160,13 @@ Objectives: structural idealisation, load paths and transparent calculations; ma
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Educational Steel Frame Check.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -23287,7 +24183,7 @@ Objectives: structural idealisation, load paths and transparent calculations; ma
 #### Task 1: Define the frame assumptions
 
 - Short description: State geometry, supports, loads, material properties and combinations for a clearly educational frame model. This task develops structural idealisation, load paths and transparent calculations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A design office is checking a simple educational steel frame under stated gravity loads before a qualified engineer reviews it.
 
@@ -23312,7 +24208,7 @@ Reference resources: https://www.engineeringtoolbox.com/; https://opensees.berke
 #### Task 2: Run member checks
 
 - Short description: Calculate reactions and selected member demand/capacity checks using a reproducible method. This task develops structural idealisation, load paths and transparent calculations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A design office is checking a simple educational steel frame under stated gravity loads before a qualified engineer reviews it.
 
@@ -23337,7 +24233,7 @@ Reference resources: https://www.engineeringtoolbox.com/; https://opensees.berke
 #### Task 3: Prepare a qualified-review package
 
 - Short description: Explain sensitivity, limitations, safety factors and the exact checks a professional must complete before use. This task develops structural idealisation, load paths and transparent calculations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A design office is checking a simple educational steel frame under stated gravity loads before a qualified engineer reviews it.
 
@@ -23370,9 +24266,13 @@ Objectives: structural idealisation, load paths and transparent calculations; ma
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Educational Steel Frame Check.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -23398,7 +24298,7 @@ Objectives: structural idealisation, load paths and transparent calculations; ma
 #### Task 1: Map the daily site record
 
 - Short description: Define the minimum information needed to connect planned activities, labour, deliveries, constraints and observations. This task develops construction workflow digitisation, coordination and traceability.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A contractor wants a digital daily-log workflow that connects planned work, material deliveries and safety observations.
 
@@ -23423,7 +24323,7 @@ Reference resources: https://www.buildingsmart.org/standards/bsi-standards/indus
 #### Task 2: Build a coordination prototype
 
 - Short description: Create a working template or small app that links daily records to activities and highlights missing information. This task develops construction workflow digitisation, coordination and traceability.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A contractor wants a digital daily-log workflow that connects planned work, material deliveries and safety observations.
 
@@ -23448,7 +24348,7 @@ Reference resources: https://www.buildingsmart.org/standards/bsi-standards/indus
 #### Task 3: Test handover traceability
 
 - Short description: Demonstrate how a supervisor finds a delay cause and produces an auditable handover record. This task develops construction workflow digitisation, coordination and traceability.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A contractor wants a digital daily-log workflow that connects planned work, material deliveries and safety observations.
 
@@ -23481,9 +24381,13 @@ Objectives: construction workflow digitisation, coordination and traceability; m
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Construction Daily Coordination Workflow.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -23500,7 +24404,7 @@ Objectives: construction workflow digitisation, coordination and traceability; m
 #### Task 1: Map the daily site record
 
 - Short description: Define the minimum information needed to connect planned activities, labour, deliveries, constraints and observations. This task develops construction workflow digitisation, coordination and traceability.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A contractor wants a digital daily-log workflow that connects planned work, material deliveries and safety observations.
 
@@ -23525,7 +24429,7 @@ Reference resources: https://www.buildingsmart.org/standards/bsi-standards/indus
 #### Task 2: Build a coordination prototype
 
 - Short description: Create a working template or small app that links daily records to activities and highlights missing information. This task develops construction workflow digitisation, coordination and traceability.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A contractor wants a digital daily-log workflow that connects planned work, material deliveries and safety observations.
 
@@ -23550,7 +24454,7 @@ Reference resources: https://www.buildingsmart.org/standards/bsi-standards/indus
 #### Task 3: Test handover traceability
 
 - Short description: Demonstrate how a supervisor finds a delay cause and produces an auditable handover record. This task develops construction workflow digitisation, coordination and traceability.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A contractor wants a digital daily-log workflow that connects planned work, material deliveries and safety observations.
 
@@ -23583,9 +24487,13 @@ Objectives: construction workflow digitisation, coordination and traceability; m
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Construction Daily Coordination Workflow.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -23602,7 +24510,7 @@ Objectives: construction workflow digitisation, coordination and traceability; m
 #### Task 1: Map the daily site record
 
 - Short description: Define the minimum information needed to connect planned activities, labour, deliveries, constraints and observations. This task develops construction workflow digitisation, coordination and traceability.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A contractor wants a digital daily-log workflow that connects planned work, material deliveries and safety observations.
 
@@ -23627,7 +24535,7 @@ Reference resources: https://www.buildingsmart.org/standards/bsi-standards/indus
 #### Task 2: Build a coordination prototype
 
 - Short description: Create a working template or small app that links daily records to activities and highlights missing information. This task develops construction workflow digitisation, coordination and traceability.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A contractor wants a digital daily-log workflow that connects planned work, material deliveries and safety observations.
 
@@ -23652,7 +24560,7 @@ Reference resources: https://www.buildingsmart.org/standards/bsi-standards/indus
 #### Task 3: Test handover traceability
 
 - Short description: Demonstrate how a supervisor finds a delay cause and produces an auditable handover record. This task develops construction workflow digitisation, coordination and traceability.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A contractor wants a digital daily-log workflow that connects planned work, material deliveries and safety observations.
 
@@ -23685,9 +24593,13 @@ Objectives: construction workflow digitisation, coordination and traceability; m
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Construction Daily Coordination Workflow.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -23704,7 +24616,7 @@ Objectives: construction workflow digitisation, coordination and traceability; m
 #### Task 1: Map the daily site record
 
 - Short description: Define the minimum information needed to connect planned activities, labour, deliveries, constraints and observations. This task develops construction workflow digitisation, coordination and traceability.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A contractor wants a digital daily-log workflow that connects planned work, material deliveries and safety observations.
 
@@ -23729,7 +24641,7 @@ Reference resources: https://www.buildingsmart.org/standards/bsi-standards/indus
 #### Task 2: Build a coordination prototype
 
 - Short description: Create a working template or small app that links daily records to activities and highlights missing information. This task develops construction workflow digitisation, coordination and traceability.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A contractor wants a digital daily-log workflow that connects planned work, material deliveries and safety observations.
 
@@ -23754,7 +24666,7 @@ Reference resources: https://www.buildingsmart.org/standards/bsi-standards/indus
 #### Task 3: Test handover traceability
 
 - Short description: Demonstrate how a supervisor finds a delay cause and produces an auditable handover record. This task develops construction workflow digitisation, coordination and traceability.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A contractor wants a digital daily-log workflow that connects planned work, material deliveries and safety observations.
 
@@ -23787,9 +24699,13 @@ Objectives: construction workflow digitisation, coordination and traceability; m
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Construction Daily Coordination Workflow.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -23806,7 +24722,7 @@ Objectives: construction workflow digitisation, coordination and traceability; m
 #### Task 1: Map the daily site record
 
 - Short description: Define the minimum information needed to connect planned activities, labour, deliveries, constraints and observations. This task develops construction workflow digitisation, coordination and traceability.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A contractor wants a digital daily-log workflow that connects planned work, material deliveries and safety observations.
 
@@ -23831,7 +24747,7 @@ Reference resources: https://www.buildingsmart.org/standards/bsi-standards/indus
 #### Task 2: Build a coordination prototype
 
 - Short description: Create a working template or small app that links daily records to activities and highlights missing information. This task develops construction workflow digitisation, coordination and traceability.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A contractor wants a digital daily-log workflow that connects planned work, material deliveries and safety observations.
 
@@ -23856,7 +24772,7 @@ Reference resources: https://www.buildingsmart.org/standards/bsi-standards/indus
 #### Task 3: Test handover traceability
 
 - Short description: Demonstrate how a supervisor finds a delay cause and produces an auditable handover record. This task develops construction workflow digitisation, coordination and traceability.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A contractor wants a digital daily-log workflow that connects planned work, material deliveries and safety observations.
 
@@ -23889,9 +24805,13 @@ Objectives: construction workflow digitisation, coordination and traceability; m
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Construction Daily Coordination Workflow.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -23917,7 +24837,7 @@ Objectives: construction workflow digitisation, coordination and traceability; m
 #### Task 1: Audit the sampling record
 
 - Short description: Check units, locations, timestamps and missingness before comparing synthetic water-quality measurements. This task develops environmental data quality, indicators and responsible recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A town is reviewing synthetic stream measurements after a small industrial discharge and needs a cautious screening analysis.
 
@@ -23942,7 +24862,7 @@ Reference resources: https://www.epa.gov/waterdata; https://www.usgs.gov/mission
 #### Task 2: Screen the discharge signal
 
 - Short description: Compare indicators against stated educational thresholds and distinguish observation from regulatory conclusion. This task develops environmental data quality, indicators and responsible recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A town is reviewing synthetic stream measurements after a small industrial discharge and needs a cautious screening analysis.
 
@@ -23967,7 +24887,7 @@ Reference resources: https://www.epa.gov/waterdata; https://www.usgs.gov/mission
 #### Task 3: Recommend next sampling
 
 - Short description: Design a follow-up plan that reduces uncertainty and includes health, safety and qualified-authority review notes. This task develops environmental data quality, indicators and responsible recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A town is reviewing synthetic stream measurements after a small industrial discharge and needs a cautious screening analysis.
 
@@ -24000,9 +24920,13 @@ Objectives: environmental data quality, indicators and responsible recommendatio
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Stream Quality Screening and Sampling Plan.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -24019,7 +24943,7 @@ Objectives: environmental data quality, indicators and responsible recommendatio
 #### Task 1: Audit the sampling record
 
 - Short description: Check units, locations, timestamps and missingness before comparing synthetic water-quality measurements. This task develops environmental data quality, indicators and responsible recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A town is reviewing synthetic stream measurements after a small industrial discharge and needs a cautious screening analysis.
 
@@ -24044,7 +24968,7 @@ Reference resources: https://www.epa.gov/waterdata; https://www.usgs.gov/mission
 #### Task 2: Screen the discharge signal
 
 - Short description: Compare indicators against stated educational thresholds and distinguish observation from regulatory conclusion. This task develops environmental data quality, indicators and responsible recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A town is reviewing synthetic stream measurements after a small industrial discharge and needs a cautious screening analysis.
 
@@ -24069,7 +24993,7 @@ Reference resources: https://www.epa.gov/waterdata; https://www.usgs.gov/mission
 #### Task 3: Recommend next sampling
 
 - Short description: Design a follow-up plan that reduces uncertainty and includes health, safety and qualified-authority review notes. This task develops environmental data quality, indicators and responsible recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A town is reviewing synthetic stream measurements after a small industrial discharge and needs a cautious screening analysis.
 
@@ -24102,9 +25026,13 @@ Objectives: environmental data quality, indicators and responsible recommendatio
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Stream Quality Screening and Sampling Plan.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -24121,7 +25049,7 @@ Objectives: environmental data quality, indicators and responsible recommendatio
 #### Task 1: Audit the sampling record
 
 - Short description: Check units, locations, timestamps and missingness before comparing synthetic water-quality measurements. This task develops environmental data quality, indicators and responsible recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A town is reviewing synthetic stream measurements after a small industrial discharge and needs a cautious screening analysis.
 
@@ -24146,7 +25074,7 @@ Reference resources: https://www.epa.gov/waterdata; https://www.usgs.gov/mission
 #### Task 2: Screen the discharge signal
 
 - Short description: Compare indicators against stated educational thresholds and distinguish observation from regulatory conclusion. This task develops environmental data quality, indicators and responsible recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A town is reviewing synthetic stream measurements after a small industrial discharge and needs a cautious screening analysis.
 
@@ -24171,7 +25099,7 @@ Reference resources: https://www.epa.gov/waterdata; https://www.usgs.gov/mission
 #### Task 3: Recommend next sampling
 
 - Short description: Design a follow-up plan that reduces uncertainty and includes health, safety and qualified-authority review notes. This task develops environmental data quality, indicators and responsible recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A town is reviewing synthetic stream measurements after a small industrial discharge and needs a cautious screening analysis.
 
@@ -24204,9 +25132,13 @@ Objectives: environmental data quality, indicators and responsible recommendatio
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Stream Quality Screening and Sampling Plan.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -24223,7 +25155,7 @@ Objectives: environmental data quality, indicators and responsible recommendatio
 #### Task 1: Audit the sampling record
 
 - Short description: Check units, locations, timestamps and missingness before comparing synthetic water-quality measurements. This task develops environmental data quality, indicators and responsible recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A town is reviewing synthetic stream measurements after a small industrial discharge and needs a cautious screening analysis.
 
@@ -24248,7 +25180,7 @@ Reference resources: https://www.epa.gov/waterdata; https://www.usgs.gov/mission
 #### Task 2: Screen the discharge signal
 
 - Short description: Compare indicators against stated educational thresholds and distinguish observation from regulatory conclusion. This task develops environmental data quality, indicators and responsible recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A town is reviewing synthetic stream measurements after a small industrial discharge and needs a cautious screening analysis.
 
@@ -24273,7 +25205,7 @@ Reference resources: https://www.epa.gov/waterdata; https://www.usgs.gov/mission
 #### Task 3: Recommend next sampling
 
 - Short description: Design a follow-up plan that reduces uncertainty and includes health, safety and qualified-authority review notes. This task develops environmental data quality, indicators and responsible recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A town is reviewing synthetic stream measurements after a small industrial discharge and needs a cautious screening analysis.
 
@@ -24306,9 +25238,13 @@ Objectives: environmental data quality, indicators and responsible recommendatio
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Stream Quality Screening and Sampling Plan.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - Acceptance checklist showing each requirement and its evidence.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.
@@ -24325,7 +25261,7 @@ Objectives: environmental data quality, indicators and responsible recommendatio
 #### Task 1: Audit the sampling record
 
 - Short description: Check units, locations, timestamps and missingness before comparing synthetic water-quality measurements. This task develops environmental data quality, indicators and responsible recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A town is reviewing synthetic stream measurements after a small industrial discharge and needs a cautious screening analysis.
 
@@ -24350,7 +25286,7 @@ Reference resources: https://www.epa.gov/waterdata; https://www.usgs.gov/mission
 #### Task 2: Screen the discharge signal
 
 - Short description: Compare indicators against stated educational thresholds and distinguish observation from regulatory conclusion. This task develops environmental data quality, indicators and responsible recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A town is reviewing synthetic stream measurements after a small industrial discharge and needs a cautious screening analysis.
 
@@ -24375,7 +25311,7 @@ Reference resources: https://www.epa.gov/waterdata; https://www.usgs.gov/mission
 #### Task 3: Recommend next sampling
 
 - Short description: Design a follow-up plan that reduces uncertainty and includes health, safety and qualified-authority review notes. This task develops environmental data quality, indicators and responsible recommendations.
-- Submission: GITHUB_LINK plus public GitHub repository
+- Submission: MIXED plus public GitHub repository
 
 Scenario: A town is reviewing synthetic stream measurements after a small industrial discharge and needs a cautious screening analysis.
 
@@ -24408,9 +25344,13 @@ Objectives: environmental data quality, indicators and responsible recommendatio
 **Requirements:**
 - A domain-specific implementation or engineering analysis for Stream Quality Screening and Sampling Plan.
 - Architecture/workflow or design explanation showing how the three internship tasks connect.
+- Milestones: understand the problem and assumptions; plan the solution; build the core result; test and improve it; prepare the final documentation and demonstration.
 - A reproducible GitHub repository with source files, sample data or simulation files, and no secrets.
 - README containing problem, assumptions, setup, usage, testing, screenshots/demo evidence and limitations.
 - Evidence package appropriate to the domain: tests, calculations, drawings, plots, simulation results or inspection records.
+- Testing requirement: include normal, boundary and failure-case checks, with expected versus actual results.
+- Acceptance criteria: every functional requirement is demonstrated, the documented setup works, evidence is traceable, and limitations are stated honestly.
+- Optional extension: propose one measurable improvement beyond the required scope without weakening the core solution.
 - A trade-off table, risk register, benchmark/validation report and professional-review boundaries.
 
 **Project evaluation rubric (100):** functional completeness 25; technical implementation 20; problem-solving and innovation 15; testing and reliability 15; documentation 10; demo and presentation 10; code/engineering practice 5. Excellent work is complete, reproducible, well-tested and explicit about limitations; satisfactory work meets the core requirements with minor gaps; insufficient work lacks a working result, evidence or professional documentation.

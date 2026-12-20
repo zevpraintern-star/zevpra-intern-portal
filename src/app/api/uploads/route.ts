@@ -13,7 +13,7 @@ import { saveUpload, validateUpload, type FilePurpose } from "@/lib/storage/stor
 import { securityEvent } from "@/server/services/audit";
 import { enqueueJob, kickJobs } from "@/server/jobs/queue";
 
-const STUDENT_PURPOSES: FilePurpose[] = [];
+const STUDENT_PURPOSES: FilePurpose[] = ["TASK_SUBMISSION", "PROJECT_FILE"];
 const STAFF_PURPOSES: Partial<Record<FilePurpose, string>> = {};
 
 export const POST = route(async (req, _ctx, meta) => {

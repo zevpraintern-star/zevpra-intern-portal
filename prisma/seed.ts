@@ -852,7 +852,7 @@ async function main(attempt = 1): Promise<void> {
 
         for (const [index, taskPlan] of track.tasks.entries()) {
           const slug = `${track.key}-${domain.slug}-${index + 1}`;
-          const taskInstructions = `[Zevpra catalogue v1]\n\n${taskPlan.instructions}\n\nSubmission requirement: submit the public GitHub repository URL${taskPlan.requiresLiveUrl ? " and an HTTPS live URL" : ""}.`;
+          const taskInstructions = `[Zevpra catalogue v1]\n\n${taskPlan.instructions}\n\nSubmission requirement: ${taskPlan.submissionType === "GITHUB_LINK" ? "submit a public GitHub repository URL" : taskPlan.submissionType === "LIVE_URL" ? "submit a public GitHub repository URL and an HTTPS live URL" : "submit the most appropriate evidence: a repository, written answer, calculations, screenshots or another reviewable artifact"}.`;
           const submissionType = taskPlan.submissionType;
           const existingTask = await prisma.task.findUnique({
             where: { programId_slug: { programId: program.id, slug } },
@@ -872,7 +872,7 @@ async function main(attempt = 1): Promise<void> {
               instructions: taskInstructions,
               difficulty: track.taskDifficulty,
               submissionType,
-              requiresGithubLink: true,
+              requiresGithubLink: submissionType === "GITHUB_LINK" || submissionType === "LIVE_URL",
               maxAttempts: track.key === "hard" ? 2 : 3,
               points: track.points + index * 5,
               sortOrder: index + 1,
@@ -887,7 +887,7 @@ async function main(attempt = 1): Promise<void> {
               instructions: taskInstructions,
               difficulty: track.taskDifficulty,
               submissionType,
-              requiresGithubLink: true,
+              requiresGithubLink: submissionType === "GITHUB_LINK" || submissionType === "LIVE_URL",
               maxAttempts: track.key === "hard" ? 2 : 3,
               points: track.points + index * 5,
               sortOrder: index + 1,
