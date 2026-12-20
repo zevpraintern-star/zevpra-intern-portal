@@ -53,7 +53,7 @@
                     "worker":  "tsx scripts/worker.ts",
                     "retention":  "tsx scripts/retention.ts",
                     "db:seed:demo":  "tsx prisma/seed-demo.ts",
-                    "test:integration":  "RUN_DB_TESTS=1 vitest run tests/integration",
+                    "test:integration":  "vitest run tests/integration",
                     "dev:otp":  "tsx scripts/dev-otp.ts",
                     "email:logs":  "tsx scripts/email-logs.ts"
                 },
