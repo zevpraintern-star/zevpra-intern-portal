@@ -46,6 +46,8 @@ It validates the production environment without printing secret values. Treat wa
 
 Every push and pull request targeting `main` runs `.github/workflows/ci.yml`. The workflow installs from the lockfile, generates Prisma Client, runs typechecking and unit tests, and verifies the production build. Database integration tests are intentionally not part of the public CI job because they create and remove records; run them separately against an isolated staging database with `RUN_DB_TESTS=1`.
 
+The manual `.github/workflows/staging-integration.yml` workflow runs those tests against the GitHub `staging` environment. Configure `DATABASE_URL`, `DIRECT_URL`, `REDIS_URL` and `SESSION_SECRET` as environment secrets for an isolated staging database before dispatching it. Never point this workflow at production.
+
 ## Background jobs
 
 Emails, certificate PDFs, GitHub repository checks and file scans run as jobs. Options (use at least one):
