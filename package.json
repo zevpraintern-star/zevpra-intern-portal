@@ -55,7 +55,8 @@
                     "db:seed:demo":  "tsx prisma/seed-demo.ts",
                     "test:integration":  "vitest run tests/integration",
                     "dev:otp":  "tsx scripts/dev-otp.ts",
-                    "email:logs":  "tsx scripts/email-logs.ts"
+                    "email:logs":  "tsx scripts/email-logs.ts",
+                    "preflight":  "tsx scripts/production-preflight.ts"
                 },
     "devDependencies":  {
                             "@aws-sdk/client-s3":  "^3.1140.0",

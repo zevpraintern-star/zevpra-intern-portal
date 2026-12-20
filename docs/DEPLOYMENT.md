@@ -34,6 +34,14 @@ Certificate settings are managed at `/admin/settings`.
 4. `npm run build && npm start`, plus `npm run worker` as a separate process (or call the cron endpoint below).
 5. Sign in at `/admin/login`, change the seeded password at `/admin/account`, then configure `/admin/settings` (fee, UPI ID, QR, certificate disclaimer) and publish an internship.
 
+Run the production configuration preflight before step 4:
+
+```powershell
+npm run preflight
+```
+
+It validates the production environment without printing secret values. Treat warnings about `EMAIL_FROM`, `SENTRY_DSN` or `CORS_ALLOWED_ORIGINS` as deployment decisions, and fix every error before starting the app.
+
 ## Background jobs
 
 Emails, certificate PDFs, GitHub repository checks and file scans run as jobs. Options (use at least one):
