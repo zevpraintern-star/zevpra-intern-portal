@@ -8,7 +8,7 @@ export function ScrollProgress() {
   const scaleX = useSpring(scrollYProgress, { stiffness: 140, damping: 28, mass: 0.4 });
   // Animate the filled width instead of scaling the gradient itself. Scaling a
   // 2px fixed element can leave sub-pixel gaps while smooth scrolling updates it.
-  const width = useTransform(scaleX, (value) => `${value * 100}%`);
+  const width = useTransform(scaleX, [0, 1], [0, 100], (value) => `${value}%`);
 
   return (
     <motion.div
