@@ -11,14 +11,16 @@ export default async function SubmissionsQueue({ searchParams }: { searchParams:
   const { flash } = await searchParams;
   const staff = await requireStaffPage("tasks.review");
   const open = { in: ["SUBMITTED", "UNDER_REVIEW"] as ("SUBMITTED" | "UNDER_REVIEW")[] };
+  const taskWhere = staff.isSuperAdmin ? { reviewRequests: { some: { status: "PENDING_SUPER_ADMIN" as const } } } : { status: open };
+  const projectWhere = staff.isSuperAdmin ? { reviewRequests: { some: { status: "PENDING_SUPER_ADMIN" as const } } } : { status: open };
   const [tasks, projects] = await Promise.all([
-    getPrisma().taskSubmission.findMany({ where: { status: open }, orderBy: { submittedAt: "asc" }, take: 100, include: { task: { select: { title: true } }, student: { select: { name: true, email: true } } } }),
-    can(staff, "projects.review") ? getPrisma().projectSubmission.findMany({ where: { status: open }, orderBy: { submittedAt: "asc" }, take: 100, include: { project: { select: { title: true } }, student: { select: { name: true, email: true } } } }) : Promise.resolve([]),
+    getPrisma().taskSubmission.findMany({ where: taskWhere, orderBy: { submittedAt: "asc" }, take: 100, include: { task: { select: { title: true } }, student: { select: { name: true, email: true } } } }),
+    can(staff, "projects.review") ? getPrisma().projectSubmission.findMany({ where: projectWhere, orderBy: { submittedAt: "asc" }, take: 100, include: { project: { select: { title: true } }, student: { select: { name: true, email: true } } } }) : Promise.resolve([]),
   ]);
   return (
     <>
       <Flash flash={flash} />
-      <PageHeader title="Submissions to review" description="Oldest first." />
+      <PageHeader title={staff.isSuperAdmin ? "Super Admin final review queue" : "Mentor review queue"} description={staff.isSuperAdmin ? "Only mentor-forwarded submissions appear here. Final decisions are exclusive to the Super Admin." : "Review assigned work and forward a recommendation. Your review is not the final decision."} />
       {projects.length > 0 ? <><h2 className="mb-2 font-display text-lg font-semibold">Final projects</h2>
         <Table label="Project submissions"><thead><tr><Th>Student</Th><Th>Project</Th><Th>Repository check</Th><Th>Submitted</Th><Th /></tr></thead><tbody>
           {projects.map((p) => (<tr key={p.id}><Td>{p.student.name ?? p.student.email}</Td><Td>{p.project.title}</Td><Td><StatusBadge value={p.repoCheckStatus} /></Td><Td>{formatDateTime(p.submittedAt)}</Td><Td><Link className="text-primary hover:underline" href={`/admin/submissions/project/${p.id}`}>Review</Link></Td></tr>))}</tbody></Table></> : null}

@@ -18,6 +18,7 @@ import { regenerateCertificatePdf, releaseFreeCertificate, revokeCertificate } f
 import { reviewProjectSubmission } from "@/server/services/projects";
 import { clearSettingsCache, isHardTierEnabled, setSetting } from "@/server/services/settings";
 import { reviewTaskSubmission } from "@/server/services/tasks";
+import { submitMentorReview } from "@/server/services/reviews";
 import { issueStaffInvitation } from "@/server/services/staff-invitations";
 import { appointAmbassadorByEmail, completeAmbassadorProgram, removeAmbassadorApplication, reviewAmbassadorApplication, setAmbassadorStatus } from "@/server/services/ambassadors";
 
@@ -293,9 +294,38 @@ export async function saveProjectAction(_: ActionState, form: FormData): Promise
 
 // ---- Reviews -----------------------------------------------------------------
 
+export async function mentorReviewTaskAction(_: ActionState, form: FormData): Promise<ActionState> {
+  return runAction(async () => {
+    const { staff, actor } = await ctx("tasks.review");
+    if (staff.primaryRole !== "MENTOR") throw new ForbiddenError("Only a mentor can submit a first-level recommendation.");
+    await submitMentorReview(actor, "task", {
+      submissionId: str(form, "submissionId") as string,
+      recommendation: z.enum(["RECOMMEND_APPROVAL", "RECOMMEND_REVISION"]).parse(str(form, "recommendation")),
+      comments: str(form, "comments") as string,
+    });
+    revalidatePath("/admin", "layout");
+    redirect("/admin/submissions?flash=mentor_review_forwarded");
+  });
+}
+
+export async function mentorReviewProjectAction(_: ActionState, form: FormData): Promise<ActionState> {
+  return runAction(async () => {
+    const { staff, actor } = await ctx("projects.review");
+    if (staff.primaryRole !== "MENTOR") throw new ForbiddenError("Only a mentor can submit a first-level recommendation.");
+    await submitMentorReview(actor, "project", {
+      submissionId: str(form, "submissionId") as string,
+      recommendation: z.enum(["RECOMMEND_APPROVAL", "RECOMMEND_REVISION"]).parse(str(form, "recommendation")),
+      comments: str(form, "comments") as string,
+    });
+    revalidatePath("/admin", "layout");
+    redirect("/admin/submissions?flash=mentor_review_forwarded");
+  });
+}
+
 export async function reviewTaskAction(_: ActionState, form: FormData): Promise<ActionState> {
   return runAction(async () => {
-    const { actor } = await ctx("tasks.review");
+    const { staff, actor } = await ctx("tasks.review");
+    if (!staff.isSuperAdmin) throw new ForbiddenError("Only a Super Admin can make the final task decision.");
     await reviewTaskSubmission(actor, { submissionId: str(form, "submissionId") as string, decision: str(form, "decision") as "APPROVED", feedback: str(form, "feedback") as string, pointsAwarded: num(form, "pointsAwarded") } as never);
     revalidatePath("/admin", "layout");
     redirect("/admin/submissions?flash=task_reviewed");
@@ -305,6 +335,7 @@ export async function reviewTaskAction(_: ActionState, form: FormData): Promise<
 export async function reviewProjectAction(_: ActionState, form: FormData): Promise<ActionState> {
   return runAction(async () => {
     const { staff, actor } = await ctx("projects.review");
+    if (!staff.isSuperAdmin) throw new ForbiddenError("Only a Super Admin can make the final project decision.");
     const decision = str(form, "decision");
     // Approving a project completes the internship and calculates certificate eligibility,
     // so it needs completions.review in addition to ordinary project review permission.

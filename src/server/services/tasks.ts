@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { revalidatePath } from "next/cache";
 
-import { ConflictError, NotFoundError, ValidationError } from "@/lib/api/errors";
+import { ConflictError, ForbiddenError, NotFoundError, ValidationError } from "@/lib/api/errors";
 import { getPrisma } from "@/lib/db/prisma";
 import { reviewDecisionSchema, taskSubmissionSchema } from "@/lib/validation/submission";
 import { audit, type Actor } from "@/server/services/audit";
@@ -10,6 +10,7 @@ import { refreshProgress, taskScope } from "@/server/services/progress";
 import { enforceGithubRequirement } from "@/lib/validation/submission";
 import { deadlineAfterDays, latePenalty, taskDeadlineDays } from "@/lib/difficulty";
 import { getActiveApplicationForProgram } from "@/server/services/applications";
+import { assertPendingSuperAdminReview } from "@/server/services/reviews";
 
 const OPEN: ReadonlyArray<string> = ["SUBMITTED", "UNDER_REVIEW"];
 
@@ -105,8 +106,10 @@ export async function submitTask(studentId: string, input: z.infer<typeof taskSu
 
 /** Staff review. A status-guarded claim prevents two reviewers deciding the same attempt. */
 export async function reviewTaskSubmission(actor: Actor, input: z.infer<typeof reviewDecisionSchema>) {
+  if (actor.role !== "SUPER_ADMIN") throw new ForbiddenError("Only a Super Admin can make the final task decision.");
   const data = reviewDecisionSchema.parse(input);
   const prisma = getPrisma();
+  const reviewRequest = await assertPendingSuperAdminReview(data.submissionId, "task");
   const submission = await prisma.taskSubmission.findUnique({
     where: { id: data.submissionId },
     include: { task: { select: { id: true, title: true, points: true, programId: true, domainId: true } }, student: { select: { id: true, email: true, name: true } } },
@@ -135,6 +138,17 @@ export async function reviewTaskSubmission(actor: Actor, input: z.infer<typeof r
       },
     });
     if (claimed.count === 0) throw new ConflictError("This submission was already reviewed.");
+
+    await tx.submissionReviewRequest.update({
+      where: { id: reviewRequest.id },
+      data: {
+        status: data.decision === "APPROVED" ? "APPROVED" : data.decision === "REJECTED" ? "REJECTED" : "REVISION_REQUESTED",
+        finalReviewerId: actor.userId ?? null,
+        finalFeedback: data.feedback,
+        finalScore: awarded,
+        finalDecidedAt: new Date(),
+      },
+    });
 
     await tx.taskAssignment.update({
       where: { taskId_studentId: { taskId: submission.taskId, studentId: submission.studentId } },

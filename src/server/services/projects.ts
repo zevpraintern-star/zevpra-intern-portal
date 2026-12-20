@@ -13,6 +13,7 @@ import { computeProgress, refreshProgress } from "@/server/services/progress";
 import { enqueueJob, kickJobs } from "@/server/jobs/queue";
 import { deadlineAfterDays, latePenalty, projectDeadlineDays } from "@/lib/difficulty";
 import { approvedTaskMarks, scoreBreakdown } from "@/server/services/scoring";
+import { assertPendingSuperAdminReview } from "@/server/services/reviews";
 
 export const selectProjectSchema = z.object({ applicationId: uuidSchema, projectId: uuidSchema });
 
@@ -137,8 +138,10 @@ export async function submitProject(studentId: string, applicationId: string, in
  * from approved task and final project marks. Approval is status-guarded to run once.
  */
 export async function reviewProjectSubmission(actor: Actor, input: z.infer<typeof reviewDecisionSchema>) {
+  if (actor.role !== "SUPER_ADMIN") throw new ForbiddenError("Only a Super Admin can make the final project decision.");
   const data = reviewDecisionSchema.parse(input);
   const prisma = getPrisma();
+  const reviewRequest = await assertPendingSuperAdminReview(data.submissionId, "project");
   const submission = await prisma.projectSubmission.findUnique({
     where: { id: data.submissionId },
     include: { project: { select: { id: true, title: true, programId: true, maxScore: true } }, student: { select: { id: true, email: true, name: true } } },
@@ -166,6 +169,17 @@ export async function reviewProjectSubmission(actor: Actor, input: z.infer<typeo
       data: { status: data.decision, feedback: data.feedback, score: awarded, latePenaltyPoints: penalty, reviewedById: actor.userId ?? null, reviewedAt: new Date() },
     });
     if (result.count === 0) throw new ConflictError("This submission was already reviewed.");
+
+    await tx.submissionReviewRequest.update({
+      where: { id: reviewRequest.id },
+      data: {
+        status: data.decision === "APPROVED" ? "APPROVED" : data.decision === "REJECTED" ? "REJECTED" : "REVISION_REQUESTED",
+        finalReviewerId: actor.userId ?? null,
+        finalFeedback: data.feedback,
+        finalScore: awarded,
+        finalDecidedAt: new Date(),
+      },
+    });
 
     let scoreSummary: { percent: number; taskPercent: number; projectPercent: number; eligible: boolean } | null = null;
     if (data.decision === "APPROVED") {
