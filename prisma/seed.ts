@@ -16,6 +16,7 @@ import { PrismaPg } from "@prisma/adapter-pg";
 import { config as loadDotenv } from "dotenv";
 
 import { PrismaClient } from "../src/generated/prisma/client.js";
+import { DOMAIN_CONTENT, buildTracks, validateCatalogue } from "./internship-content.js";
 
 loadDotenv({ path: ".env.local" });
 loadDotenv({ path: ".env" });
@@ -724,6 +725,8 @@ function plannedSummary() {
 }
 
 async function main(attempt = 1): Promise<void> {
+  validateCatalogue();
+
   if (DRY_RUN) {
     console.info("[seed] dry run - no database writes performed");
     console.info(`[seed] planned payload: ${JSON.stringify(plannedSummary(), null, 2)}`);
@@ -804,71 +807,39 @@ async function main(attempt = 1): Promise<void> {
     const allDomains = await prisma.domain.findMany({ where: { isActive: true } });
 
     for (const domain of allDomains) {
-      const tracks = [
-        { key: "easy", label: "Easy: Foundations", difficulty: "BEGINNER" as const, taskDifficulty: "BEGINNER" as const, weeks: 4,
-          focus: "core concepts and guided practice", points: 10,
-          tasks: [
-            { title: "Create a core concepts map", description: `Explain the essential ideas and vocabulary used in ${domain.name}.`, instructions: `Create a glossary of at least eight important ${domain.name} terms. Show how at least three concepts connect, and give a practical example for each. Submit a clear concept map and short explanations in your repository README.` },
-            { title: "Complete a guided beginner exercise", description: `Follow a beginner-level ${domain.name} exercise and record each step and result.`, instructions: `Choose or design a safe beginner exercise in ${domain.name}. Document the setup, list the steps in order, record the inputs and outputs or observations, and explain what each result means. Include evidence such as screenshots, diagrams, calculations, or code as appropriate.` },
-            { title: "Solve a small domain challenge", description: `Use the foundations of ${domain.name} to solve one clearly scoped practical problem.`, instructions: `Choose one small, real-world problem that can be addressed with beginner ${domain.name} skills. State the problem and assumptions, show your solution, and explain how someone can reproduce or review the result. Include one limitation and a sensible next improvement.` },
-          ],
-          project: "Foundations Portfolio" },
-        { key: "easy-lab", label: "Easy: Practical Lab", difficulty: "BEGINNER" as const, taskDifficulty: "BEGINNER" as const, weeks: 4,
-          focus: "guided labs, essential tools, and small practical outcomes", points: 10,
-          tasks: [
-            { title: "Compare essential tools", description: `Identify and compare tools commonly used in ${domain.name}.`, instructions: `Select three tools, methods, or resources used in ${domain.name}. For each, explain its purpose, the problem it solves, basic setup or use, and one strength and limitation. Present the comparison as a table with links to reliable documentation.` },
-            { title: "Reproduce a beginner lab", description: `Repeat a small ${domain.name} lab and keep a traceable record of the procedure.`, instructions: `Perform a beginner-friendly ${domain.name} lab or practical procedure. Record materials or software, starting conditions, numbered steps, and observations at each stage. Include enough detail that another beginner can reproduce it safely.` },
-            { title: "Present and interpret lab results", description: `Turn your ${domain.name} lab observations into a clear result and conclusion.`, instructions: `Organize the results from your lab in a chart, annotated diagram, calculation, or concise result table. Explain the main finding, whether it matched your expectation, one source of error or uncertainty, and what experiment you would try next.` },
-          ],
-          project: "Practical Skills Showcase" },
-        { key: "medium", label: "Medium: Applied Analysis", difficulty: "INTERMEDIATE" as const, taskDifficulty: "INTERMEDIATE" as const, weeks: 6,
-          focus: "applied techniques and independent problem solving", points: 20,
-          tasks: [
-            { title: "Analyze a real use case", description: `Turn a real ${domain.name} use case into requirements and measurable acceptance criteria.`, instructions: `Select a realistic ${domain.name} scenario. Identify the user or stakeholder, problem, constraints, inputs, outputs, and at least four measurable acceptance criteria. Explain important assumptions and cite the sources or evidence behind them.` },
-            { title: "Build a working prototype", description: `Create a focused ${domain.name} prototype that addresses the selected use case.`, instructions: `Build a prototype that addresses the use case and acceptance criteria from your analysis. Include the main workflow or process, representative sample data or materials, setup instructions, and a short demo or documented output. Explain key design choices.` },
-            { title: "Validate the prototype", description: `Test the ${domain.name} prototype against its criteria and report the results.`, instructions: `Create a validation plan covering normal use, at least two edge cases, and each acceptance criterion. Run the checks, record expected versus actual results, fix or explain failures, and summarize limitations and next steps.` },
-          ],
-          project: "Applied Solution" },
-        { key: "medium-build", label: "Medium: Integrated Build", difficulty: "INTERMEDIATE" as const, taskDifficulty: "INTERMEDIATE" as const, weeks: 6,
-          focus: "combining domain techniques into a complete, tested deliverable", points: 20,
-          tasks: [
-            { title: "Plan the solution architecture", description: `Design how the major parts of an integrated ${domain.name} solution will work together.`, instructions: `Define the problem and draw an architecture or process diagram for your ${domain.name} solution. Label at least three components, their inputs and outputs, how information or materials move between them, and one key risk or dependency. Explain why this design fits the requirements.` },
-            { title: "Implement and integrate components", description: `Build the core components and connect them into one ${domain.name} workflow.`, instructions: `Implement at least two components from your plan and demonstrate how they work together from input to output. Keep the repository organized, document setup and interfaces, and include a working example that a reviewer can follow.` },
-            { title: "Verify end-to-end behavior", description: `Check the integrated ${domain.name} workflow against its acceptance criteria.`, instructions: `Create a traceability table linking each requirement to a verification step and result. Test the full workflow, include at least one failure or boundary case, record evidence, and explain any remaining gaps or trade-offs.` },
-          ],
-          project: "Integrated Domain Solution" },
-        { key: "hard", label: "Hard: Industry Challenge", difficulty: "ADVANCED" as const, taskDifficulty: "ADVANCED" as const, weeks: 8,
-          focus: "system design, tradeoffs, and a production-minded solution", points: 35,
-          tasks: [
-            { title: "Scope an industry problem", description: `Prepare a rigorous problem brief for a complex ${domain.name} challenge.`, instructions: `Choose a consequential ${domain.name} problem and define its stakeholders, operating context, constraints, and measurable success criteria. Compare at least two possible approaches, document assumptions and risks, and justify the approach you will pursue.` },
-            { title: "Deliver an end-to-end solution", description: `Implement a complete ${domain.name} solution with documented operational and failure paths.`, instructions: `Build the end-to-end solution from the problem brief. Include the primary workflow, input validation or safety controls, error or failure handling, and reproducible setup. Document architecture decisions and demonstrate a representative end-to-end scenario.` },
-            { title: "Benchmark and improve the solution", description: `Evaluate the ${domain.name} solution against measurable goals and recommend improvements.`, instructions: `Evaluate the solution against at least three measurable criteria relevant to ${domain.name}, such as accuracy, performance, reliability, cost, safety, or resource use. Record the method and results, analyze trade-offs and failure cases, make one evidence-based improvement, and present remaining risks.` },
-          ],
-          project: "Industry Challenge Capstone" },
-      ];
+      const domainContent = DOMAIN_CONTENT[domain.slug];
+      if (!domainContent) throw new Error(`Missing internship content for domain ${domain.slug}`);
+      const tracks = buildTracks(domainContent, domain.name);
 
       for (const track of tracks) {
         const programSlug = `internship-${domain.slug}-${track.key}`;
         const program = await prisma.internshipProgram.upsert({
           where: { slug: programSlug },
-          update: {},
+          update: {
+            summary: `${track.label} ${domain.name} internship with three practical tasks and a domain-specific capstone.`,
+            description: track.description,
+            durationWeeks: track.weeks,
+            durationLabel: `${track.weeks} weeks`,
+            difficulty: track.difficulty,
+            skills: track.skills,
+            prerequisites: track.prerequisites,
+            learningOutcomes: track.learningOutcomes,
+            minTasksForCompletion: 3,
+            requiresFinalGithubLink: true,
+          },
           create: {
             slug: programSlug,
             title: `${domain.name} Internship - ${track.label}`,
             domainId: domain.id,
-            summary: `${track.label} ${domain.name} internship with three practical tasks and a guided capstone.`,
-            description: `A free ${track.label.toLowerCase()}-level ${domain.name} internship. Learn through ${track.focus}, complete three mentor-reviewed tasks, and finish with a GitHub-hosted project suited to this level.`,
+            summary: `${track.label} ${domain.name} internship with three practical tasks and a domain-specific capstone.`,
+            description: track.description,
             durationWeeks: track.weeks,
             durationLabel: `${track.weeks} weeks`,
             mode: "ONLINE",
             difficulty: track.difficulty,
-            skills: [domain.name],
-            prerequisites: track.key === "easy" ? [] : [`Foundational knowledge of ${domain.name}`],
-            learningOutcomes: [
-              `Apply ${track.focus} in ${domain.name}`,
-              "Complete three practical, reviewable tasks",
-              `Build a ${track.label.toLowerCase()}-level capstone project`,
-            ],
+            skills: track.skills,
+            prerequisites: track.prerequisites,
+            learningOutcomes: track.learningOutcomes,
             certificateRequirements: "Complete the required tasks and have the final project approved to receive your free digital certificate.",
             isFree: true,
             status: "PUBLISHED",
@@ -879,44 +850,17 @@ async function main(attempt = 1): Promise<void> {
           },
         });
 
-        const domainsWithDeployableTasks = new Set([
-          "software-development",
-          "web-development",
-          "full-stack-development",
-          "mobile-development",
-          "cloud-computing",
-          "devops",
-          "python",
-          "java",
-          "c-cpp",
-          "artificial-intelligence",
-          "machine-learning",
-          "deep-learning",
-          "data-science",
-          "data-analytics",
-          "generative-ai",
-          "nlp",
-          "computer-vision",
-          "blockchain",
-        ]);
-
         for (const [index, taskPlan] of track.tasks.entries()) {
           const slug = `${track.key}-${domain.slug}-${index + 1}`;
-          const requiresLiveUrl = domainsWithDeployableTasks.has(domain.slug) && [
-            "Build a working prototype",
-            "Implement and integrate components",
-            "Deliver an end-to-end solution",
-          ].includes(taskPlan.title);
-          const taskInstructions = `${taskPlan.instructions} ${requiresLiveUrl
-            ? "Deploy the working app or service and submit BOTH its public GitHub repository URL and HTTPS live URL."
-            : "Submit the public GitHub repository URL with your source code, documentation, and evidence. Deployment is not required for this task; a live URL is not needed."}`;
-          const submissionType = requiresLiveUrl ? "LIVE_URL" as const : "GITHUB_LINK" as const;
+          const taskInstructions = `[Zevpra catalogue v1]\n\n${taskPlan.instructions}\n\nSubmission requirement: submit the public GitHub repository URL${taskPlan.requiresLiveUrl ? " and an HTTPS live URL" : ""}.`;
+          const submissionType = taskPlan.submissionType;
           const existingTask = await prisma.task.findUnique({
             where: { programId_slug: { programId: program.id, slug } },
             select: { description: true, instructions: true },
           });
           const isSeedManagedTask = Boolean(
-            existingTask?.instructions?.startsWith(`Create a focused ${domain.name} deliverable for this `)
+            existingTask?.instructions?.startsWith("[Zevpra catalogue v1]")
+            || existingTask?.instructions?.startsWith(`Create a focused ${domain.name} deliverable for this `)
             || existingTask?.instructions === taskPlan.instructions
             || existingTask?.instructions === taskInstructions,
           );
@@ -956,22 +900,24 @@ async function main(attempt = 1): Promise<void> {
         const projectSlug = `${track.key}-capstone-${domain.slug}`;
         await prisma.project.upsert({
           where: { programId_slug: { programId: program.id, slug: projectSlug } },
-          update: {},
+          update: {
+            title: track.project.title,
+            description: track.project.description,
+            requirements: track.project.requirements,
+            skills: track.project.skills,
+            requiresLiveUrl: track.project.requiresLiveUrl,
+            difficulty: track.difficulty,
+          },
           create: {
             programId: program.id,
             slug: projectSlug,
-            title: `${track.label} ${domain.name}: ${track.project}`,
-            description: `Design and deliver a ${track.label.toLowerCase()}-level ${domain.name} capstone. Demonstrate the skills from the internship, document key decisions, and publish the work in a public GitHub repository.`,
-            requirements: [
-              `A working ${domain.name} solution appropriate to the ${track.label.toLowerCase()} level`,
-              "Public GitHub repository with source files or project documentation",
-              "README explaining the problem, setup, usage, and design decisions",
-              "Evidence of validation, testing, or measured results",
-            ],
-            skills: [domain.name],
+            title: track.project.title,
+            description: track.project.description,
+            requirements: track.project.requirements,
+            skills: track.project.skills,
             submissionMethod: "GITHUB_LINK",
             requiresGithubLink: true,
-            requiresLiveUrl: false,
+            requiresLiveUrl: track.project.requiresLiveUrl,
             isFinalProject: true,
             difficulty: track.difficulty,
             maxScore: 100,

@@ -119,6 +119,20 @@ enum SubmissionStatus {
   CHANGES_REQUESTED
 }
 
+enum ReviewRequestStatus {
+  PENDING_MENTOR
+  MENTOR_REVIEWED
+  PENDING_SUPER_ADMIN
+  APPROVED
+  REJECTED
+  REVISION_REQUESTED
+}
+
+enum MentorRecommendation {
+  RECOMMEND_APPROVAL
+  RECOMMEND_REVISION
+}
+
 enum ProjectStatus {
   DRAFT
   PUBLISHED
@@ -371,6 +385,8 @@ model User {
   ambassadorCertificates     AmbassadorCertificate[]  @relation("AmbassadorCertificateStudent")
   ambassadorReferrals        AmbassadorReferral[]    @relation("AmbassadorReferrals")
   referredBy                  AmbassadorReferral?    @relation("ReferredStudent")
+  mentorReviewRequests       SubmissionReviewRequest[] @relation("ReviewRequestMentor")
+  finalReviewRequests        SubmissionReviewRequest[] @relation("ReviewRequestFinalReviewer")
 
   @@index([status])
   @@index([createdAt])
@@ -856,6 +872,7 @@ model TaskSubmission {
   task       Task                @relation(fields: [taskId], references: [id], onDelete: Cascade)
   student    User                @relation("TaskSubmissionStudent", fields: [studentId], references: [id], onDelete: Cascade)
   reviewedBy User?               @relation("TaskSubmissionReviewer", fields: [reviewedById], references: [id], onDelete: SetNull)
+  reviewRequests SubmissionReviewRequest[]
 
   @@unique([taskId, studentId, attemptNumber])
   @@index([studentId, status])
@@ -926,12 +943,46 @@ model ProjectSubmission {
   project    Project               @relation(fields: [projectId], references: [id], onDelete: Cascade)
   student    User                  @relation("ProjectSubmissionStudent", fields: [studentId], references: [id], onDelete: Cascade)
   reviewedBy User?                 @relation("ProjectSubmissionReviewer", fields: [reviewedById], references: [id], onDelete: SetNull)
+  reviewRequests SubmissionReviewRequest[]
 
   @@unique([projectId, studentId])
   @@index([studentId, status])
   @@index([projectId, status])
   @@index([submittedAt])
   @@map("project_submissions")
+}
+
+/// Two-level review history. A row represents one mentor recommendation and
+/// its eventual Super Admin decision for a task attempt or project submission.
+model SubmissionReviewRequest {
+  id                   String              @id @default(uuid(7)) @db.Uuid
+  taskSubmissionId     String?             @map("task_submission_id") @db.Uuid
+  projectSubmissionId  String?             @map("project_submission_id") @db.Uuid
+  version              Int                 @default(1)
+  status               ReviewRequestStatus @default(PENDING_MENTOR)
+  mentorId             String              @map("mentor_id") @db.Uuid
+  mentorRecommendation MentorRecommendation? @map("mentor_recommendation")
+  mentorComments       String?             @map("mentor_comments") @db.Text
+  mentorReviewedAt     DateTime?           @map("mentor_reviewed_at") @db.Timestamptz(3)
+  forwardedAt          DateTime?           @map("forwarded_at") @db.Timestamptz(3)
+  finalReviewerId      String?             @map("final_reviewer_id") @db.Uuid
+  finalFeedback        String?             @map("final_feedback") @db.Text
+  finalScore           Int?                @map("final_score")
+  finalDecidedAt       DateTime?           @map("final_decided_at") @db.Timestamptz(3)
+  createdAt            DateTime            @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt            DateTime            @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  taskSubmission    TaskSubmission?    @relation(fields: [taskSubmissionId], references: [id], onDelete: Cascade)
+  projectSubmission ProjectSubmission? @relation(fields: [projectSubmissionId], references: [id], onDelete: Cascade)
+  mentor            User               @relation("ReviewRequestMentor", fields: [mentorId], references: [id], onDelete: Restrict)
+  finalReviewer     User?              @relation("ReviewRequestFinalReviewer", fields: [finalReviewerId], references: [id], onDelete: SetNull)
+
+  @@unique([taskSubmissionId, version])
+  @@unique([projectSubmissionId, version])
+  @@index([status, createdAt])
+  @@index([mentorId, status])
+  @@index([finalReviewerId, finalDecidedAt])
+  @@map("submission_review_requests")
 }
 
 
