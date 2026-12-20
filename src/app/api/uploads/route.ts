@@ -8,7 +8,7 @@ import { can, loadStaffContext } from "@/lib/auth/guards";
 import { getSession } from "@/lib/auth/session";
 import { getEnv } from "@/lib/config/env";
 import { consumeRateLimit, rateLimits } from "@/lib/redis/rate-limit";
-import { extensionMatches, sniffMime } from "@/lib/security/file-scan";
+import { extensionMatches, scanBuffer, sniffMime } from "@/lib/security/file-scan";
 import { saveUpload, validateUpload, type FilePurpose } from "@/lib/storage/storage-service";
 import { securityEvent } from "@/server/services/audit";
 import { enqueueJob, kickJobs } from "@/server/jobs/queue";
@@ -57,9 +57,18 @@ export const POST = route(async (req, _ctx, meta) => {
   }
   if (purpose === "PAYMENT_QR" && !sniffed.startsWith("image/")) throw new UnsupportedMediaTypeError("The QR code must be an image.");
 
+  // Run the built-in scanner before returning the id. Submission attachment
+  // validation only accepts CLEAN files, so students should not lose a valid
+  // submission race while the background re-scan is still queued.
+  const scan = await scanBuffer(body, sniffed);
+  if (scan.status === "INFECTED") {
+    await securityEvent("MALICIOUS_FILE_ATTEMPT", "HIGH", { userId: ownerId, ipAddress: meta.ipAddress, userAgent: meta.userAgent, detail: { name: file.name.slice(0, 80), reason: scan.reason ?? "flagged" } });
+    throw new UnsupportedMediaTypeError("The file did not pass the security scan.");
+  }
+
   let asset;
   try {
-    asset = await saveUpload({ purpose, ownerUserId: ownerId, originalName: file.name, mimeType: sniffed, body, checksumSha256: createHash("sha256").update(body).digest("hex") });
+    asset = await saveUpload({ purpose, ownerUserId: ownerId, originalName: file.name, mimeType: sniffed, body, checksumSha256: createHash("sha256").update(body).digest("hex"), scanStatus: "CLEAN" });
   } catch (error) {
     throw new InternalError("We couldn't save the upload. Please try again; if the problem continues, contact support.", error);
   }

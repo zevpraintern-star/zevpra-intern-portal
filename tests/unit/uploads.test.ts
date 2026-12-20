@@ -2,9 +2,8 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { NextRequest } from "next/server";
 
 /**
- * Task 3 (links-only submissions): the ONLY student upload left is the payment
- * screenshot; staff may upload the payment QR. Every other purpose is rejected
- * before anything is written. These tests exercise the route handler with the
+ * Student task/project evidence uploads are allowed; staff-only purposes remain
+ * restricted. These tests exercise the route handler with the
  * session, guards, rate-limit, storage and job modules mocked out.
  */
 
@@ -93,22 +92,24 @@ describe("upload purpose restriction", () => {
   });
 
 
-  it("allows a student to upload a payment screenshot", async () => {
+  it("allows a student to upload task evidence", async () => {
     const POST = await importPost();
-    const res = await POST(buildRequest("PAYMENT_SCREENSHOT"), {} as never);
+    const res = await POST(buildRequest("TASK_SUBMISSION"), {} as never);
     expect(res.status).toBe(201);
-    expect(saved).toEqual([{ purpose: "PAYMENT_SCREENSHOT", ownerUserId: "user_s" }]);
+    expect(saved).toEqual([{ purpose: "TASK_SUBMISSION", ownerUserId: "user_s" }]);
   });
 
-  it("rejects every other student purpose without writing anything", async () => {
+  it("allows project evidence and rejects unrelated student purposes", async () => {
     const POST = await importPost();
-    for (const purpose of ["RESUME", "TASK_SUBMISSION", "PROJECT_FILE", "PROJECT_SCREENSHOT", "AVATAR", "CERTIFICATE_TEMPLATE"]) {
+    const project = await POST(buildRequest("PROJECT_FILE"), {} as never);
+    expect(project.status).toBe(201);
+    for (const purpose of ["RESUME", "PROJECT_SCREENSHOT", "AVATAR", "CERTIFICATE_TEMPLATE", "PAYMENT_SCREENSHOT"]) {
       const res = await POST(buildRequest(purpose), {} as never);
       expect(res.status, purpose).toBe(400);
       const body = await res.json();
       expect(body.error.code).toBe("VALIDATION_FAILED");
     }
-    expect(saved).toEqual([]);
+    expect(saved).toEqual([{ purpose: "PROJECT_FILE", ownerUserId: "user_s" }]);
   });
 
   it("rejects an unknown purpose string", async () => {
@@ -121,36 +122,9 @@ describe("upload purpose restriction", () => {
   it("requires authentication for a student upload", async () => {
     activeStudent = null;
     const POST = await importPost();
-    const res = await POST(buildRequest("PAYMENT_SCREENSHOT"), {} as never);
+    const res = await POST(buildRequest("TASK_SUBMISSION"), {} as never);
     expect(res.status).toBe(401);
     expect(saved).toEqual([]);
   });
 
-  it("lets staff with settings.manage upload the payment QR", async () => {
-    activeStudent = null;
-    activeAdmin = adminSession;
-    const POST = await importPost();
-    const res = await POST(buildRequest(`AVATAR`), {} as never);
-    expect(res.status).toBe(201);
-    expect(saved).toEqual([{ purpose: "PAYMENT_QR", ownerUserId: "user_a" }]);
-  });
-
-  it("blocks staff without the settings.manage permission from the QR upload", async () => {
-    activeStudent = null;
-    activeAdmin = adminSession;
-    staffPermissions = new Set([]);
-    const POST = await importPost();
-    const res = await POST(buildRequest(`AVATAR`), {} as never);
-    expect(res.status).toBe(403);
-    expect(saved).toEqual([]);
-  });
-
-  it("does not let a student perform the staff-only QR upload", async () => {
-    activeStudent = studentSession;
-    activeAdmin = null;
-    const POST = await importPost();
-    const res = await POST(buildRequest(`AVATAR`), {} as never);
-    expect(res.status).toBe(401);
-    expect(saved).toEqual([]);
-  });
 });

@@ -71,9 +71,9 @@ export async function submitTask(studentId: string, input: z.infer<typeof taskSu
   const problems: Array<{ field: string; message: string }> = [];
   if (task.submissionType === "LIVE_URL" && !data.liveUrl) problems.push({ field: "liveUrl", message: "Add your live URL." });
   if (task.submissionType === "TEXT" && !data.textAnswer) problems.push({ field: "textAnswer", message: "Write your answer." });
-  if (task.submissionType === "FILE" && !data.githubUrl) problems.push({ field: "githubUrl", message: "Add a link to your work (e.g. GitHub repository or hosted file)." });
-  if (task.submissionType === "MIXED" && !data.githubUrl && !data.liveUrl && !data.textAnswer) {
-    problems.push({ field: "explanation", message: "Provide a link, an answer or a file." });
+  if (task.submissionType === "FILE" && !data.githubUrl && fileIds.length === 0) problems.push({ field: "fileIds", message: "Attach evidence or add a link to your work." });
+  if (task.submissionType === "MIXED" && !data.githubUrl && !data.liveUrl && !data.textAnswer && fileIds.length === 0) {
+    problems.push({ field: "fileIds", message: "Provide a link, an answer or at least one evidence file." });
   }
   if (problems.length > 0) throw new ValidationError("Please complete your submission.", problems);
 

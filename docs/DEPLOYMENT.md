@@ -84,6 +84,18 @@ Keep the bucket private. The app serves files only through `/api/files/<id>`, wh
 
 ## Monitoring
 
+### Phase 3 production-hardening verification
+
+Before production deployment, verify the Phase 2 evidence workflow and the hardened request boundaries in staging:
+
+- Submit a `FILE` task using only evidence files and confirm the server accepts it.
+- Submit a `MIXED` task using only evidence files, then repeat with a GitHub/live/text answer.
+- Confirm a student cannot attach another student's file ID and that duplicate file IDs are rejected.
+- Open task and project reviews as an authorised mentor/Super Admin and verify evidence links resolve only for authorised reviewers.
+- Check `/api/health`: it must return `200` with database and Redis up, and `503` when a dependency is unavailable without exposing connection details.
+- Inspect a document response's `Content-Security-Policy`: it must include `default-src 'none'`, a request nonce, and no `unsafe-eval`. `style-src 'unsafe-inline'` remains intentionally permitted for the current styling stack.
+- Confirm no API response emits `Access-Control-Allow-Origin: *`; configure `CORS_ALLOWED_ORIGINS` only with trusted origins if cross-origin access is required.
+
 `SENTRY_DSN` enables error reporting (`src/lib/monitoring.ts`); personal data and secrets are not sent. `/api/health` returns component status for uptime checks (503 when the database or Redis is down). Review **Security** in the admin panel for failed logins, authorisation failures, repeated payment submissions, malicious upload attempts and rate-limit hits, and alert on spikes of `SUSPICIOUS_ADMIN_LOGIN` and `MALICIOUS_FILE_ATTEMPT`.
 
 ## Scaling

@@ -28,7 +28,7 @@ async function mkStudent(label: string) {
 d("internship flow (real database)", () => {
   let domainId = ""; let programId = ""; let taskA = ""; let taskB = ""; let projectA = ""; let projectB = "";
   let alice: Awaited<ReturnType<typeof mkStudent>>; let bob: Awaited<ReturnType<typeof mkStudent>>;
-  let aliceApp = ""; let paymentId = ""; let adminId = "";
+  let aliceApp = ""; let adminId = "";
   const created = { users: [] as string[] };
 
   beforeAll(async () => {
@@ -53,7 +53,6 @@ d("internship flow (real database)", () => {
   afterAll(async () => {
     const ids = created.users;
     await prisma().certificate.deleteMany({ where: { programId } });
-    await prisma().paymentRequest.deleteMany({ where: { programId } });
     await prisma().internshipCompletion.deleteMany({ where: { programId } });
     await prisma().application.deleteMany({ where: { programId } });
     await prisma().internshipProgram.delete({ where: { id: programId } }).catch(() => undefined);
@@ -114,47 +113,14 @@ d("internship flow (real database)", () => {
 
   it("project: select, lock after submission, reject duplicate repo, verify -> eligible", async () => {
     const { selectProject, submitProject, reviewProjectSubmission } = await import("@/server/services/projects");
-    const { getPaymentView } = await import("@/server/services/payments");
     await expect(submitProject(alice.id, aliceApp, { projectId: projectA, githubUrl: "https://github.com/alice/final", liveUrl: "https://alice-demo.vercel.app" }, {})).rejects.toMatchObject({ code: "VALIDATION_FAILED" });
     await selectProject(alice.id, { applicationId: aliceApp, projectId: projectA }, {});
     const sub = await submitProject(alice.id, aliceApp, { projectId: projectA, githubUrl: "https://github.com/alice/final", liveUrl: "https://alice-demo.vercel.app" }, {});
     await expect(selectProject(alice.id, { applicationId: aliceApp, projectId: projectB }, {})).rejects.toMatchObject({ code: "CONFLICT" });
 
-    expect((await getPaymentView(alice.id, aliceApp)).eligible).toBe(false); // not eligible before verification
     await reviewProjectSubmission({ userId: adminId, role: "ADMIN" }, { submissionId: sub.id, decision: "APPROVED", feedback: "Verified, nicely done" });
-    const view = await getPaymentView(alice.id, aliceApp);
-    expect(view.eligible).toBe(true);
-    paymentId = view.payment!.id;
-    expect(view.payment!.status).toBe("NOT_SUBMITTED");
-  });
-
-  it("payment: screenshot + UTR never issue a certificate; only admin approval does", async () => {
-    const { runDueJobs } = await import("@/server/jobs/runner");
-    const file = await prisma().fileAsset.create({ data: { ownerUserId: alice.id, purpose: "PAYMENT_SCREENSHOT", storageDriver: "local", storageKey: `t/${tag}/a.png`, originalName: "a.png", mimeType: "image/png", extension: ".png", sizeBytes: 100 } });
-    const proof = { applicationId: aliceApp, utr: `UTR${tag.toUpperCase()}12345`, screenshotFileId: file.id, amountConfirmed: true as const };
-
-    // someone else's file cannot be attached
-    const bobFile = await prisma().fileAsset.create({ data: { ownerUserId: bob.id, purpose: "PAYMENT_SCREENSHOT", storageDriver: "local", storageKey: `t/${tag}/b.png`, originalName: "b.png", mimeType: "image/png", extension: ".png", sizeBytes: 100 } });
-
-    expect(await prisma().certificate.count({ where: { studentId: alice.id } })).toBe(0);
-    expect((await prisma().paymentRequest.findUniqueOrThrow({ where: { id: paymentId } })).status).toBe("UNDER_REVIEW");
-
-
-    const [r1, r2] = await Promise.allSettled([
-    ]);
-    expect([r1.status, r2.status].sort()).toEqual(["fulfilled", "rejected"]); // exactly one wins
-    expect(await prisma().certificate.count({ where: { studentId: alice.id } })).toBe(1);
-
-    // The after()/setImmediate kick and this manual run may both try to claim the job;
-    // the guarded claim guarantees exactly one wins, so wait for the outcome.
-    let cert = await prisma().certificate.findFirstOrThrow({ where: { studentId: alice.id } });
-    for (let i = 0; i < 40 && cert.status !== "GENERATED"; i += 1) {
-      await runDueJobs(20);
-      await new Promise((resolve) => setTimeout(resolve, 150));
-      cert = await prisma().certificate.findFirstOrThrow({ where: { studentId: alice.id } });
-    }
-    expect(cert.status).toBe("GENERATED");
-    expect(cert.pdfFileId).toBeTruthy();
+    const completed = await prisma().internshipCompletion.findUniqueOrThrow({ where: { applicationId: aliceApp } });
+    expect(completed.status).toBe("APPROVED");
   });
 
   it("certificate verification exposes only public fields, and revocation is honoured", async () => {
@@ -168,11 +134,9 @@ d("internship flow (real database)", () => {
     expect((await verifyCertificate(cert.certificateId)).status).toBe("REVOKED");
   });
 
-  it("Bob cannot use Alice's certificate or payment (ownership)", async () => {
+  it("Bob cannot use Alice's certificate (ownership)", async () => {
     const { getOwnCertificate } = await import("@/server/services/certificates");
-    const { getPaymentView } = await import("@/server/services/payments");
     const cert = await prisma().certificate.findFirstOrThrow({ where: { studentId: alice.id } });
     await expect(getOwnCertificate(bob.id, cert.id)).rejects.toMatchObject({ code: "NOT_FOUND" });
-    await expect(getPaymentView(bob.id, aliceApp)).rejects.toMatchObject({ code: "NOT_FOUND" });
   });
 });

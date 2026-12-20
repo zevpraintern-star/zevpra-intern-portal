@@ -21,10 +21,9 @@ vi.mock("@/lib/storage/storage-service", () => ({
 const importRetention = () => import("@/server/jobs/retention");
 
 /** Minimal fake that records the `where` clauses it was called with. */
-function makeFakePrisma(screenshotRows: Array<{ fileId: string; file: { storageKey: string } }> = []) {
+function makeFakePrisma() {
   const calls: Array<{ model: string; where: unknown }> = [];
   const updated: Array<{ id: string; deletedAt: Date }> = [];
-  const paymentScreenshotWhere: unknown[] = [];
 
   const model = (name: string) => ({
     deleteMany: async ({ where }: { where: unknown }) => {
@@ -41,13 +40,6 @@ function makeFakePrisma(screenshotRows: Array<{ fileId: string; file: { storageK
     },
   };
 
-  const paymentScreenshot = {
-    findMany: async ({ where }: { where: unknown }) => {
-      paymentScreenshotWhere.push(where);
-      return screenshotRows;
-    },
-  };
-
   return {
     prisma: {
       emailLog: model("emailLog"),
@@ -58,11 +50,9 @@ function makeFakePrisma(screenshotRows: Array<{ fileId: string; file: { storageK
       securityEvent: model("securityEvent"),
       auditLog: model("auditLog"),
       fileAsset,
-      paymentScreenshot,
     },
     calls,
     updated,
-    paymentScreenshotWhere,
   };
 }
 
@@ -115,45 +105,6 @@ describe("daily retention sweep", () => {
     expect(byModel.has("auditLog")).toBe(false);
   });
 
-  it("soft-deletes payment screenshots 30 days after the payment decision and removes the stored object", async () => {
-    const { runRetention } = await importRetention();
-    const { prisma, updated, paymentScreenshotWhere } = makeFakePrisma([
-      { fileId: "file_1", file: { storageKey: "payment-screenshots/2026/01/abc.webp" } },
-      { fileId: "file_2", file: { storageKey: "payment-screenshots/2026/02/def.webp" } },
-    ]);
-
-    const results = await runRetention(prisma as never);
-
-    expect(updated.map((u) => u.id)).toEqual(["file_1", "file_2"]);
-    for (const u of updated) expect(u.deletedAt).toBeInstanceOf(Date);
-
-    expect(removed).toEqual([
-      "payment-screenshots/2026/01/abc.webp",
-      "payment-screenshots/2026/02/def.webp",
-    ]);
-
-    const fileEntry = results.find((r) => r.table === "file_assets");
-    expect(fileEntry?.deleted).toBe(2);
-  });
-
-  it("keys screenshot deletion to the payment decision (reviewedAt), not the upload time", async () => {
-    const { runRetention } = await importRetention();
-    const { prisma, paymentScreenshotWhere } = makeFakePrisma();
-
-    await runRetention(prisma as never);
-
-    expect(paymentScreenshotWhere).toHaveLength(1);
-    const where = paymentScreenshotWhere[0] as {
-      paymentRequest: { reviewedAt: { not: null; lt: Date } };
-    };
-    // Only screenshots whose payment has been decided are eligible.
-    expect(where.paymentRequest.reviewedAt.not).toBeNull();
-    // ...and only once that decision is at least 30 days old.
-    expect(where.paymentRequest.reviewedAt.lt.getTime()).toBeLessThanOrEqual(Date.now() - 29 * 24 * 60 * 60 * 1000 + 1000);
-    // It must NOT filter on the file's own createdAt (that would be upload-time based).
-    expect(where).not.toHaveProperty("createdAt");
-  });
-
   it("reports one entry per pruned table", async () => {
     const { runRetention } = await importRetention();
     const { prisma } = makeFakePrisma();
@@ -168,7 +119,6 @@ describe("daily retention sweep", () => {
       "otp_requests",
       "background_jobs",
       "security_events",
-      "file_assets",
     ]);
   });
 });

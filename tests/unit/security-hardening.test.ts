@@ -2,12 +2,11 @@ import { describe, expect, it } from "vitest";
 
 import { assertSameOrigin } from "@/lib/api/request";
 import { extensionMatches, scanBuffer, sniffMime, suspiciousPdf } from "@/lib/security/file-scan";
-import { githubRepoUrlSchema, plainTextSchema, utrSchema } from "@/lib/validation/common";
+import { githubRepoUrlSchema, plainTextSchema } from "@/lib/validation/common";
 import { csvCell, csvRow } from "@/server/services/admin";
 import { redact } from "@/server/services/audit";
 import { backoffMs } from "@/server/jobs/runner";
 import { parseGithubRepo } from "@/server/jobs/runner";
-import { normaliseUtr } from "@/server/services/payments";
 
 const png = Buffer.concat([Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]), Buffer.alloc(32)]);
 const jpg = Buffer.concat([Buffer.from([0xff, 0xd8, 0xff, 0xe0]), Buffer.alloc(32)]);
@@ -73,13 +72,6 @@ describe("CSRF origin check", () => {
 });
 
 describe("input validation", () => {
-  it("accepts only real UTR shapes", () => {
-    expect(utrSchema.safeParse("412345678901").success).toBe(true);
-    for (const bad of ["", "12", "'; DROP TABLE users;--", "<script>alert(1)</script>", "a b c d e f g h", "x".repeat(60)]) expect(utrSchema.safeParse(bad).success).toBe(false);
-  });
-  it("normalises UTRs so duplicates cannot hide behind case or spaces", () => {
-    expect(normaliseUtr(" ab12 3456 7890 ")).toBe("AB1234567890");
-  });
   it("accepts only https github.com repositories", () => {
     expect(githubRepoUrlSchema.safeParse("https://github.com/octocat/hello-world").success).toBe(true);
     for (const bad of ["http://github.com/a/b", "https://evil.com/a/b", "javascript:alert(1)", "https://github.com.evil.com/a/b", "https://github.com/a", "file:///etc/passwd", "https://169.254.169.254/latest/meta-data"]) expect(githubRepoUrlSchema.safeParse(bad).success).toBe(false);

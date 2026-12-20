@@ -126,3 +126,14 @@ All records use idempotent upserts, so re-running the seed is safe and won't dup
 
 ### Database migration
 - Could not apply migration against Neon DB in this environment (authentication failure). The migration SQL is staged at `prisma/migrations/20261020181300_remove_submission_file_join_tables/migration.sql` and must be applied via `npx prisma migrate deploy` (or `migrate dev`) when database credentials are available.
+
+## Phase 3 — Production hardening (evidence-preserving implementation)
+
+The links-only proposal above was superseded by the approved evidence-preserving scope. Student task/project evidence uploads remain enabled.
+
+- `FILE` and `MIXED` task submissions now accept validated evidence file IDs as server-side submission content.
+- Evidence IDs are unique per request, ownership/purpose/scan status are rechecked, and valid uploads complete the built-in scan before the upload response is returned. The background scan remains enabled as defense in depth.
+- The health endpoint no longer returns raw Redis error text.
+- Document CSP now uses `default-src 'none'` while retaining the current `style-src 'unsafe-inline'` compatibility requirement.
+- Stale payment-only tests were removed after the payment structure was removed from the application; upload, validation, security, retention and completion-flow tests now reflect the active product.
+- Deployment documentation includes the evidence, health, CSP and CORS staging checklist.

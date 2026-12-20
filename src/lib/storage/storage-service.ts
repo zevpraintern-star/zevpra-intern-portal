@@ -280,6 +280,7 @@ export interface SaveUploadInput {
   mimeType: string;
   body: Buffer;
   checksumSha256?: string;
+  scanStatus?: "PENDING" | "CLEAN" | "INFECTED" | "SKIPPED";
 }
 
 /**
@@ -313,8 +314,9 @@ export async function saveUpload(input: SaveUploadInput): Promise<FileAssetRecor
       sizeBytes: input.body.byteLength,
       checksumSha256: input.checksumSha256 ?? null,
       isPrivate: true,
-      // Malware scanning runs asynchronously (JobType.FILE_SCAN, Phase 10).
-      scanStatus: "PENDING",
+      // Upload routes may complete the built-in scan before returning. The
+      // background FILE_SCAN job still re-checks the stored object.
+      scanStatus: input.scanStatus ?? "PENDING",
     },
   });
 }

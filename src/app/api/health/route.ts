@@ -29,7 +29,6 @@ export async function GET() {
       status: ok ? "ok" : "degraded",
       database: db ? "up" : "down",
       redis,
-      ...(redisError ? { redisError } : {}),
     },
     { status: ok ? 200 : 503, headers: { "Cache-Control": "no-store" } },
   );

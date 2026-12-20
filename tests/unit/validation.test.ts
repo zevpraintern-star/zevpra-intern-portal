@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 
 import { isEssentialEmailTemplate } from "@/lib/config/constants";
 import { isPublicHostname, liveUrlSchema } from "@/lib/validation/common";
+import { taskSubmissionSchema } from "@/lib/validation/submission";
 
 /**
  * Task 3 (live URL as link-only) and Task 2 (essential-only email gate) rules.
@@ -92,8 +93,6 @@ describe("essential-only email gate", () => {
       "application_approved",
       "application_rejected",
       "certificate_eligible",
-      "payment_approved",
-      "payment_rejected",
       "certificate_issued",
       "security_alert",
     ]) {
@@ -104,7 +103,6 @@ describe("essential-only email gate", () => {
   it("suppresses operational noise in essential-only mode", () => {
     for (const key of [
       "welcome",
-      "payment_submitted",
       "submission_received",
       "submission_approved",
       "submission_rejected",
@@ -117,5 +115,23 @@ describe("essential-only email gate", () => {
     expect(isEssentialEmailTemplate("OTP_CODE")).toBe(false);
     expect(isEssentialEmailTemplate("otp_code ")).toBe(false);
     expect(isEssentialEmailTemplate("")).toBe(false);
+  });
+});
+
+describe("submission evidence validation", () => {
+  it("accepts task evidence ids without requiring a repository link", () => {
+    const parsed = taskSubmissionSchema.parse({
+      taskId: "00000000-0000-4000-8000-000000000001",
+      fileIds: ["00000000-0000-4000-8000-000000000002"],
+      explanation: "Attached the calculation and test output.",
+    });
+    expect(parsed.fileIds).toHaveLength(1);
+  });
+
+  it("rejects duplicate evidence ids", () => {
+    expect(() => taskSubmissionSchema.parse({
+      taskId: "00000000-0000-4000-8000-000000000001",
+      fileIds: ["00000000-0000-4000-8000-000000000002", "00000000-0000-4000-8000-000000000002"],
+    })).toThrow("Duplicate evidence files");
   });
 });
