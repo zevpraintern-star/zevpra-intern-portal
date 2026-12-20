@@ -21,7 +21,7 @@ export const GET = route(async (req) => {
       "Content-Disposition": `${inline ? "inline" : "attachment"}; filename="${asset.originalName.replace(/[^\w.-]/g, "_")}"`,
       "Cache-Control": "private, no-store, max-age=0",
       "X-Content-Type-Options": "nosniff",
-      "Content-Security-Policy": "default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; sandbox",
+      "Content-Security-Policy": "default-src 'none'; img-src 'self' data:; sandbox",
     },
   });
 });
