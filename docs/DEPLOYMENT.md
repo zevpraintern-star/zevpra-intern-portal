@@ -42,6 +42,10 @@ npm run preflight
 
 It validates the production environment without printing secret values. Treat warnings about `EMAIL_FROM`, `SENTRY_DSN` or `CORS_ALLOWED_ORIGINS` as deployment decisions, and fix every error before starting the app.
 
+## Continuous integration
+
+Every push and pull request targeting `main` runs `.github/workflows/ci.yml`. The workflow installs from the lockfile, generates Prisma Client, runs typechecking and unit tests, and verifies the production build. Database integration tests are intentionally not part of the public CI job because they create and remove records; run them separately against an isolated staging database with `RUN_DB_TESTS=1`.
+
 ## Background jobs
 
 Emails, certificate PDFs, GitHub repository checks and file scans run as jobs. Options (use at least one):
