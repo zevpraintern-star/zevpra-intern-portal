@@ -1,6 +1,6 @@
 # Internship Platform
 
-A free online internship platform for engineering students. Students sign up with an email code, pick a domain, complete its tasks, build a project, get it verified, and can then optionally buy a verified certificate for ₹50 by manual UPI payment. There is **no payment gateway**.
+A free online internship platform for engineering students. Students sign up with an email code, choose a domain, complete tasks, build a project and get it verified, then receive a certificate at no cost.
 
 The brand name (`Zevpra Intern`) is driven by one config (`src/lib/config/branding.ts` + env). Change `COMPANY_NAME` (or the `brand.company_name` setting in the admin panel) once and the whole app follows.
 
