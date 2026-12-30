@@ -82,29 +82,34 @@ export async function applyToProgram(studentId: string, input: z.infer<typeof ap
   if (!program) throw new NotFoundError("This internship is not open for applications.");
   if (program.endDate && program.endDate.getTime() < Date.now()) throw new ValidationError("Applications for this internship have closed.");
 
-  const existing = await prisma.application.findUnique({ where: { studentId_programId: { studentId, programId: program.id } }, select: { id: true, status: true } });
-  if (existing && existing.status !== "EXPIRED") {
-    throw new ConflictError("You have already applied to this internship.");
-  }
-
-  // Internships must be completed in sequence. A generated certificate is the
-  // proof that the previous internship was both completed and released.
-  // Retrying the same expired first attempt remains allowed.
-  const previousApplication = await prisma.application.findFirst({ where: { studentId }, select: { id: true } });
-  if (previousApplication && !existing) {
-    const issuedCertificate = await prisma.certificate.findFirst({
-      where: { studentId, status: "GENERATED" },
-      select: { id: true },
-    });
-    if (!issuedCertificate) {
-      throw new ForbiddenError("Complete your current internship and receive its completion certificate before applying to another internship.");
-    }
-  }
-
+  // Serialize application creation per student. Without this lock, two
+  // simultaneous requests can both observe no previous application and create
+  // two internships before either transaction commits.
   let application;
   try {
-    if (existing?.status === "EXPIRED") {
-      application = await prisma.$transaction(async (tx) => {
+    application = await prisma.$transaction(async (tx) => {
+      await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${`internship-application:${studentId}`}))`;
+
+      const existing = await tx.application.findUnique({ where: { studentId_programId: { studentId, programId: program.id } }, select: { id: true, status: true } });
+      if (existing && existing.status !== "EXPIRED") {
+        throw new ConflictError("You have already applied to this internship.");
+      }
+
+      // Internships must be completed in sequence. A generated certificate is
+      // the proof that the previous internship was completed and released.
+      // Retrying the same expired attempt remains allowed.
+      const previousApplication = await tx.application.findFirst({ where: { studentId }, select: { id: true } });
+      if (previousApplication && !existing) {
+        const issuedCertificate = await tx.certificate.findFirst({
+          where: { studentId, status: "GENERATED" },
+          select: { id: true },
+        });
+        if (!issuedCertificate) {
+          throw new ForbiddenError("Complete your current internship and receive its completion certificate before applying to another internship.");
+        }
+      }
+
+      if (existing?.status === "EXPIRED") {
         // An expired attempt is closed. Clear its unfinished work so a fresh
         // application receives fresh task and project deadlines.
         await tx.projectSubmission.deleteMany({ where: { studentId, project: { programId: program.id } } });
@@ -120,12 +125,12 @@ export async function applyToProgram(studentId: string, input: z.infer<typeof ap
             selectedProjectId: null, selectedProjectDueAt: null,
           },
         });
-      });
-    } else {
-      application = await prisma.application.create({
+      }
+
+      return tx.application.create({
         data: { studentId, programId: program.id, domainId: program.domainId, motivation: data.motivation, expiresAt: oneMonthFrom(new Date()) },
       });
-    }
+    });
   } catch (error) {
     if ((error as { code?: string }).code === "P2002") throw new ConflictError("You have already applied to this internship.");
     throw error;
