@@ -60,16 +60,17 @@ export async function listOpenPrograms(studentId: string) {
         },
       })
     : [];
-  const status = new Map(mine.map((a) => [a.programId, retryableApplicationStatuses.has(a.status) ? null : a.status]));
   const latest = mine[0];
+  const retryableProgramId = latest && retryableApplicationStatuses.has(latest.status) ? latest.programId : null;
+  const status = new Map(mine.map((a) => [a.programId, retryableApplicationStatuses.has(a.status) && a.programId === retryableProgramId ? null : a.status]));
   const canStartAnother = mine.length === 0 || (
     issuedCertificateCount > 0 && latest?.status === "APPROVED" && latest.completionStatus === "COMPLETED"
-  ) || latest?.status === "REJECTED" || latest?.status === "WITHDRAWN";
+  );
   return {
     programs: programs.map((p) => ({
       ...p,
       applicationStatus: status.get(p.id) ?? null,
-      canApply: canStartAnother || mine.some((a) => a.programId === p.id && retryableApplicationStatuses.has(a.status)),
+      canApply: canStartAnother || p.id === retryableProgramId,
     })),
     hasPreferredDomain: Boolean(profile?.preferredDomainId),
     canStartAnother,
@@ -108,6 +109,9 @@ export async function applyToProgram(studentId: string, input: z.infer<typeof ap
         orderBy: { createdAt: "desc" },
         select: { id: true, status: true, completionStatus: true },
       });
+      if (existing && retryableApplicationStatuses.has(existing.status) && previousApplication?.id !== existing.id) {
+        throw new ForbiddenError("Only the most recent closed internship can be reapplied for.");
+      }
       if (previousApplication && !existing) {
         const issuedCertificate = await tx.certificate.findFirst({
           where: { studentId, status: "GENERATED" },
