@@ -187,14 +187,16 @@ export const FALLBACK_EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> =
     key: "staff_invitation",
     name: "Staff invitation",
     subject: "Your {{roleTitle}} appointment at {{companyName}}",
-    bodyHtml: shell("Your staff appointment", [
+    bodyHtml: shell("Congratulations on your mentor appointment", [
       "Hello {{recipientName}},",
-      "You have been appointed as a <strong>{{roleTitle}}</strong> at {{companyName}}. We are pleased to welcome you to the team.",
-      "Use the secure link below to activate your account and choose your password. This link expires in {{expiryHours}} hours and can only be used once.",
-      "Your sign-in email is {{emailAddress}}. After setup, sign in at {{loginUrl}} using your email address and password. We will email you a one-time code to complete sign-in.",
+      "Congratulations! You have been appointed as a <strong>{{roleTitle}}</strong> at {{companyName}}. We are pleased to welcome you to the team.",
+      "Your account email is <strong>{{emailAddress}}</strong>. Use the secure password setup link below to create or change your password. This link expires in {{expiryHours}} hours and can only be used once.",
+      "After setting your password, visit the mentor login page at <a href=\"{{loginUrl}}\">{{loginUrl}}</a>. We will email you a one-time code to complete sign-in.",
+      "You can visit the website at <a href=\"{{websiteUrl}}\">{{websiteUrl}}</a>.",
+      "We look forward to your contribution as a mentor. Please keep your credentials private and never share one-time codes.",
       "For security, do not forward this invitation link.",
-    ], "Set up your account"),
-    bodyText: "Hello {{recipientName}},\n\nYou have been appointed as a {{roleTitle}} at {{companyName}}.\n\nYour sign-in email is {{emailAddress}}. Set your password using this one-time link within {{expiryHours}} hours: {{actionUrl}}\n\nAfter setup, sign in at {{loginUrl}} with your email and password. We will email you a one-time code to complete sign-in. Do not forward this invitation link.",
+    ], "Set up or change your password"),
+    bodyText: "Hello {{recipientName}},\n\nCongratulations! You have been appointed as a {{roleTitle}} at {{companyName}}.\n\nYour account email is {{emailAddress}}. Use this secure one-time link to set up or change your password within {{expiryHours}} hours: {{actionUrl}}\n\nAfter setting your password, sign in at {{loginUrl}}. We will email you a one-time code to complete sign-in.\n\nWebsite: {{websiteUrl}}\n\nWe look forward to your contribution as a mentor. Keep your credentials private and never share one-time codes. Do not forward this invitation link.",
   },
   security_alert: {
     key: "security_alert",

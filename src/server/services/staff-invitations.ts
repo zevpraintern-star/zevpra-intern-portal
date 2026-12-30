@@ -34,7 +34,8 @@ export async function issueStaffInvitation(user: { id: string; email: string; na
       emailAddress: user.email,
       expiryHours: INVITATION_TTL_HOURS,
       actionUrl,
-      loginUrl: `${branding.appUrl}/admin/login`,
+      loginUrl: `${branding.appUrl}/mentor/login`,
+      websiteUrl: branding.appUrl,
     },
   });
 
