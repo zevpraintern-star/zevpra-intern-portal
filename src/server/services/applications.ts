@@ -41,7 +41,7 @@ export async function listOpenPrograms(studentId: string) {
   const now = new Date();
   const [profile, mine, issuedCertificateCount] = await Promise.all([
     getPrisma().studentProfile.findUnique({ where: { userId: studentId }, select: { preferredDomainId: true } }),
-    getPrisma().application.findMany({ where: { studentId }, select: { programId: true, status: true } }),
+    getPrisma().application.findMany({ where: { studentId }, orderBy: { createdAt: "desc" }, select: { programId: true, status: true, completionStatus: true } }),
     getPrisma().certificate.count({ where: { studentId, status: "GENERATED" } }),
   ]);
   const programs = profile?.preferredDomainId
@@ -59,7 +59,10 @@ export async function listOpenPrograms(studentId: string) {
       })
     : [];
   const status = new Map(mine.map((a) => [a.programId, a.status === "EXPIRED" ? null : a.status]));
-  const canStartAnother = mine.length === 0 || issuedCertificateCount > 0;
+  const latest = mine[0];
+  const canStartAnother = mine.length === 0 || (
+    issuedCertificateCount > 0 && latest?.status === "APPROVED" && latest.completionStatus === "COMPLETED"
+  );
   return {
     programs: programs.map((p) => ({
       ...p,
@@ -98,13 +101,18 @@ export async function applyToProgram(studentId: string, input: z.infer<typeof ap
       // Internships must be completed in sequence. A generated certificate is
       // the proof that the previous internship was completed and released.
       // Retrying the same expired attempt remains allowed.
-      const previousApplication = await tx.application.findFirst({ where: { studentId }, select: { id: true } });
+      const previousApplication = await tx.application.findFirst({
+        where: { studentId },
+        orderBy: { createdAt: "desc" },
+        select: { id: true, status: true, completionStatus: true },
+      });
       if (previousApplication && !existing) {
         const issuedCertificate = await tx.certificate.findFirst({
           where: { studentId, status: "GENERATED" },
           select: { id: true },
         });
-        if (!issuedCertificate) {
+        const canStartAnother = issuedCertificate && previousApplication.status === "APPROVED" && previousApplication.completionStatus === "COMPLETED";
+        if (!canStartAnother) {
           throw new ForbiddenError("Complete your current internship and receive its completion certificate before applying to another internship.");
         }
       }
