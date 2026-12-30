@@ -10,7 +10,7 @@ import { Alert } from "@/components/ui/alert";
 import { requireStudentPage } from "@/lib/auth/guards";
 import { getPrisma } from "@/lib/db/prisma";
 import { formatDate } from "@/lib/utils/format";
-import { listOpenPrograms } from "@/server/services/applications";
+import { expireOverdueApplications, listOpenPrograms } from "@/server/services/applications";
 import { Flash } from "@/components/dashboard/flash";
 import { applyAction, withdrawAction } from "@/app/student/actions";
 import { SearchableRegion } from "@/components/dashboard/searchable-region";
@@ -18,6 +18,9 @@ import { SearchableRegion } from "@/components/dashboard/searchable-region";
 export default async function InternshipPage({ searchParams }: { searchParams: Promise<{ flash?: string }> }) {
   const { flash } = await searchParams;
   const student = await requireStudentPage();
+  // Expire unfinished internships before rendering so a stale cron run cannot
+  // leave a past-deadline internship looking active in the student portal.
+  await expireOverdueApplications();
   const [apps, open] = await Promise.all([
     getPrisma().application.findMany({ where: { studentId: student.userId }, orderBy: { createdAt: "desc" }, include: { program: { select: { title: true, durationLabel: true } }, domain: { select: { name: true } } } }),
     listOpenPrograms(student.userId),
@@ -52,6 +55,8 @@ export default async function InternshipPage({ searchParams }: { searchParams: P
       <h2 className="mb-3 mt-10 font-display text-lg font-semibold">Open internships</h2>
       {!open.hasPreferredDomain ? <EmptyState title="Choose your internship domain">Update your profile with your preferred domain to see matching internships. <Link className="text-primary underline" href="/student/profile">Update profile</Link></EmptyState>
       : available.length === 0 ? <EmptyState title="Nothing new to apply to right now" /> : (
+        <>
+        {!open.canStartAnother ? <Alert className="mb-4" variant="info" title="Complete your current internship first">You can apply for another internship after you successfully complete this one and receive its completion certificate.</Alert> : null}
         <SearchableRegion className="space-y-4" placeholder="Search internships, domains, skills…">
         <div className="grid gap-4 md:grid-cols-2">
           {available.map((p) => (
@@ -63,13 +68,14 @@ export default async function InternshipPage({ searchParams }: { searchParams: P
                 <ActionForm action={applyAction}>
                   <input type="hidden" name="programId" value={p.id} />
                   <TextArea label="Why this internship? (optional)" name="motivation" rows={2} maxLength={1000} />
-                  <SubmitButton>Apply for free</SubmitButton>
+                  <SubmitButton disabled={!p.canApply}>Apply for free</SubmitButton>
                 </ActionForm>
               </CardContent>
             </Card>
           ))}
         </div>
         </SearchableRegion>
+        </>
       )}
     </>
   );

@@ -112,6 +112,17 @@ export const FALLBACK_EMAIL_TEMPLATES: Record<string, EmailTemplateDefinition> =
     ], "Start my internship"),
     bodyText: "You registered for {{programTitle}}, but we have not recorded any task or project activity yet. Please start now. Your deadline is {{deadline}} and it is approaching. Work submitted after the deadline may receive reduced marks (10% of the applicable maximum marks). If you have a valid reason, contact {{supportEmail}}. Start: {{actionUrl}}",
   },
+  internship_deadline_warning: {
+    key: "internship_deadline_warning",
+    name: "Internship deadline warning",
+    subject: "Your {{programTitle}} internship closes tomorrow",
+    bodyHtml: shell("Your internship deadline is tomorrow", [
+      "Hello {{recipientName}},",
+      "Your <strong>{{programTitle}}</strong> internship will be cancelled tomorrow at {{deadline}} if it is not completed.",
+      "Please finish the required work before the deadline. After cancellation, you will need to submit a new application.",
+    ], "Open my internship"),
+    bodyText: "Your {{programTitle}} internship will be cancelled tomorrow at {{deadline}} if it is not completed. Finish the required work before the deadline. After cancellation, you will need to submit a new application: {{actionUrl}}",
+  },
   ambassador_eligibility: {
     key: "ambassador_eligibility",
     name: "Campus ambassador eligibility",

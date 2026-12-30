@@ -92,6 +92,16 @@ async function processDeadlineReminder(payload: Payload): Promise<void> {
 
 const HANDLERS: Record<string, (job: { id: string; payload: Payload }) => Promise<void>> = {
   EMAIL: async (job) => {
+    const payload = job.payload as { templateKey?: string; applicationId?: string };
+    if (payload.templateKey === "internship_deadline_warning" && payload.applicationId) {
+      const application = await getPrisma().application.findUnique({
+        where: { id: payload.applicationId },
+        select: { status: true, completionStatus: true, expiresAt: true },
+      });
+      // Do not warn students whose internship was completed, rejected, or
+      // already cancelled before the scheduled warning time.
+      if (!application || application.status !== "APPROVED" || application.completionStatus === "COMPLETED" || application.expiresAt <= new Date()) return;
+    }
     const result = await processEmailJob(job.id);
     // A message suppressed by essential-only mode is a successful no-op, not a failure,
     // so the job must not be retried.

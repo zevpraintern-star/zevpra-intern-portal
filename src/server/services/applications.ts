@@ -10,6 +10,8 @@ import { notifyAndEmail } from "@/server/services/notifications";
 import { taskScope } from "@/server/services/progress";
 import { deadlineAfterDays, taskDeadlineDays } from "@/lib/difficulty";
 import { enqueueJob } from "@/server/jobs/queue";
+import { getBranding } from "@/lib/config/branding";
+import { formatDateTime } from "@/lib/utils/format";
 
 export const applySchema = z.object({
   programId: uuidSchema,
@@ -37,9 +39,10 @@ function oneMonthFrom(date: Date): Date {
 /** Published programs a student can still apply to. */
 export async function listOpenPrograms(studentId: string) {
   const now = new Date();
-  const [profile, mine] = await Promise.all([
+  const [profile, mine, issuedCertificateCount] = await Promise.all([
     getPrisma().studentProfile.findUnique({ where: { userId: studentId }, select: { preferredDomainId: true } }),
     getPrisma().application.findMany({ where: { studentId }, select: { programId: true, status: true } }),
+    getPrisma().certificate.count({ where: { studentId, status: "GENERATED" } }),
   ]);
   const programs = profile?.preferredDomainId
     ? await getPrisma().internshipProgram.findMany({
@@ -56,9 +59,16 @@ export async function listOpenPrograms(studentId: string) {
       })
     : [];
   const status = new Map(mine.map((a) => [a.programId, a.status === "EXPIRED" ? null : a.status]));
+  const canStartAnother = mine.length === 0 || issuedCertificateCount > 0;
   return {
-    programs: programs.map((p) => ({ ...p, applicationStatus: status.get(p.id) ?? null })),
+    programs: programs.map((p) => ({
+      ...p,
+      applicationStatus: status.get(p.id) ?? null,
+      canApply: canStartAnother || mine.some((a) => a.programId === p.id && a.status === "EXPIRED"),
+    })),
     hasPreferredDomain: Boolean(profile?.preferredDomainId),
+    canStartAnother,
+    hasIssuedCertificate: issuedCertificateCount > 0,
   };
 }
 
@@ -75,6 +85,20 @@ export async function applyToProgram(studentId: string, input: z.infer<typeof ap
   const existing = await prisma.application.findUnique({ where: { studentId_programId: { studentId, programId: program.id } }, select: { id: true, status: true } });
   if (existing && existing.status !== "EXPIRED") {
     throw new ConflictError("You have already applied to this internship.");
+  }
+
+  // Internships must be completed in sequence. A generated certificate is the
+  // proof that the previous internship was both completed and released.
+  // Retrying the same expired first attempt remains allowed.
+  const previousApplication = await prisma.application.findFirst({ where: { studentId }, select: { id: true } });
+  if (previousApplication && !existing) {
+    const issuedCertificate = await prisma.certificate.findFirst({
+      where: { studentId, status: "GENERATED" },
+      select: { id: true },
+    });
+    if (!issuedCertificate) {
+      throw new ForbiddenError("Complete your current internship and receive its completion certificate before applying to another internship.");
+    }
   }
 
   let application;
@@ -166,13 +190,32 @@ export async function decideApplication(
       where: { id: data.applicationId },
       select: {
         id: true, studentId: true, programId: true, domainId: true,
+        expiresAt: true,
         program: { select: { title: true } },
         student: { select: { email: true, name: true } },
       },
     });
 
     let assigned = 0;
-    if (data.decision === "APPROVED") assigned = await assignPublishedTasks(tx, application);
+    if (data.decision === "APPROVED") {
+      assigned = await assignPublishedTasks(tx, application);
+      await enqueueJob("EMAIL", {
+        to: application.student.email,
+        templateKey: "internship_deadline_warning",
+        userId: application.studentId,
+        applicationId: application.id,
+        variables: {
+          recipientName: application.student.name ?? "Student",
+          programTitle: application.program.title,
+          deadline: formatDateTime(application.expiresAt),
+          actionUrl: `${getBranding().appUrl}/student/internship`,
+        },
+      }, {
+        dedupeKey: `internship-deadline-warning:${application.id}`,
+        runAt: new Date(application.expiresAt.getTime() - 24 * 60 * 60 * 1000),
+        priority: 1,
+      }, tx);
+    }
     return { application, assigned };
   });
 
@@ -282,6 +325,43 @@ export async function expireOverdueApplications(): Promise<number> {
     data: { status: "EXPIRED", completionStatus: "DROPPED" },
   });
   return result.count;
+}
+
+/** Ensures older approved applications also receive the one-day warning after deployment. */
+export async function queueUpcomingDeadlineWarnings(now = new Date()): Promise<number> {
+  const prisma = getPrisma();
+  const applications = await prisma.application.findMany({
+    where: {
+      status: "APPROVED",
+      completionStatus: "IN_PROGRESS",
+      expiresAt: { gt: now, lte: new Date(now.getTime() + 24 * 60 * 60_000) },
+    },
+    select: {
+      id: true, studentId: true, expiresAt: true,
+      program: { select: { title: true } },
+      student: { select: { email: true, name: true } },
+    },
+  });
+
+  for (const application of applications) {
+    await enqueueJob("EMAIL", {
+      to: application.student.email,
+      templateKey: "internship_deadline_warning",
+      userId: application.studentId,
+      applicationId: application.id,
+      variables: {
+        recipientName: application.student.name ?? "Student",
+        programTitle: application.program.title,
+        deadline: formatDateTime(application.expiresAt),
+        actionUrl: `${getBranding().appUrl}/student/internship`,
+      },
+    }, {
+      dedupeKey: `internship-deadline-warning:${application.id}`,
+      runAt: now,
+      priority: 1,
+    });
+  }
+  return applications.length;
 }
 
 /** Returns the student's application for a task/project program, closing it if expired. */

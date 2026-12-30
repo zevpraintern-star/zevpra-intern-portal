@@ -8,20 +8,26 @@ import { Alert } from "@/components/ui/alert";
 import { requireStudentPage } from "@/lib/auth/guards";
 import { getPrisma } from "@/lib/db/prisma";
 import { formatDate } from "@/lib/utils/format";
-import { getActiveApplication } from "@/server/services/applications";
+import { expireOverdueApplications, getActiveApplication } from "@/server/services/applications";
 import { computeProgress } from "@/server/services/progress";
 
 export default async function DashboardPage({ searchParams }: { searchParams: Promise<{ app?: string }> }) {
   const student = await requireStudentPage();
   const { app } = await searchParams;
+  await expireOverdueApplications();
   const { active } = await getActiveApplication(student.userId, app);
-  const [pending, recent, eligibleApplication] = await Promise.all([
+  const [pending, recent, eligibleApplication, expiredApplications] = await Promise.all([
     getPrisma().application.findFirst({ where: { studentId: student.userId, status: "PENDING" }, include: { program: { select: { title: true } } } }),
     getPrisma().notification.findMany({ where: { userId: student.userId }, orderBy: { createdAt: "desc" }, take: 4 }),
     getPrisma().application.findFirst({
       where: { studentId: student.userId, certificateEligibleAt: { not: null } },
       orderBy: { certificateEligibleAt: "desc" },
       select: { id: true, certificates: { select: { status: true } } },
+    }),
+    getPrisma().application.findMany({
+      where: { studentId: student.userId, status: "EXPIRED" },
+      orderBy: { updatedAt: "desc" },
+      include: { program: { select: { title: true, durationLabel: true } }, domain: { select: { name: true } } },
     }),
   ]);
 
@@ -36,6 +42,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
             <Button asChild className="mt-3"><Link href="/student/internship">Browse internships</Link></Button>
           </EmptyState>
         )}
+        {expiredApplications.length > 0 ? <ExpiredInternships applications={expiredApplications} /> : null}
       </>
     );
   }
@@ -79,6 +86,29 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
           )}
         </CardContent>
       </Card>
+      <ExpiredInternships applications={expiredApplications} />
     </>
+  );
+}
+
+function ExpiredInternships({ applications }: { applications: Array<{ id: string; expiresAt: Date; program: { title: string; durationLabel: string }; domain: { name: string } }> }) {
+  if (applications.length === 0) return null;
+  return (
+    <Card className="mt-6">
+      <CardHeader><CardTitle>Expired internships</CardTitle></CardHeader>
+      <CardContent className="space-y-3">
+        {applications.map((application) => (
+          <div key={application.id} className="flex flex-wrap items-center justify-between gap-3 rounded-lg border p-3">
+            <div>
+              <p className="font-medium">{application.program.title}</p>
+              <p className="text-sm text-muted-foreground">{application.domain.name} · {application.program.durationLabel}</p>
+              <p className="text-sm text-destructive">Canceled after deadline: {formatDate(application.expiresAt)}</p>
+            </div>
+            <StatusBadge value="EXPIRED" />
+          </div>
+        ))}
+        <p className="text-sm text-muted-foreground">These internships are closed. Apply again from the internship page to restart one.</p>
+      </CardContent>
+    </Card>
   );
 }
