@@ -36,6 +36,8 @@ function oneMonthFrom(date: Date): Date {
   return result;
 }
 
+const retryableApplicationStatuses = new Set(["EXPIRED", "REJECTED", "WITHDRAWN"]);
+
 /** Published programs a student can still apply to. */
 export async function listOpenPrograms(studentId: string) {
   const now = new Date();
@@ -58,16 +60,16 @@ export async function listOpenPrograms(studentId: string) {
         },
       })
     : [];
-  const status = new Map(mine.map((a) => [a.programId, a.status === "EXPIRED" ? null : a.status]));
+  const status = new Map(mine.map((a) => [a.programId, retryableApplicationStatuses.has(a.status) ? null : a.status]));
   const latest = mine[0];
   const canStartAnother = mine.length === 0 || (
     issuedCertificateCount > 0 && latest?.status === "APPROVED" && latest.completionStatus === "COMPLETED"
-  );
+  ) || latest?.status === "REJECTED" || latest?.status === "WITHDRAWN";
   return {
     programs: programs.map((p) => ({
       ...p,
       applicationStatus: status.get(p.id) ?? null,
-      canApply: canStartAnother || mine.some((a) => a.programId === p.id && a.status === "EXPIRED"),
+      canApply: canStartAnother || mine.some((a) => a.programId === p.id && retryableApplicationStatuses.has(a.status)),
     })),
     hasPreferredDomain: Boolean(profile?.preferredDomainId),
     canStartAnother,
@@ -94,7 +96,7 @@ export async function applyToProgram(studentId: string, input: z.infer<typeof ap
       await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${`internship-application:${studentId}`}))`;
 
       const existing = await tx.application.findUnique({ where: { studentId_programId: { studentId, programId: program.id } }, select: { id: true, status: true } });
-      if (existing && existing.status !== "EXPIRED") {
+      if (existing && !retryableApplicationStatuses.has(existing.status)) {
         throw new ConflictError("You have already applied to this internship.");
       }
 
@@ -117,9 +119,9 @@ export async function applyToProgram(studentId: string, input: z.infer<typeof ap
         }
       }
 
-      if (existing?.status === "EXPIRED") {
-        // An expired attempt is closed. Clear its unfinished work so a fresh
-        // application receives fresh task and project deadlines.
+      if (existing && retryableApplicationStatuses.has(existing.status)) {
+        // A closed/rejected/withdrawn attempt is reset so a fresh application
+        // receives fresh review state, task assignments and deadlines.
         await tx.projectSubmission.deleteMany({ where: { studentId, project: { programId: program.id } } });
         await tx.taskSubmission.deleteMany({ where: { studentId, task: { programId: program.id } } });
         await tx.taskAssignment.deleteMany({ where: { studentId, task: { programId: program.id } } });
