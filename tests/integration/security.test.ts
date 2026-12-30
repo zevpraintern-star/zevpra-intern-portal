@@ -43,7 +43,7 @@ d("SQL injection safety", () => {
 });
 
 d("RBAC: permissions come from the database role matrix", () => {
-  const make = async (role: "MENTOR" | "ADMIN" | "SUPER_ADMIN") => {
+  const make = async (role: "MENTOR" | "SUPER_ADMIN") => {
     const r = await getPrisma().role.findUniqueOrThrow({ where: { key: role } });
     const user = await getPrisma().user.create({ data: { email: `${role.toLowerCase()}-${tag}@test.dev`, name: role, status: "ACTIVE" } });
     await getPrisma().userRole.create({ data: { userId: user.id, roleId: r.id } });
@@ -60,7 +60,7 @@ d("RBAC: permissions come from the database role matrix", () => {
   });
   it("an admin can verify payments but not manage super-admin things", async () => {
     const { loadStaffContext, can } = await import("@/lib/auth/guards");
-    const u = await make("ADMIN"); created.push(u.id);
+    const u = await make("SUPER_ADMIN"); created.push(u.id);
     const staff = await loadStaffContext({ id: "s", user: u } as never);
     expect(can(staff!, "admins.manage")).toBe(false);
     expect(can(staff!, "settings.manage")).toBe(false);

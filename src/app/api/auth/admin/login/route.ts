@@ -34,7 +34,7 @@ export const POST = route(async (req, _ctx, meta) => {
     where: { email },
     select: { id: true, status: true, passwordHash: true, failedLoginCount: true, lockedUntil: true, roles: { select: { role: { select: { key: true } } } } },
   });
-  const isStaff = Boolean(user?.roles.some((r) => ["MENTOR", "ADMIN", "SUPER_ADMIN"].includes(r.role.key)));
+  const isStaff = Boolean(user?.roles.some((r) => ["MENTOR", "SUPER_ADMIN"].includes(r.role.key)));
 
   if (user?.lockedUntil && user.lockedUntil.getTime() > Date.now()) {
     throw new RateLimitError("This account is temporarily locked after repeated failures. Try again later.", Math.ceil((user.lockedUntil.getTime() - Date.now()) / 1000));

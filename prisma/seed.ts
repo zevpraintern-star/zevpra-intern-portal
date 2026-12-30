@@ -108,32 +108,12 @@ const ROLE_MATRIX: Record<string, string[]> = {
     "projects.review",
     "announcements.manage",
   ],
-  ADMIN: [
-    "admin.dashboard.view",
-    "students.view",
-    "students.manage",
-    "students.export",
-    "domains.manage",
-    "programs.manage",
-    "tasks.manage",
-    "tasks.review",
-    "projects.manage",
-    "projects.review",
-    "applications.review",
-    "completions.review",
-    "certificates.issue",
-    "announcements.manage",
-    "content.manage",
-    "security.view",
-    "messages.manage",
-  ],
   SUPER_ADMIN: PERMISSIONS.map((permission) => permission.key),
 };
 
 const ROLE_NAMES: Record<string, string> = {
   STUDENT: "Student",
   MENTOR: "Mentor",
-  ADMIN: "Administrator",
   SUPER_ADMIN: "Super Administrator",
 };
 

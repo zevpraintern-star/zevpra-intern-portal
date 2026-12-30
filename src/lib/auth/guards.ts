@@ -5,8 +5,8 @@ import { rotateSessionIfStale } from "@/lib/auth/rotation";
 import { getSession, type ActiveSession } from "@/lib/auth/session";
 import { getPrisma } from "@/lib/db/prisma";
 
-export type StaffRole = "MENTOR" | "ADMIN" | "SUPER_ADMIN";
-const STAFF_ROLES: readonly string[] = ["MENTOR", "ADMIN", "SUPER_ADMIN"];
+export type StaffRole = "MENTOR" | "SUPER_ADMIN";
+const STAFF_ROLES: readonly string[] = ["MENTOR", "SUPER_ADMIN"];
 
 /**
  * Permission catalogue for a set of roles. Queried on each request (a staff member's
@@ -64,7 +64,7 @@ export async function loadStaffContext(session: ActiveSession): Promise<StaffCon
   if (roles.length === 0) return null;
   const isSuperAdmin = roles.includes("SUPER_ADMIN");
   const permissionKeys = await cachedRolePermissions(roles);
-  const primaryRole: StaffRole = isSuperAdmin ? "SUPER_ADMIN" : roles.includes("ADMIN") ? "ADMIN" : "MENTOR";
+  const primaryRole: StaffRole = isSuperAdmin ? "SUPER_ADMIN" : "MENTOR";
   return {
     userId: session.user.id,
     email: session.user.email,

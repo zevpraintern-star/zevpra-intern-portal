@@ -24,14 +24,14 @@ export const POST = route(async (req, _ctx, meta) => {
     select: { id: true, name: true, email: true, status: true, lastLoginIp: true, roles: { select: { role: { select: { key: true } } } } },
   });
   const roles = user?.roles.map((r) => r.role.key) ?? [];
-  if (!user || user.status !== "ACTIVE" || !roles.some((r) => ["MENTOR", "ADMIN", "SUPER_ADMIN"].includes(r))) throw new UnauthenticatedError("Invalid or expired code.");
+  if (!user || user.status !== "ACTIVE" || !roles.some((r) => ["MENTOR", "SUPER_ADMIN"].includes(r))) throw new UnauthenticatedError("Invalid or expired code.");
 
   const newNetwork = Boolean(user.lastLoginIp && user.lastLoginIp !== meta.ipAddress);
   await prisma.user.update({ where: { id: user.id }, data: { lastLoginAt: new Date(), lastLoginIp: meta.ipAddress.slice(0, 45), failedLoginCount: 0 } });
   const { token } = await createSession({ userId: user.id, kind: "ADMIN", ipAddress: meta.ipAddress, userAgent: meta.userAgent });
   await setSessionCookie(token, "ADMIN");
 
-  const role = roles.includes("SUPER_ADMIN") ? "SUPER_ADMIN" : roles.includes("ADMIN") ? "ADMIN" : "MENTOR";
+  const role = roles.includes("SUPER_ADMIN") ? "SUPER_ADMIN" : "MENTOR";
   await audit({ userId: user.id, role, ...meta }, "ADMIN_LOGIN", "User", user.id, { newNetwork });
   if (newNetwork) {
     await securityEvent("SUSPICIOUS_ADMIN_LOGIN", "LOW", { userId: user.id, email: user.email, ipAddress: meta.ipAddress, userAgent: meta.userAgent, detail: { reason: "new_network" } });

@@ -12,7 +12,7 @@ export const POST = route(async (_req, _ctx, meta) => {
   if (admin) {
     await revokeSession(admin.id, "admin_logout");
     await clearSessionCookie("ADMIN");
-    await audit({ userId: admin.user.id, role: "ADMIN", ...meta }, "ADMIN_LOGOUT", "User", admin.user.id);
+    await audit({ userId: admin.user.id, role: admin.user.roles.some((item) => item.role.key === "SUPER_ADMIN") ? "SUPER_ADMIN" : "MENTOR", ...meta }, "ADMIN_LOGOUT", "User", admin.user.id);
   }
   return apiSuccess({ message: "Logged out successfully" });
 });

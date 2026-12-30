@@ -74,7 +74,7 @@ d("internship flow (real database)", () => {
 
   it("approving assigns tasks, and a second decision cannot double-process", async () => {
     const { decideApplication } = await import("@/server/services/applications");
-    await decideApplication({ userId: adminId, role: "ADMIN" }, { applicationId: aliceApp, decision: "APPROVED" });
+    await decideApplication({ userId: adminId, role: "SUPER_ADMIN" }, { applicationId: aliceApp, decision: "APPROVED" });
     expect(await prisma().taskAssignment.count({ where: { studentId: alice.id } })).toBe(2);
     await expect(decideApplication({ userId: adminId }, { applicationId: aliceApp, decision: "REJECTED", reason: "too late now" })).rejects.toMatchObject({ code: "CONFLICT" });
   });
@@ -118,7 +118,7 @@ d("internship flow (real database)", () => {
     const sub = await submitProject(alice.id, aliceApp, { projectId: projectA, githubUrl: "https://github.com/alice/final", liveUrl: "https://alice-demo.vercel.app" }, {});
     await expect(selectProject(alice.id, { applicationId: aliceApp, projectId: projectB }, {})).rejects.toMatchObject({ code: "CONFLICT" });
 
-    await reviewProjectSubmission({ userId: adminId, role: "ADMIN" }, { submissionId: sub.id, decision: "APPROVED", feedback: "Verified, nicely done" });
+    await reviewProjectSubmission({ userId: adminId, role: "SUPER_ADMIN" }, { submissionId: sub.id, decision: "APPROVED", feedback: "Verified, nicely done" });
     const completed = await prisma().internshipCompletion.findUniqueOrThrow({ where: { applicationId: aliceApp } });
     expect(completed.status).toBe("APPROVED");
   });

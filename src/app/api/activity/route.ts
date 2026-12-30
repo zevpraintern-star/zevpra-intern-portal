@@ -19,7 +19,7 @@ export const POST = route(async (req, _ctx, meta) => {
   if (!body.path.startsWith(`${allowedPrefix}/`)) throw new ValidationError("Invalid activity path.");
   const role = isAdmin
     ? session.user.roles.some((item) => item.role.key === "SUPER_ADMIN") ? "SUPER_ADMIN"
-      : session.user.roles.some((item) => item.role.key === "ADMIN") ? "ADMIN" : "MENTOR"
+      : "MENTOR"
     : "STUDENT";
   await securityEvent("USER_ACTIVITY", "LOW", {
     userId: session.user.id,

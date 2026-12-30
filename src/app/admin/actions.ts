@@ -546,7 +546,7 @@ const strongPassword = z.string().min(12, "Use at least 12 characters.").max(128
 export async function createStaffAction(_: ActionState, form: FormData): Promise<ActionState> {
   return runAction(async () => {
     const { staff, actor } = await ctx("admins.manage");
-    const data = z.object({ email: z.string().trim().toLowerCase().email().max(255), name: z.string().trim().min(2).max(120), role: z.enum(["MENTOR", "ADMIN", "SUPER_ADMIN"]), password: z.string().max(128).optional() })
+    const data = z.object({ email: z.string().trim().toLowerCase().email().max(255), name: z.string().trim().min(2).max(120), role: z.enum(["MENTOR", "SUPER_ADMIN"]), password: z.string().max(128).optional() })
       .parse({ email: str(form, "email"), name: str(form, "name"), role: str(form, "role"), password: str(form, "password") });
     const existing = await getPrisma().user.findUnique({
       where: { email: data.email },
@@ -566,7 +566,7 @@ export async function createStaffAction(_: ActionState, form: FormData): Promise
       }
       throw new ConflictError("This email belongs to a deleted account. A super administrator can restore it as a mentor by creating a mentor invitation.");
     }
-    if (existing?.roles.some((r) => ["STUDENT", "MENTOR", "ADMIN", "SUPER_ADMIN"].includes(r.role.key)) && !restoringDeletedMentor && !promotingExistingStudent) {
+    if (existing?.roles.some((r) => ["STUDENT", "MENTOR", "SUPER_ADMIN"].includes(r.role.key)) && !restoringDeletedMentor && !promotingExistingStudent) {
       if (data.role === "MENTOR" && existing.roles.some((r) => r.role.key === "STUDENT") && !staff.isSuperAdmin) {
         throw new ForbiddenError("Only a super administrator can appoint an existing student as a mentor.");
       }
@@ -624,10 +624,10 @@ export async function changeStaffRoleAction(_: ActionState, form: FormData): Pro
   return runAction(async () => {
     const { staff, actor } = await ctx("admins.manage");
     const userId = z.string().uuid().parse(str(form, "userId"));
-    const roleKey = z.enum(["MENTOR", "ADMIN", "SUPER_ADMIN"]).parse(str(form, "role"));
+    const roleKey = z.enum(["MENTOR", "SUPER_ADMIN"]).parse(str(form, "role"));
     if (userId === staff.userId) throw new ForbiddenError("You cannot change your own role.");
     const prisma = getPrisma();
-    const current = await prisma.userRole.findMany({ where: { userId, role: { key: { in: ["MENTOR", "ADMIN", "SUPER_ADMIN"] } } }, include: { role: true } });
+    const current = await prisma.userRole.findMany({ where: { userId, role: { key: { in: ["MENTOR", "SUPER_ADMIN"] } } }, include: { role: true } });
     if (current.length === 0) throw new NotFoundError("Staff account not found.");
     if (current.some((r) => r.role.key === "SUPER_ADMIN") && roleKey !== "SUPER_ADMIN") {
       const supers = await prisma.userRole.count({ where: { role: { key: "SUPER_ADMIN" }, user: { status: "ACTIVE" } } });
@@ -655,7 +655,7 @@ export async function removeStaffAccessAction(_: ActionState, form: FormData): P
 
     const prisma = getPrisma();
     const current = await prisma.userRole.findMany({
-      where: { userId, role: { key: { in: ["MENTOR", "ADMIN", "SUPER_ADMIN"] } } },
+      where: { userId, role: { key: { in: ["MENTOR", "SUPER_ADMIN"] } } },
       include: { role: true },
     });
     if (current.length === 0) throw new NotFoundError("Staff account not found.");
@@ -686,7 +686,7 @@ export async function setStaffStatusAction(_: ActionState, form: FormData): Prom
     const userId = z.string().uuid().parse(str(form, "userId"));
     const status = z.enum(["ACTIVE", "SUSPENDED"]).parse(str(form, "status"));
     if (userId === staff.userId) throw new ForbiddenError("You cannot suspend yourself.");
-    const target = await getPrisma().user.findFirst({ where: { id: userId, roles: { some: { role: { key: { in: ["MENTOR", "ADMIN", "SUPER_ADMIN"] } } } } }, include: { roles: { include: { role: true } } } });
+    const target = await getPrisma().user.findFirst({ where: { id: userId, roles: { some: { role: { key: { in: ["MENTOR", "SUPER_ADMIN"] } } } } }, include: { roles: { include: { role: true } } } });
     if (!target) throw new NotFoundError("Staff account not found.");
     if (status === "SUSPENDED" && target.roles.some((r) => r.role.key === "SUPER_ADMIN") && (await getPrisma().userRole.count({ where: { role: { key: "SUPER_ADMIN" }, user: { status: "ACTIVE" } } })) <= 1) throw new ConflictError("There must always be at least one active super administrator.");
     await getPrisma().user.update({ where: { id: userId }, data: { status } });

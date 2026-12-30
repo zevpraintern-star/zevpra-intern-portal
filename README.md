@@ -69,8 +69,8 @@ Business logic lives in `src/server/services`; pages and API routes are thin. Ev
 |---|---|
 | STUDENT | Their own profile, applications, tasks, project, certificate. |
 | MENTOR | View students, review task submissions, leave project feedback, announcements. |
-| ADMIN | Everything operational: approve applications, **verify projects**, content, exports. |
-| SUPER_ADMIN | Also: certificate revocation, creating and managing admins. |
+| MENTOR | Reviews tasks and projects and manages assigned mentor work. |
+| SUPER_ADMIN | Full operational access, including approvals, certificate controls and staff management. |
 
 The permission matrix is seeded into the database and checked server-side by `requireStaff(permission)`.
 

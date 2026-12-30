@@ -27,10 +27,10 @@ vi.mock("@/lib/auth/guards", () => ({
     email: "a@test.dev",
     name: "Admin",
     sessionId: "sess_a",
-    roles: ["ADMIN"],
+    roles: ["SUPER_ADMIN"],
     permissions: staffPermissions,
     isSuperAdmin: false,
-    primaryRole: "ADMIN",
+    primaryRole: "SUPER_ADMIN",
   }),
   can: (_staff: unknown, permission: string) => staffPermissions.has(permission),
 }));

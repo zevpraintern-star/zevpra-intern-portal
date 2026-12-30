@@ -34,7 +34,6 @@ enum UserStatus {
 enum RoleKey {
   STUDENT
   MENTOR
-  ADMIN
   SUPER_ADMIN
 }
 
