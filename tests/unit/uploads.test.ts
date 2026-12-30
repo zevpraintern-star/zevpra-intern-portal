@@ -1,5 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { NextRequest } from "next/server";
+import { PayloadTooLargeError } from "@/lib/api/errors";
 
 /**
  * Student task/project evidence uploads are allowed; staff-only purposes remain
@@ -41,7 +42,8 @@ vi.mock("@/lib/redis/rate-limit", () => ({
 }));
 
 vi.mock("@/lib/storage/storage-service", () => ({
-  validateUpload: ({ originalName }: { originalName: string }) => {
+  validateUpload: ({ originalName, sizeBytes, maxBytes }: { originalName: string; sizeBytes: number; maxBytes?: number }) => {
+    if (maxBytes !== undefined && sizeBytes > maxBytes) throw new PayloadTooLargeError("Evidence files must be 5 KB or smaller.");
     const ext = originalName.slice(originalName.lastIndexOf(".")).toLowerCase();
     if (![".png", ".jpg", ".jpeg", ".webp", ".pdf"].includes(ext)) {
       throw new Error("Allowed file types: .png, .jpg, .jpeg, .webp, .pdf.");
@@ -68,9 +70,11 @@ const importPost = () => import("@/app/api/uploads/route").then((m) => m.POST);
 /** A 1x1 PNG that sniffs correctly as image/png. */
 const PNG_BYTES = new Uint8Array([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 0x00, 0x00, 0x00, 0x0d, 0x49, 0x48, 0x44, 0x52]);
 
-function buildRequest(purpose: string): NextRequest {
+function buildRequest(purpose: string, size = PNG_BYTES.length): NextRequest {
   const form = new FormData();
-  form.set("file", new File([PNG_BYTES], "shot.png", { type: "image/png" }));
+  const bytes = new Uint8Array(size);
+  bytes.set(PNG_BYTES);
+  form.set("file", new File([bytes], "shot.png", { type: "image/png" }));
   form.set("purpose", purpose);
   return new NextRequest("http://localhost:3000/api/uploads", {
     method: "POST",
@@ -110,6 +114,13 @@ describe("upload purpose restriction", () => {
       expect(body.error.code).toBe("VALIDATION_FAILED");
     }
     expect(saved).toEqual([{ purpose: "PROJECT_FILE", ownerUserId: "user_s" }]);
+  });
+
+  it("rejects evidence files larger than 5 KB", async () => {
+    const POST = await importPost();
+    const res = await POST(buildRequest("TASK_SUBMISSION", 5 * 1024 + 1), {} as never);
+    expect(res.status).toBe(413);
+    expect(saved).toEqual([]);
   });
 
   it("rejects an unknown purpose string", async () => {

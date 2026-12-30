@@ -79,7 +79,7 @@ export default async function TaskPage({ params, searchParams }: { params: Promi
               {(type === "LIVE_URL" || type === "MIXED") ? <TextField label="Live URL" name="liveUrl" placeholder="https://" /> : null}
               {(type === "TEXT" || type === "MIXED") ? <TextArea label="Your answer" name="textAnswer" rows={6} /> : null}
               <TextArea label="What did you do? (explanation)" name="explanation" rows={3} hint="Min 10 characters. Mention what you learned or struggled with." />
-              <FileField label="Evidence files" name="fileIds" purpose="TASK_SUBMISSION" multiple accept="image/png,image/jpeg,image/webp,application/pdf,text/plain" hint="Attach screenshots, test output, calculations, diagrams or other evidence. Maximum 8 files." />
+              <FileField label="Evidence files" name="fileIds" purpose="TASK_SUBMISSION" multiple maxFiles={8} maxSizeBytes={5 * 1024} accept="image/png,image/jpeg,image/webp,application/pdf" hint="Attach screenshots, test output, calculations, diagrams or other evidence. Maximum 8 files, 5 KB per file." />
               <SubmitButton pendingLabel="Submitting…">Submit for review</SubmitButton>
             </ActionForm>
           )}

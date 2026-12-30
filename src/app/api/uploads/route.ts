@@ -8,7 +8,7 @@ import { can, loadStaffContext } from "@/lib/auth/guards";
 import { getSession } from "@/lib/auth/session";
 import { getEnv } from "@/lib/config/env";
 import { consumeRateLimit, rateLimits } from "@/lib/redis/rate-limit";
-import { extensionMatches, scanBuffer, sniffMime } from "@/lib/security/file-scan";
+import { EVIDENCE_MAX_BYTES, extensionMatches, scanBuffer, sniffMime } from "@/lib/security/file-scan";
 import { saveUpload, validateUpload, type FilePurpose } from "@/lib/storage/storage-service";
 import { securityEvent } from "@/server/services/audit";
 import { enqueueJob, kickJobs } from "@/server/jobs/queue";
@@ -47,7 +47,13 @@ export const POST = route(async (req, _ctx, meta) => {
   if (!limit.allowed) throw new RateLimitError("Too many uploads. Please wait a moment.", limit.retryAfterSeconds);
 
   const body = Buffer.from(await file.arrayBuffer());
-  const { extension } = validateUpload({ originalName: file.name, mimeType: file.type, sizeBytes: body.byteLength });
+  const evidenceUpload = purpose === "TASK_SUBMISSION" || purpose === "PROJECT_FILE";
+  const { extension } = validateUpload({
+    originalName: file.name,
+    mimeType: file.type,
+    sizeBytes: body.byteLength,
+    ...(evidenceUpload ? { maxBytes: EVIDENCE_MAX_BYTES } : {}),
+  });
 
   // The declared type and extension are attacker-controlled: trust only the bytes.
   const sniffed = sniffMime(body);

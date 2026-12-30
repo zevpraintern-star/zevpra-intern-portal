@@ -4,6 +4,9 @@
  */
 export type SniffedType = "image/jpeg" | "image/png" | "image/webp" | "application/pdf";
 
+/** Evidence is intentionally tiny to keep free-tier storage bounded. */
+export const EVIDENCE_MAX_BYTES = 5 * 1024;
+
 export function sniffMime(buffer: Buffer): SniffedType | null {
   if (buffer.length < 12) return null;
   if (buffer[0] === 0xff && buffer[1] === 0xd8 && buffer[2] === 0xff) return "image/jpeg";

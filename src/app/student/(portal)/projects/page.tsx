@@ -499,8 +499,10 @@ export default async function ProjectsPage({
                     name="fileIds"
                     purpose="PROJECT_FILE"
                     multiple
-                    accept="image/png,image/jpeg,image/webp,application/pdf,text/plain"
-                    hint="Attach screenshots, test output, diagrams, calculations or inspection records. Maximum 8 files."
+                    maxFiles={8}
+                    maxSizeBytes={5 * 1024}
+                    accept="image/png,image/jpeg,image/webp,application/pdf"
+                    hint="Attach screenshots, test output, diagrams, calculations or inspection records. Maximum 8 files, 5 KB per file."
                   />
 
                   <SubmitButton pendingLabel="Submitting…">

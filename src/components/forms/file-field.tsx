@@ -14,9 +14,9 @@ interface Uploaded { id: string; name: string; size: number }
  * on the server) and submits only the returned file ids with the form.
  */
 export function FileField({
-  label, name, purpose, accept = "image/png,image/jpeg,image/webp,application/pdf", multiple = false, required = false, hint, maxSizeBytes,
+  label, name, purpose, accept = "image/png,image/jpeg,image/webp,application/pdf", multiple = false, required = false, hint, maxSizeBytes, maxFiles,
 }: {
-  label: string; name: string; purpose: string; accept?: string; multiple?: boolean; required?: boolean; hint?: string; maxSizeBytes?: number;
+  label: string; name: string; purpose: string; accept?: string; multiple?: boolean; required?: boolean; hint?: string; maxSizeBytes?: number; maxFiles?: number;
 }) {
   const [files, setFiles] = useState<Uploaded[]>([]);
   const [busy, setBusy] = useState(false);
@@ -28,6 +28,9 @@ export function FileField({
     setError(null);
     setBusy(true);
     try {
+      if (maxFiles !== undefined && files.length + list.length > maxFiles) {
+        throw new Error(`You can attach a maximum of ${maxFiles} files.`);
+      }
       const added: Uploaded[] = [];
       for (const file of Array.from(list)) {
         const body = new FormData();

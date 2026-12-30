@@ -47,6 +47,7 @@ export interface UploadCandidate {
   originalName: string;
   mimeType: string;
   sizeBytes: number;
+  maxBytes?: number;
 }
 
 /**
@@ -55,14 +56,14 @@ export interface UploadCandidate {
  */
 export function validateUpload(candidate: UploadCandidate): { extension: string } {
   const env = getEnv();
-  const maxBytes = env.MAX_UPLOAD_SIZE_MB * 1024 * 1024;
+  const maxBytes = candidate.maxBytes ?? env.MAX_UPLOAD_SIZE_MB * 1024 * 1024;
 
   if (candidate.sizeBytes <= 0) {
     throw new UnsupportedMediaTypeError("The uploaded file is empty.");
   }
   if (candidate.sizeBytes > maxBytes) {
     throw new PayloadTooLargeError(
-      `The file exceeds the ${env.MAX_UPLOAD_SIZE_MB} MB upload limit.`,
+      candidate.maxBytes ? "Evidence files must be 5 KB or smaller." : `The file exceeds the ${env.MAX_UPLOAD_SIZE_MB} MB upload limit.`,
     );
   }
 
