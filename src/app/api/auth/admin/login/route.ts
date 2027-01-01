@@ -34,9 +34,10 @@ export const POST = route(async (req, _ctx, meta) => {
     where: { email },
     select: { id: true, status: true, passwordHash: true, failedLoginCount: true, lockedUntil: true, roles: { select: { role: { select: { key: true } } } } },
   });
+  const roleKeys = user?.roles.map((r) => r.role.key) ?? [];
   const hasAllowedRole = body.portal === "mentor"
-    ? Boolean(user?.roles.some((r) => r.role.key === "MENTOR") && !user?.roles.some((r) => r.role.key === "SUPER_ADMIN"))
-    : Boolean(user?.roles.some((r) => r.role.key === "SUPER_ADMIN"));
+    ? roleKeys.includes("MENTOR") && !roleKeys.includes("SUPER_ADMIN")
+    : roleKeys.includes("SUPER_ADMIN");
 
   if (user?.lockedUntil && user.lockedUntil.getTime() > Date.now()) {
     throw new RateLimitError("This account is temporarily locked after repeated failures. Try again later.", Math.ceil((user.lockedUntil.getTime() - Date.now()) / 1000));
@@ -44,6 +45,21 @@ export const POST = route(async (req, _ctx, meta) => {
 
   dummyHash ??= hashPassword("not-a-real-password-for-timing");
   const passwordOk = await verifyPassword(body.password, user?.passwordHash ?? (await dummyHash));
+
+  if (user && user.status === "ACTIVE" && user.passwordHash && passwordOk && !hasAllowedRole) {
+    const message = body.portal === "mentor"
+      ? roleKeys.includes("STUDENT")
+        ? "This is a student account. Please use Student sign in instead of Mentor sign in."
+        : roleKeys.includes("SUPER_ADMIN")
+          ? "This account is for Super Admin access. You cannot sign in through Mentor sign in."
+          : "This account has not been assigned as a mentor. Please ask a Super Admin to assign you."
+      : roleKeys.includes("STUDENT")
+        ? "This is a student account. You cannot sign in as a Super Admin. Please use Student sign in instead."
+        : roleKeys.includes("MENTOR")
+          ? "This account is assigned as a mentor. Please use Mentor sign in instead."
+          : "You are not assigned to sign in through this portal.";
+    throw new UnauthenticatedError(message);
+  }
 
   if (!user || !hasAllowedRole || user.status !== "ACTIVE" || !user.passwordHash || !passwordOk) {
     if (user && hasAllowedRole) {
