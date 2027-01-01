@@ -1,6 +1,8 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
+const isProduction = process.env.NODE_ENV === "production";
+
 /**
  * Apply a fresh nonce to every document request. Next.js uses the nonce from
  * the request headers for its own inline bootstrap scripts during rendering.
@@ -21,7 +23,11 @@ export function middleware(request: NextRequest) {
     "base-uri 'self'",
     "form-action 'self'",
     "frame-ancestors 'none'",
-    "upgrade-insecure-requests",
+    // Do not upgrade local HTTP dev-server assets to HTTPS. When this directive
+    // is sent from http://localhost, the browser refuses to load the Next.js
+    // client bundles, leaving motion components stuck in their server-rendered
+    // initial state. Production is expected to run behind HTTPS.
+    ...(isProduction ? ["upgrade-insecure-requests"] : []),
   ].join("; ");
 
   const requestHeaders = new Headers(request.headers);
