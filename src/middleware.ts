@@ -31,6 +31,11 @@ export function middleware(request: NextRequest) {
   ].join("; ");
 
   const requestHeaders = new Headers(request.headers);
+  // Next.js reads the request CSP while rendering and uses its nonce for the
+  // framework scripts and React Flight bootstrap scripts it emits. Setting the
+  // policy only on the response leaves those scripts without a nonce in the
+  // production HTML, so strict-dynamic blocks hydration across every route.
+  requestHeaders.set("Content-Security-Policy", csp);
   requestHeaders.set("x-nonce", nonce);
 
   const response = NextResponse.next({
