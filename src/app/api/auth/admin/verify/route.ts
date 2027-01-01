@@ -12,7 +12,10 @@ import { kickJobs } from "@/server/jobs/queue";
 
 /** Admin sign-in, step 2 of 2: the emailed code. Only reachable after a correct password. */
 export const POST = route(async (req, _ctx, meta) => {
-  const body = otpVerifySchema.parse({ ...(await req.json()), purpose: "ADMIN_LOGIN" });
+  const input = await req.json();
+  const portal = input?.portal === "mentor" ? "mentor" : input?.portal === "admin" ? "admin" : null;
+  if (!portal) throw new UnauthenticatedError("Invalid or expired code.");
+  const body = otpVerifySchema.parse({ ...input, purpose: "ADMIN_LOGIN" });
   const limit = await consumeRateLimit(rateLimits.adminLogin(`verify:${meta.ipAddress}`));
   if (!limit.allowed) throw new RateLimitError("Too many attempts. Please try again later.", limit.retryAfterSeconds);
 
@@ -24,7 +27,10 @@ export const POST = route(async (req, _ctx, meta) => {
     select: { id: true, name: true, email: true, status: true, lastLoginIp: true, roles: { select: { role: { select: { key: true } } } } },
   });
   const roles = user?.roles.map((r) => r.role.key) ?? [];
-  if (!user || user.status !== "ACTIVE" || !roles.some((r) => ["MENTOR", "SUPER_ADMIN"].includes(r))) throw new UnauthenticatedError("Invalid or expired code.");
+  const hasAllowedRole = portal === "mentor"
+    ? roles.includes("MENTOR") && !roles.includes("SUPER_ADMIN")
+    : roles.includes("SUPER_ADMIN");
+  if (!user || user.status !== "ACTIVE" || !hasAllowedRole) throw new UnauthenticatedError("Invalid or expired code.");
 
   const newNetwork = Boolean(user.lastLoginIp && user.lastLoginIp !== meta.ipAddress);
   await prisma.user.update({ where: { id: user.id }, data: { lastLoginAt: new Date(), lastLoginIp: meta.ipAddress.slice(0, 45), failedLoginCount: 0 } });

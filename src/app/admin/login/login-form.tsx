@@ -12,12 +12,14 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { OtpCodeInput } from "@/components/auth/otp-code-input";
 
+type StaffLoginPortal = "admin" | "mentor";
+
 async function post(url: string, body: unknown) {
   const response = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
   return (await response.json()) as { success: boolean; data?: { maskedEmail?: string }; error?: { message: string } };
 }
 
-export function AdminLoginForm() {
+export function AdminLoginForm({ portal = "admin" }: { portal?: StaffLoginPortal }) {
   const router = useRouter();
   const reduced = useReducedMotion();
   const [step, setStep] = useState<"password" | "code">("password");
@@ -32,7 +34,7 @@ export function AdminLoginForm() {
     setError(null);
     setBusy(true);
     try {
-      const result = await post("/api/auth/admin/verify", { email, code: codeValue });
+      const result = await post("/api/auth/admin/verify", { email, code: codeValue, portal });
       if (!result.success) return setError(result.error?.message ?? "That code did not work.");
       router.push("/admin/dashboard");
       router.refresh();
@@ -52,7 +54,12 @@ export function AdminLoginForm() {
     setBusy(true);
     try {
       const mail = String(form.get("email") ?? "");
-      const result = await post("/api/auth/admin/login", { email: mail, password: String(form.get("password") ?? ""), honeypot: String(form.get("company") ?? "") });
+      const result = await post("/api/auth/admin/login", {
+        email: mail,
+        password: String(form.get("password") ?? ""),
+        honeypot: String(form.get("company") ?? ""),
+        portal,
+      });
       if (!result.success) return setError(result.error?.message ?? "Sign-in failed.");
       setEmail(mail);
       setMasked(result.data?.maskedEmail ?? "your email");

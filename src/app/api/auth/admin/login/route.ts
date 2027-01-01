@@ -34,7 +34,9 @@ export const POST = route(async (req, _ctx, meta) => {
     where: { email },
     select: { id: true, status: true, passwordHash: true, failedLoginCount: true, lockedUntil: true, roles: { select: { role: { select: { key: true } } } } },
   });
-  const isStaff = Boolean(user?.roles.some((r) => ["MENTOR", "SUPER_ADMIN"].includes(r.role.key)));
+  const hasAllowedRole = body.portal === "mentor"
+    ? Boolean(user?.roles.some((r) => r.role.key === "MENTOR") && !user?.roles.some((r) => r.role.key === "SUPER_ADMIN"))
+    : Boolean(user?.roles.some((r) => r.role.key === "SUPER_ADMIN"));
 
   if (user?.lockedUntil && user.lockedUntil.getTime() > Date.now()) {
     throw new RateLimitError("This account is temporarily locked after repeated failures. Try again later.", Math.ceil((user.lockedUntil.getTime() - Date.now()) / 1000));
@@ -43,8 +45,8 @@ export const POST = route(async (req, _ctx, meta) => {
   dummyHash ??= hashPassword("not-a-real-password-for-timing");
   const passwordOk = await verifyPassword(body.password, user?.passwordHash ?? (await dummyHash));
 
-  if (!user || !isStaff || user.status !== "ACTIVE" || !user.passwordHash || !passwordOk) {
-    if (user && isStaff) {
+  if (!user || !hasAllowedRole || user.status !== "ACTIVE" || !user.passwordHash || !passwordOk) {
+    if (user && hasAllowedRole) {
       const failures = user.failedLoginCount + 1;
       const lock = failures >= MAX_FAILURES;
       await prisma.user.update({ where: { id: user.id }, data: { failedLoginCount: failures, ...(lock ? { lockedUntil: new Date(Date.now() + LOCK_MINUTES * 60_000), failedLoginCount: 0 } : {}) } });

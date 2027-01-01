@@ -32,7 +32,7 @@ export default function MentorLoginPage() {
             <h1 className="font-display text-3xl font-semibold tracking-tight sm:text-4xl">Mentor sign in</h1>
             <p className="mt-2 text-balance text-sm text-muted-foreground">Mentor access. You&apos;ll confirm with a code sent to your email.</p>
           </div>
-          <AdminLoginForm />
+          <AdminLoginForm portal="mentor" />
         </div>
       </div>
       <footer className="relative z-10 flex flex-col items-center justify-between gap-2 text-center text-sm text-muted-foreground sm:flex-row">

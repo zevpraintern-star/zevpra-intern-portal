@@ -41,6 +41,7 @@ export type OtpVerifyInput = z.infer<typeof otpVerifySchema>;
 export const adminLoginSchema = z.object({
   email: emailSchema,
   password: z.string().min(1, "Enter your password.").max(128),
+  portal: z.enum(["admin", "mentor"]).default("admin"),
   ...antiBotFields,
 });
 
